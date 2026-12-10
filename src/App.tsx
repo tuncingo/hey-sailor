@@ -10,8 +10,13 @@ import Lesson from './levels/level1/Lesson';
 import Exam from './levels/level1/Exam';
 import { levelStatus } from './store';
 import l1 from './content/level1.json';
+import TestPanel from './components/TestPanel';
 
 export default function App() {
+  return (<><Screen /><TestPanel /></>);
+}
+
+function Screen() {
   const s = useStore();
   const r = useRoute();
   if (!s.onboarded) return <Onboarding />;
