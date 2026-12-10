@@ -81,6 +81,9 @@ export default function Boat({ fenders = true, lines = true }: { fenders?: boole
     ro.rotation.z = Math.atan2(hb - hs, 8) * 0.9;
     // mast & boom
     if (mast.current) mast.current.rotation.y = b.boom * D2R;
+    const furled = session.input.motor;   // sails are lowered under engine
+    if (mainMesh.current) mainMesh.current.visible = !furled;
+    if (jibG.current) jibG.current.visible = !furled;
     const flutter = b.luffMain && session.canMove ? Math.sin(t * 22) * 0.09 : 0;
     const sgnM = Math.sign(b.boom) || 1;
     if (mainMesh.current) { mainMesh.current.scale.z = sgnM * (b.luffMain ? 0.35 : 1); mainMesh.current.rotation.x = flutter; mainMesh.current.rotation.y = flutter * 0.5; }

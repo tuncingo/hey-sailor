@@ -59,14 +59,15 @@ export default function Controls({ view, setView, enabled = true }: { view: View
   const { easyMode, update, prep } = useStore();
   const hud = useHud();
   const [, force] = useState(0);
-  const [motor, setMotor] = useState(false);
+  const [motor, setMotor] = useState(session.input.motor);
   void prep;
   useEffect(() => { session.easy = easyMode; }, [easyMode]);
   const i = session.input;
+  const easyOn = easyMode && !session.noEasy;
   const slider = (label: string, key: 'main' | 'jib', ideal: number) => (
     <label className="slid">
       <span>{label}</span>
-      <input type="range" min={0} max={1000} value={Math.round(i[key] * 1000)} disabled={easyMode || !enabled}
+      <input type="range" min={0} max={1000} value={Math.round(i[key] * 1000)} disabled={easyOn || !enabled}
         onChange={(e) => { i[key] = +e.target.value / 1000; force((n) => n + 1); }} aria-label={label} />
       <em style={{ left: `${Math.max(0, Math.min(1, (ideal - 4) / 84)) * 100}%` }} aria-hidden />
     </label>
@@ -77,7 +78,7 @@ export default function Controls({ view, setView, enabled = true }: { view: View
         <div className="seg" role="group" aria-label={t('l3.ctl.view')}>
           {(['chase', 'helm', 'top'] as View[]).map((v) => <button key={v} className={view === v ? 'on' : ''} onClick={() => setView(v)}>{t(`l3.ctl.${v}`)}</button>)}
         </div>
-        <button className={'tgl' + (easyMode ? ' on' : '')} onClick={() => update({ easyMode: !easyMode })} aria-pressed={easyMode}>{t('l3.ctl.easy')}</button>
+        <button className={'tgl' + (easyOn ? ' on' : '')} disabled={session.noEasy} onClick={() => update({ easyMode: !easyMode })} aria-pressed={easyOn}>{t('l3.ctl.easy')}</button>
         <button className={'tgl' + (motor ? ' on' : '')} onClick={() => { i.motor = !motor; i.throttle = 0; setMotor(!motor); }} aria-pressed={motor}>{t('l3.ctl.motor')}</button>
       </div>
       <div className="sliders">

@@ -957,7 +957,8 @@
    "freeDesc": "Leggi il vento, regola le scotte, timona.",
    "freeLocked": "Prima prepara la barca",
    "academy": "Accademia di vela",
-   "academySoon": "Lezioni con istruttore e certificato – in arrivo"
+   "academySoon": "Lezioni con istruttore e certificato – in arrivo",
+   "academyDesc": "6 lezioni con istruttore, un esame di ormeggio e un certificato"
   },
   "prep": {
    "title": "Prepara la barca",
@@ -1049,6 +1050,198 @@
    "chase": "Dietro",
    "helm": "Timone",
    "top": "Dall’alto"
+  },
+  "academy": {
+   "intro": "In ogni lezione prima mostra l’istruttore, poi provi tu. Supera tutte e 6 le lezioni per sbloccare l’esame di ormeggio.",
+   "progress": "{{n}}/{{total}} lezioni fatte",
+   "final": "Esame",
+   "dockLocked": "Completa prima le 6 lezioni",
+   "helm": {
+    "title": "Timone",
+    "sub": "Girare e tenere la rotta",
+    "goal": "Timone a dritta: la prua gira a destra; a sinistra: gira a sinistra. Cambia rotta e mantieni la nuova.",
+    "demo": [
+     "Il timone governa la barca. Prima tengo la rotta ferma.",
+     "Giro a dritta (destra): la prua va a destra. Rotta obiettivo 130°.",
+     "Ora a sinistra: rotta obiettivo 60°.",
+     "Quando lascio il timone la barca tiene la rotta. Bastano piccole correzioni."
+    ],
+    "goals": [
+     "Vai a rotta 130° e tienila 3 s",
+     "Vai a rotta 60° e tienila 3 s",
+     "Vai a rotta 90° e tienila 3 s"
+    ],
+    "hints": {
+     "stbd": "Gira il timone a dritta (destra).",
+     "port": "Gira il timone a sinistra.",
+     "hold": "Bene, mantieni la rotta!"
+    }
+   },
+   "trim": {
+    "title": "Regolazione delle vele",
+    "sub": "Regolare le vele con le scotte",
+    "goal": "La rotta è fissa; regoli la scotta della randa e del fiocco. Cazza una vela che sbatte, ma senza esagerare.",
+    "demo": [
+     "Le vele sono lasche: sbattono e la barca è lenta.",
+     "Cazzo: lo sbattimento si ferma.",
+     "Con la regolazione giusta la barra diventa verde e la velocità sale. Troppo cazzate, la vela perde portanza."
+    ],
+    "goals": [
+     "Fai smettere di sbattere le vele",
+     "Tieni la regolazione sopra il 90% per 5 s"
+    ],
+    "hints": {
+     "luff": "La vela sbatte: cazza.",
+     "tight": "Troppo cazzata: lasca un po’.",
+     "tune": "Punta al segno verde; affina.",
+     "hold": "Perfetto, tienila!"
+    }
+   },
+   "tack": {
+    "title": "Virata",
+    "sub": "Passare la prua nel vento per cambiare mura",
+    "goal": "Di bolina, porta il timone verso il vento, passa la prua nel vento e riprendi velocità sulla nuova mura.",
+    "demo": [
+     "Sono di bolina. Pronti a virare? Viriamo!",
+     "Giro verso il vento; le vele sbattono mentre la prua passa.",
+     "Sulla nuova mura regolo le scotte e la velocità risale."
+    ],
+    "goals": [
+     "Naviga di bolina (45–70°)",
+     "Passa la prua nel vento (vira)",
+     "Supera 3 nodi sulla nuova mura"
+    ],
+    "hints": {
+     "hold": "Preparati; gira il timone verso il vento.",
+     "close": "Naviga a 45–70° dal vento: di bolina.",
+     "turn": "Continua a girare verso il vento.",
+     "irons": "Sei bloccato col vento in prua: continua a girare verso la nuova mura.",
+     "trim": "Regola le scotte per riprendere velocità."
+    }
+   },
+   "jibe": {
+    "title": "Strambata",
+    "sub": "Passare la poppa nel vento per cambiare mura",
+    "goal": "In poppa il boma passa di colpo dall’altra parte. Prima cazza, poi gira, poi lasca sulla nuova mura.",
+    "demo": [
+     "Prima della strambata cazzo: il boma viene al centro e il passaggio è più dolce.",
+     "Giro; quando la poppa passa nel vento il boma attraversa.",
+     "Sulla nuova mura lasco di nuovo la scotta."
+    ],
+    "goals": [
+     "Cazza (boma al centro)",
+     "Stramba",
+     "Mantieni dolce il passaggio del boma"
+    ],
+    "hints": {
+     "sheet": "Prima cazza la scotta della randa!",
+     "turn": "Ora gira per strambare.",
+     "hard": "Passaggio brusco; la prossima volta cazza prima.",
+     "ok": "Una strambata morbida!"
+    }
+   },
+   "upwind": {
+    "title": "Sopravvento / sottovento",
+    "sub": "Bordeggiare di bolina, ampie andature sottovento",
+    "goal": "Raggiungi la boa sopravvento virando, poi torna alla boa sottovento.",
+    "demo": [
+     "Non posso andare dritto nel vento: navigo di bolina, appena fuori dalla zona vietata.",
+     "Per avanzare bordeggio virando.",
+     "Sulla nuova mura continuo di bolina.",
+     "Sottovento poggio al gran lasco: scotte lasche, velocità alta."
+    ],
+    "goals": [
+     "Raggiungi la boa sopravvento (rossa)",
+     "Raggiungi la boa sottovento (gialla)"
+    ],
+    "hints": {
+     "beat": "La boa è sopravvento: bordeggia di bolina e vira.",
+     "run": "Poggia ampiamente; lasca le scotte.",
+     "reach": "Vai dritto alla boa; regola le scotte."
+    }
+   },
+   "mob": {
+    "title": "Uomo a mare",
+    "sub": "Inversione rapida e avvicinamento sicuro",
+    "goal": "Qualcuno è caduto in acqua. Torna indietro, avvicinati, lasca le scotte per togliere velocità e fermati accanto.",
+    "demo": [
+     "Uomo a mare! Grido «Uomo a mare!» e non lo perdo d’occhio.",
+     "Giro la barca e scelgo un angolo d’avvicinamento in base al vento.",
+     "Nell’ultimo tratto lasco le scotte: la velocità cala e mi fermo accanto."
+    ],
+    "goals": [
+     "Uomo a mare: inverti la rotta",
+     "Avvicinati entro 30 m",
+     "Fermati entro 6 m, sotto 1,5 nodi"
+    ],
+    "hints": {
+     "wait": "Continua a navigare… (ti avviseremo quando qualcuno cade)",
+     "beat": "La rotta verso di lui è controvento: bordeggia.",
+     "turn": "Porta la prua verso di lui.",
+     "ease": "Troppo veloce! Lasca le scotte e rallenta.",
+     "approach": "Avvicinati, lasca le scotte e fermati accanto."
+    }
+   },
+   "dock": {
+    "title": "Attracco e ormeggio",
+    "sub": "Esame: accosta e ormeggia",
+    "goal": "A motore, accosta parallelo all’area verde e fermati. Poi scegli il nodo giusto per ogni cima.",
+    "demo": [
+     "Mi avvicino al pontile a motore; vele ammainate, gas leggero.",
+     "Arrivo parallelo e riduco la velocità col gas; mi fermerò nell’area verde.",
+     "Fermo. Ora si legano le cime."
+    ],
+    "goals": [
+     "Avvicinati entro 25 m all’area verde",
+     "Arriva parallelo (entro 20°)",
+     "Resta sotto 0,8 nodi per 3 s"
+    ],
+    "hints": {
+     "approach": "Dai gas e punta all’area verde.",
+     "slow": "Rallenta: taglia il gas, usa la retromarcia se serve.",
+     "align": "Mettiti parallelo al pontile (90° o 270°).",
+     "brake": "Ancora troppo veloce: retromarcia.",
+     "hold": "Ottimo, tienila!"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Lezione",
+   "watch": "Guarda l’istruttore",
+   "skipTry": "Salta la demo, provo io",
+   "skip": "Salta",
+   "yourTurn": "Tocca a te!",
+   "yourTurnText": "Prova quello che hai visto. Gli obiettivi sono in alto.",
+   "try": "Provo io",
+   "again": "Rivedi la demo",
+   "passed": "Lezione completata!",
+   "failed": "Serve ancora un po’ di pratica",
+   "passText": "Servivano almeno il {{n}}%: superata.",
+   "failText": "Servono almeno il {{n}}% per superarla. Riprova!",
+   "retry": "Riprova",
+   "next": "Lezione successiva",
+   "backList": "Torna alle lezioni",
+   "cert": "Vedi il certificato",
+   "instructor": "Istruttore",
+   "target": "Obiettivo",
+   "dockBreak": "Attracco {{dock}}% · Nodi {{knots}}/3"
+  },
+  "moor": {
+   "title": "Lega le cime",
+   "intro": "La barca è al pontile. Scegli il nodo giusto per ogni cima.",
+   "q": [
+    "Quale nodo fissa la cima di prua all’anello del pontile senza scorrere ma si scioglie facilmente?",
+    "Quale nodo appende rapidamente un parabordo alla battagliola?",
+    "Quale nodo d’arresto fai in fondo a una cima perché non scappi da un bozzello?"
+   ]
+  },
+  "cert": {
+   "title": "Certificato Livello 3",
+   "givenTo": "Questo certificato è conferito a",
+   "text": "per aver completato con successo tutte le lezioni e l’esame di attracco nel simulatore di vela 3D.",
+   "score": "Punteggio medio: {{n}}%",
+   "save": "Salva come immagine",
+   "print": "Stampa"
   }
  }
 }

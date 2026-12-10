@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { PerformanceMonitor } from '@react-three/drei';
-import { Vector3 } from 'three';
+import { Vector3, type Group, type Mesh, type MeshStandardMaterial } from 'three';
 import Sea from './Sea';
 import Sky from './Sky';
 import Boat from './Boat';
@@ -11,7 +11,6 @@ import { waveH } from './Sea';
 export type View = 'chase' | 'helm' | 'top';
 const D2R = Math.PI / 180;
 
-export interface Mark { x: number; y: number; color?: string }
 
 function Pontoon() {
   const posts: number[] = []; for (let x = -9; x <= 9; x += 3) posts.push(x);
@@ -23,12 +22,32 @@ function Pontoon() {
     </group>
   );
 }
-function Buoy({ x, y, color = '#ff6b5b' }: Mark) {
-  const r = useRef<THREE_Mesh>(null);
-  useFrame(({ clock }) => { if (r.current) r.current.position.y = waveH(x, -y, clock.elapsedTime) + 0.35; });
-  return <mesh ref={r} position={[x, 0.35, -y]}><cylinderGeometry args={[0.45, 0.6, 1.3, 12]} /><meshStandardMaterial color={color} roughness={0.5} /></mesh>;
+function Markers() {
+  const refs = useRef<(Group | null)[]>([]);
+  useFrame(({ clock }) => {
+    const t = clock.elapsedTime;
+    for (let i = 0; i < 4; i++) {
+      const g = refs.current[i]; if (!g) continue;
+      const m = session.marks[i];
+      g.visible = !!m;
+      if (!m) continue;
+      g.position.set(m.x, m.kind === 'berth' ? 0.12 : waveH(m.x, -m.y, t) + 0.3, -m.y);
+      (g.children[0] as Mesh).visible = m.kind === 'buoy'; (g.children[1] as Mesh).visible = m.kind === 'person'; (g.children[2] as Mesh).visible = m.kind === 'berth';
+      if (m.kind === 'buoy') ((g.children[0] as Mesh).material as MeshStandardMaterial).color.set(m.color ?? '#ff6b5b');
+    }
+  });
+  return (
+    <>
+      {[0, 1, 2, 3].map((i) => (
+        <group key={i} ref={(el) => { refs.current[i] = el; }} visible={false}>
+          <mesh><cylinderGeometry args={[0.45, 0.6, 1.3, 12]} /><meshStandardMaterial color="#ff6b5b" roughness={0.5} /></mesh>
+          <mesh><sphereGeometry args={[0.45, 12, 10]} /><meshStandardMaterial color="#ff3b30" emissive="#ff3b30" emissiveIntensity={0.6} /></mesh>
+          <mesh rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[11.5, 3.6]} /><meshBasicMaterial color="#37d39a" transparent opacity={0.35} depthWrite={false} /></mesh>
+        </group>
+      ))}
+    </>
+  );
 }
-type THREE_Mesh = import('three').Mesh;
 
 function Rig({ view, quality }: { view: View; quality: 'low' | 'high' }) {
   const { camera, gl } = useThree();
@@ -74,7 +93,7 @@ function Rig({ view, quality }: { view: View; quality: 'low' | 'high' }) {
   return null;
 }
 
-export default function Scene({ view, quality, marks = [], fenders = false, lines = false }: { view: View; quality: 'low' | 'high'; marks?: Mark[]; fenders?: boolean; lines?: boolean }) {
+export default function Scene({ view, quality, fenders = false, lines = false }: { view: View; quality: 'low' | 'high'; fenders?: boolean; lines?: boolean }) {
   const [dpr, setDpr] = useState(quality === 'low' ? 1 : 1.5);
   return (
     <Canvas dpr={dpr} camera={{ fov: 58, near: 0.5, far: 2500, position: [-20, 8, 0] }} gl={{ antialias: quality === 'high', powerPreference: 'high-performance', alpha: false }}
@@ -87,7 +106,7 @@ export default function Scene({ view, quality, marks = [], fenders = false, line
       <Sky />
       <Sea quality={quality} />
       <Pontoon />
-      {marks.map((m, i) => <Buoy key={i} {...m} />)}
+      <Markers />
       <Boat fenders={fenders} lines={lines} />
       <Rig view={view} quality={quality} />
     </Canvas>

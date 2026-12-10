@@ -957,7 +957,8 @@
    "freeDesc": "Lee el viento, ajusta las escotas, lleva el timón.",
    "freeLocked": "Prepara primero el barco",
    "academy": "Academia de vela",
-   "academySoon": "Clases con instructor y certificado – próximamente"
+   "academySoon": "Clases con instructor y certificado – próximamente",
+   "academyDesc": "6 clases con instructor, una final de atraque y un certificado"
   },
   "prep": {
    "title": "Prepara el barco",
@@ -1049,6 +1050,198 @@
    "chase": "Detrás",
    "helm": "Timón",
    "top": "Cenital"
+  },
+  "academy": {
+   "intro": "En cada clase primero demuestra el instructor y luego pruebas tú. Aprueba las 6 clases para desbloquear la final de atraque.",
+   "progress": "{{n}}/{{total}} clases hechas",
+   "final": "Final",
+   "dockLocked": "Completa primero las 6 clases",
+   "helm": {
+    "title": "Timón",
+    "sub": "Girar y mantener el rumbo",
+    "goal": "Timón a estribor: la proa gira a la derecha; a babor: a la izquierda. Cambia de rumbo y mantén el nuevo.",
+    "demo": [
+     "El timón gobierna el barco. Primero mantengo el rumbo fijo.",
+     "Giro a estribor (derecha): la proa va a la derecha. Rumbo objetivo 130°.",
+     "Ahora a babor (izquierda): rumbo objetivo 60°.",
+     "Al soltar el timón el barco mantiene el rumbo. Bastan pequeñas correcciones."
+    ],
+    "goals": [
+     "Ve al rumbo 130° y mantenlo 3 s",
+     "Ve al rumbo 60° y mantenlo 3 s",
+     "Ve al rumbo 90° y mantenlo 3 s"
+    ],
+    "hints": {
+     "stbd": "Gira el timón a estribor (derecha).",
+     "port": "Gira el timón a babor (izquierda).",
+     "hold": "¡Bien, mantén el rumbo!"
+    }
+   },
+   "trim": {
+    "title": "Ajuste de velas",
+    "sub": "Ajustar las velas con las escotas",
+    "goal": "El rumbo es fijo; tú ajustas la escota mayor y la del foque. Caza una vela que flamea, sin pasarte.",
+    "demo": [
+     "Las velas están muy largas: flamean y el barco va lento.",
+     "Cazo: el flameo se detiene.",
+     "Con el ajuste ideal la barra se pone verde y sube la velocidad. Si cazo de más, la vela se para."
+    ],
+    "goals": [
+     "Detén el flameo de las velas",
+     "Mantén el ajuste sobre el 90 % durante 5 s"
+    ],
+    "hints": {
+     "luff": "La vela flamea: caza.",
+     "tight": "Demasiado cazada: lasca un poco.",
+     "tune": "Apunta a la marca verde; afina.",
+     "hold": "¡Perfecto, mantenlo!"
+    }
+   },
+   "tack": {
+    "title": "Virada por avante",
+    "sub": "Pasar la proa por el viento para cambiar de amura",
+    "goal": "De ceñida, pon el timón hacia el viento, pasa la proa por el viento y recupera velocidad en la nueva amura.",
+    "demo": [
+     "Voy de ceñida. ¿Listos para virar? ¡Virando!",
+     "Giro hacia el viento; las velas flamean al pasar la proa.",
+     "En la nueva amura ajusto las escotas y la velocidad sube."
+    ],
+    "goals": [
+     "Navega de ceñida (45–70°)",
+     "Pasa la proa por el viento (vira)",
+     "Supera 3 nudos en la nueva amura"
+    ],
+    "hints": {
+     "hold": "Prepárate; gira el timón hacia el viento.",
+     "close": "Navega a 45–70° del viento: ceñida.",
+     "turn": "Sigue girando hacia el viento.",
+     "irons": "Te quedaste proa al viento: sigue girando hacia la nueva amura.",
+     "trim": "Ajusta las escotas para recuperar velocidad."
+    }
+   },
+   "jibe": {
+    "title": "Trasluchada",
+    "sub": "Pasar la popa por el viento para cambiar de amura",
+    "goal": "Navegando en popa, la botavara pasa de golpe al otro lado. Primero caza, luego gira y después lasca en la nueva amura.",
+    "demo": [
+     "Antes de trasluchar cazo: la botavara viene al centro y el golpe es más suave.",
+     "Giro; al pasar la popa por el viento la botavara cruza.",
+     "En la nueva amura vuelvo a lascar la escota."
+    ],
+    "goals": [
+     "Caza (botavara al centro)",
+     "Trasluchar",
+     "Mantén suave el paso de la botavara"
+    ],
+    "hints": {
+     "sheet": "¡Primero caza la escota mayor!",
+     "turn": "Ahora gira para trasluchar.",
+     "hard": "Golpe fuerte; la próxima vez caza primero.",
+     "ok": "¡Una trasluchada suave!"
+    }
+   },
+   "upwind": {
+    "title": "Barlovento / sotavento",
+    "sub": "Ceñir en zigzag, rumbos abiertos a sotavento",
+    "goal": "Llega a la boya de barlovento virando y vuelve a la boya de sotavento.",
+    "demo": [
+     "No puedo ir recto contra el viento: navego de ceñida, justo fuera de la zona prohibida.",
+     "Para avanzar voy en zigzag virando.",
+     "En la nueva amura sigo de ceñida.",
+     "A sotavento arribo a un largo: escotas largas, velocidad alta."
+    ],
+    "goals": [
+     "Llega a la boya de barlovento (roja)",
+     "Llega a la boya de sotavento (amarilla)"
+    ],
+    "hints": {
+     "beat": "La boya está a barlovento: zigzaguea de ceñida y vira.",
+     "run": "Arriba ampliamente; lasca las escotas.",
+     "reach": "Ve recto a la boya; ajusta las escotas."
+    }
+   },
+   "mob": {
+    "title": "Hombre al agua",
+    "sub": "Giro rápido y aproximación segura",
+    "goal": "Alguien cayó al agua. Da la vuelta, acércate, lasca las escotas para frenar y párate a su lado.",
+    "demo": [
+     "¡Hombre al agua! Grito «¡Hombre al agua!» y no le quito la vista.",
+     "Doy la vuelta y elijo un ángulo de aproximación según el viento.",
+     "En la aproximación final lasco las escotas: baja la velocidad y me paro a su lado."
+    ],
+    "goals": [
+     "Hombre al agua: da la vuelta",
+     "Acércate a menos de 30 m",
+     "Párate a menos de 6 m, bajo 1,5 nudos"
+    ],
+    "hints": {
+     "wait": "Sigue navegando… (te avisarán cuando alguien caiga)",
+     "beat": "El rumbo hacia él es contra el viento: zigzaguea.",
+     "turn": "Pon la proa hacia él.",
+     "ease": "¡Demasiado rápido! Lasca las escotas y frena.",
+     "approach": "Acércate, lasca las escotas y párate a su lado."
+    }
+   },
+   "dock": {
+    "title": "Atraque y amarre",
+    "sub": "Final: atraca y amarra",
+    "goal": "A motor, atraca paralelo a la zona verde y párate. Luego elige el nudo correcto para cada cabo.",
+    "demo": [
+     "Me acerco al pantalán a motor; velas arriadas, gas suave.",
+     "Llego paralelo y reduzco la velocidad con el gas; me pararé en la zona verde.",
+     "Parado. Toca amarrar los cabos."
+    ],
+    "goals": [
+     "Acércate a menos de 25 m de la zona verde",
+     "Llega paralelo (a menos de 20°)",
+     "Mantente bajo 0,8 nudos durante 3 s"
+    ],
+    "hints": {
+     "approach": "Da gas y ve hacia la zona verde.",
+     "slow": "Frena: corta el gas, marcha atrás si hace falta.",
+     "align": "Ponte paralelo al pantalán (90° o 270°).",
+     "brake": "Aún muy rápido: marcha atrás.",
+     "hold": "¡Genial, mantenlo!"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Clase",
+   "watch": "Ver al instructor",
+   "skipTry": "Saltar la demo, pruebo yo",
+   "skip": "Saltar",
+   "yourTurn": "¡Tu turno!",
+   "yourTurnText": "Prueba lo que viste. Los objetivos están arriba.",
+   "try": "Pruebo yo",
+   "again": "Ver la demo otra vez",
+   "passed": "¡Clase completada!",
+   "failed": "Un poco más de práctica",
+   "passText": "Hacía falta al menos {{n}} %: aprobada.",
+   "failText": "Necesitas al menos {{n}} % para aprobar. ¡Inténtalo otra vez!",
+   "retry": "Reintentar",
+   "next": "Siguiente clase",
+   "backList": "Volver a las clases",
+   "cert": "Ver certificado",
+   "instructor": "Instructor",
+   "target": "Objetivo",
+   "dockBreak": "Atraque {{dock}} % · Nudos {{knots}}/3"
+  },
+  "moor": {
+   "title": "Amarra los cabos",
+   "intro": "El barco está en el pantalán. Elige el nudo correcto para cada cabo.",
+   "q": [
+    "¿Qué nudo sujeta el cabo de proa a la anilla del pantalán sin correrse pero se deshace fácil?",
+    "¿Qué nudo cuelga rápido una defensa del guardamancebo?",
+    "¿Qué nudo de tope haces en el chicote para que no se escape por un motón?"
+   ]
+  },
+  "cert": {
+   "title": "Certificado Nivel 3",
+   "givenTo": "Este certificado se concede a",
+   "text": "por completar con éxito todas las clases y la final de atraque en el simulador de vela 3D.",
+   "score": "Puntuación media: {{n}} %",
+   "save": "Guardar como imagen",
+   "print": "Imprimir"
   }
  }
 }

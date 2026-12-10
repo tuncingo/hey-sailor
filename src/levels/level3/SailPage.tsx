@@ -1,44 +1,22 @@
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import Icon from '../../components/Icon';
 import { go } from '../../router';
 import { useStore } from '../../store';
 import { resetSession, session } from '../../sim/session';
-import Hud from './Hud';
-import Controls from './Controls';
 import { PREP } from './prep';
-import type { View } from './Scene';
+import SailView from './SailView';
 
-const Scene = lazy(() => import('./Scene'));
-
-export function useQuality(): 'low' | 'high' {
-  const q = useStore((s) => s.quality);
-  return useMemo(() => {
-    if (q !== 'auto') return q;
-    const nav = navigator as Navigator & { deviceMemory?: number };
-    const weak = (nav.hardwareConcurrency ?? 4) <= 4 || (nav.deviceMemory ?? 8) <= 3 || window.matchMedia('(pointer:coarse)').matches;
-    return weak ? 'low' : 'high';
-  }, [q]);
-}
-
-const BUOYS = [{ x: 140, y: 120, color: '#ff6b5b' }, { x: -120, y: 220, color: '#ffd166' }, { x: 260, y: -60, color: '#ff6b5b' }, { x: -200, y: -150, color: '#37d39a' }];
+const BUOYS = [{ id: 'a', x: 140, y: 120, kind: 'buoy' as const, color: '#ff6b5b' }, { id: 'b', x: -120, y: 220, kind: 'buoy' as const, color: '#ffd166' }, { id: 'c', x: 260, y: -60, kind: 'buoy' as const, color: '#ff6b5b' }, { id: 'd', x: -200, y: -150, kind: 'buoy' as const, color: '#37d39a' }];
 
 export default function SailPage() {
   const { t } = useTranslation();
   const { prep, easyMode } = useStore();
   const missing = PREP.filter((p) => !prep.includes(p));
   const ready = missing.length === 0;
-  const [view, setView] = useState<View>('chase');
-  const quality = useQuality();
-  useEffect(() => { resetSession({ canMove: ready, easy: easyMode }); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [ready]);
+  useEffect(() => { resetSession({ canMove: ready, easy: easyMode }); session.marks = BUOYS; session.input.motor = false; /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [ready]);
   useEffect(() => { session.canMove = ready; }, [ready]);
   return (
-    <div className="sailpage">
-      <Suspense fallback={<div className="sailload">{t('l3.loading')}</div>}>
-        <Scene view={view} quality={quality} marks={BUOYS} fenders={!prep.includes('fenders')} lines={!prep.includes('lines')} />
-      </Suspense>
-      <button className="iconbtn sailback" aria-label={t('ui.back')} onClick={() => go('l3')}><Icon n="back" /></button>
-      <Hud />
+    <SailView onBack={() => go('l3')} enabled={ready} fenders={!prep.includes('fenders')} lines={!prep.includes('lines')}>
       {!ready && (
         <div className="cantmove">
           <div className="card">
@@ -49,7 +27,6 @@ export default function SailPage() {
           </div>
         </div>
       )}
-      <Controls view={view} setView={setView} enabled={ready} />
-    </div>
+    </SailView>
   );
 }

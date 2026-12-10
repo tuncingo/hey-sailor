@@ -957,7 +957,8 @@
    "freeDesc": "Lis le vent, règle les écoutes, barre.",
    "freeLocked": "Prépare d’abord le bateau",
    "academy": "Académie de voile",
-   "academySoon": "Cours avec instructeur et certificat – bientôt"
+   "academySoon": "Cours avec instructeur et certificat – bientôt",
+   "academyDesc": "6 leçons avec instructeur, une finale d’accostage et un certificat"
   },
   "prep": {
    "title": "Préparer le bateau",
@@ -1049,6 +1050,198 @@
    "chase": "Arrière",
    "helm": "Barre",
    "top": "Dessus"
+  },
+  "academy": {
+   "intro": "À chaque leçon, l’instructeur montre d’abord, puis tu essaies. Réussis les 6 leçons pour débloquer la finale d’accostage.",
+   "progress": "{{n}}/{{total}} leçons faites",
+   "final": "Finale",
+   "dockLocked": "Termine d’abord les 6 leçons",
+   "helm": {
+    "title": "Barre",
+    "sub": "Changer de cap et le tenir",
+    "goal": "Barre à tribord : l’étrave part à droite ; barre à bâbord : à gauche. Change de cap et tiens le nouveau cap.",
+    "demo": [
+     "La barre dirige le bateau. D’abord je tiens mon cap.",
+     "Je pars à tribord (droite) : l’étrave tourne à droite. Cap visé 130°.",
+     "Maintenant à bâbord (gauche) : cap visé 60°.",
+     "Quand je lâche la barre, le bateau garde son cap. De petites corrections suffisent."
+    ],
+    "goals": [
+     "Vise le cap 130° et tiens 3 s",
+     "Vise le cap 60° et tiens 3 s",
+     "Vise le cap 90° et tiens 3 s"
+    ],
+    "hints": {
+     "stbd": "Pousse la barre vers tribord (droite).",
+     "port": "Pousse la barre vers bâbord (gauche).",
+     "hold": "Bien, garde ce cap !"
+    }
+   },
+   "trim": {
+    "title": "Réglage des voiles",
+    "sub": "Régler les voiles aux écoutes",
+    "goal": "Le cap est fixe ; tu règles l’écoute de grand-voile et celle du foc. Borde une voile qui faseye, sans trop border.",
+    "demo": [
+     "Les voiles sont trop choquées : elles faseyent et le bateau est lent.",
+     "Je borde : le faseyement s’arrête.",
+     "Au bon réglage la barre devient verte et la vitesse monte. Trop bordé, la voile décroche."
+    ],
+    "goals": [
+     "Arrête le faseyement des voiles",
+     "Garde le réglage au-dessus de 90 % pendant 5 s"
+    ],
+    "hints": {
+     "luff": "La voile faseye : borde.",
+     "tight": "Trop bordé : choque un peu.",
+     "tune": "Vise le repère vert ; affine.",
+     "hold": "Parfait, garde-le !"
+    }
+   },
+   "tack": {
+    "title": "Virement de bord",
+    "sub": "Passer l’étrave dans le vent pour changer d’amure",
+    "goal": "Au près, mets la barre vers le vent, passe l’étrave dans le vent et reprends de la vitesse sur la nouvelle amure.",
+    "demo": [
+     "Je suis au près. Prêts à virer ? On vire !",
+     "Je tourne vers le vent ; les voiles faseyent quand l’étrave passe.",
+     "À la nouvelle amure je règle les écoutes et la vitesse remonte."
+    ],
+    "goals": [
+     "Navigue au près (45–70°)",
+     "Passe l’étrave dans le vent (vire)",
+     "Dépasse 3 nœuds à la nouvelle amure"
+    ],
+    "hints": {
+     "hold": "Prépare-toi ; mets la barre vers le vent.",
+     "close": "Navigue à 45–70° du vent : au près.",
+     "turn": "Continue de tourner vers le vent.",
+     "irons": "Tu es face au vent : continue de tourner vers la nouvelle amure.",
+     "trim": "Règle les écoutes pour reprendre de la vitesse."
+    }
+   },
+   "jibe": {
+    "title": "Empannage",
+    "sub": "Passer la poupe dans le vent pour changer d’amure",
+    "goal": "Vent arrière, la bôme passe violemment de l’autre côté. Borde d’abord, tourne, puis choque à la nouvelle amure.",
+    "demo": [
+     "Avant d’empanner je borde : la bôme vient au centre et le passage est plus doux.",
+     "Je tourne ; quand la poupe passe dans le vent, la bôme traverse.",
+     "À la nouvelle amure je choque de nouveau l’écoute."
+    ],
+    "goals": [
+     "Borde (bôme au centre)",
+     "Empanne",
+     "Garde un passage de bôme doux"
+    ],
+    "hints": {
+     "sheet": "Borde d’abord l’écoute de grand-voile !",
+     "turn": "Maintenant tourne pour empanner.",
+     "hard": "Passage brutal ; la prochaine fois, borde d’abord.",
+     "ok": "Un empannage tout en douceur !"
+    }
+   },
+   "upwind": {
+    "title": "Au vent / sous le vent",
+    "sub": "Louvoyer au près, grands angles sous le vent",
+    "goal": "Atteins la bouée au vent en virant de bord, puis reviens à la bouée sous le vent.",
+    "demo": [
+     "Je ne peux pas aller droit dans le vent : je navigue au près, juste hors de la zone interdite.",
+     "Pour progresser je louvoie en virant de bord.",
+     "À la nouvelle amure je continue au près.",
+     "Sous le vent j’abats au grand largue : écoutes choquées, vitesse élevée."
+    ],
+    "goals": [
+     "Atteins la bouée au vent (rouge)",
+     "Atteins la bouée sous le vent (jaune)"
+    ],
+    "hints": {
+     "beat": "La bouée est dans le vent : louvoie au près et vire.",
+     "run": "Abats largement ; choque les écoutes.",
+     "reach": "Va droit sur la bouée ; règle les écoutes."
+    }
+   },
+   "mob": {
+    "title": "Homme à la mer",
+    "sub": "Demi-tour rapide et approche sûre",
+    "goal": "Quelqu’un est tombé à l’eau. Reviens, approche, choque les écoutes pour casser la vitesse et arrête-toi à côté.",
+    "demo": [
+     "Homme à la mer ! Je crie « Homme à la mer ! » et je ne le quitte pas des yeux.",
+     "Je fais demi-tour et je choisis un angle d’approche selon le vent.",
+     "À l’approche finale je choque les écoutes : la vitesse chute et je m’arrête à côté."
+    ],
+    "goals": [
+     "Homme à la mer : fais demi-tour",
+     "Approche à moins de 30 m",
+     "Arrête-toi à moins de 6 m, sous 1,5 nœud"
+    ],
+    "hints": {
+     "wait": "Continue… (on te préviendra quand quelqu’un tombe)",
+     "beat": "La route vers lui est au vent : louvoie.",
+     "turn": "Mets l’étrave vers lui.",
+     "ease": "Trop vite ! Choque les écoutes et ralentis.",
+     "approach": "Approche, choque les écoutes et arrête-toi à côté."
+    }
+   },
+   "dock": {
+    "title": "Accostage et amarrage",
+    "sub": "Finale : accoste et amarre",
+    "goal": "Au moteur, accoste parallèlement à la zone verte et arrête-toi. Puis choisis le bon nœud pour chaque amarre.",
+    "demo": [
+     "J’approche du ponton au moteur ; voiles affalées, gaz léger.",
+     "J’arrive parallèle et je réduis la vitesse aux gaz ; je m’arrêterai dans la zone verte.",
+     "Arrêté. C’est le moment d’amarrer."
+    ],
+    "goals": [
+     "Approche à moins de 25 m de la zone verte",
+     "Arrive parallèle (à 20° près)",
+     "Reste sous 0,8 nœud pendant 3 s"
+    ],
+    "hints": {
+     "approach": "Mets les gaz et va vers la zone verte.",
+     "slow": "Ralentis : coupe les gaz, marche arrière si besoin.",
+     "align": "Mets-toi parallèle au ponton (90° ou 270°).",
+     "brake": "Encore trop vite : marche arrière.",
+     "hold": "Super, garde-le !"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Leçon",
+   "watch": "Regarder l’instructeur",
+   "skipTry": "Passer la démo, j’essaie",
+   "skip": "Passer",
+   "yourTurn": "À toi !",
+   "yourTurnText": "Essaie ce que tu as vu. Les objectifs sont en haut.",
+   "try": "J’essaie",
+   "again": "Revoir la démo",
+   "passed": "Leçon terminée !",
+   "failed": "Encore un peu d’entraînement",
+   "passText": "Il fallait {{n}} % ; c’est réussi.",
+   "failText": "Il faut au moins {{n}} % pour réussir. Réessaie !",
+   "retry": "Réessayer",
+   "next": "Leçon suivante",
+   "backList": "Retour aux leçons",
+   "cert": "Voir le certificat",
+   "instructor": "Instructeur",
+   "target": "Cible",
+   "dockBreak": "Accostage {{dock}} % · Nœuds {{knots}}/3"
+  },
+  "moor": {
+   "title": "Amarrer les bouts",
+   "intro": "Le bateau est au ponton. Choisis le bon nœud pour chaque amarre.",
+   "q": [
+    "Quel nœud fixe l’amarre d’étrave à l’anneau du ponton sans glisser, mais se défait facilement ?",
+    "Quel nœud accroche rapidement une défense à la filière ?",
+    "Quel nœud d’arrêt fais-tu au bout d’un cordage pour qu’il ne file pas dans une poulie ?"
+   ]
+  },
+  "cert": {
+   "title": "Certificat Niveau 3",
+   "givenTo": "Ce certificat est décerné à",
+   "text": "pour avoir terminé avec succès toutes les leçons et la finale d’accostage du simulateur de voile 3D.",
+   "score": "Score moyen : {{n}} %",
+   "save": "Enregistrer en image",
+   "print": "Imprimer"
   }
  }
 }

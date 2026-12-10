@@ -35,11 +35,12 @@ export interface BoatState {
   tackEvent: number;                      // counter, increments on every tack
   slam: number;                           // 0..1, accidental-jibe strength (decays)
   time: number;
+  yaw: number;                            // turn rate deg/s (momentum)
 }
 
 export function newBoat(x = 0, y = 0, heading = 0): BoatState {
   return { x, y, heading, speed: 0, heel: 0, rudder: 0, boom: 0, jibAngle: 0, luffMain: false, luffJib: false,
-    twd: 0, tws: 0, twa: 0, awa: 0, aws: 0, eff: 0, idealMain: 0, stalled: false, jibeEvent: 0, tackEvent: 0, slam: 0, time: 0 };
+    twd: 0, tws: 0, twa: 0, awa: 0, aws: 0, eff: 0, idealMain: 0, stalled: false, jibeEvent: 0, tackEvent: 0, slam: 0, time: 0, yaw: 0 };
 }
 export const newInput = (): Input => ({ rudder: 0, main: 0.5, jib: 0.5, throttle: 0, motor: false });
 
@@ -70,7 +71,7 @@ export function step(b: BoatState, inp: Input, w: Wind, dt: number, canMove = tr
   b.twd = w.dir; b.tws = w.speed;
   b.twa = norm180(w.dir - b.heading);
   const atwa = Math.abs(b.twa);
-  b.stalled = atwa < NO_GO;
+  b.stalled = atwa < NO_GO && !inp.motor;
 
   // ── sail trim ──
   const idealM = idealBoom(atwa);
@@ -105,12 +106,11 @@ export function step(b: BoatState, inp: Input, w: Wind, dt: number, canMove = tr
   if (canMove) {
     const polar = polarSpeed(atwa) * 7.2 * Math.pow(wsRel, 0.75);     // ~7.2 kt hull speed-ish at 12 kt on best angle
     target = b.stalled ? 0 : polar * b.eff * (1 - Math.min(0.35, Math.abs(b.heel) / 90));
-    if (inp.motor) target = Math.max(target, inp.throttle >= 0 ? inp.throttle * 5.5 : inp.throttle * 2.5);
-    if (inp.motor && inp.throttle < 0) target = inp.throttle * 2.5;
+    if (inp.motor) target = inp.throttle >= 0 ? inp.throttle * 5.5 : inp.throttle * 2.5;   // under engine the sails don't drive the boat
   }
-  const tau = target > b.speed ? 5.5 : 3.2;
+  const tau = target > b.speed ? 5.5 : b.stalled ? 9 : 3.2;   // momentum carries the boat through the no-go zone
   b.speed += (target - b.speed) * (1 - Math.exp(-dt / tau));
-  if (b.stalled && !inp.motor) b.speed *= Math.exp(-dt * 0.12);
+  if (b.stalled && !inp.motor) b.speed *= Math.exp(-dt * 0.04);
   b.slam = Math.max(0, b.slam - dt * 1.4);
   if (b.slam > 0.6) b.speed *= Math.exp(-dt * 1.0);
 
@@ -124,10 +124,11 @@ export function step(b: BoatState, inp: Input, w: Wind, dt: number, canMove = tr
   // ── rudder & turning ──
   const rr = 1.8;                                                        // rudder rate (units/s)
   b.rudder += clamp(inp.rudder - b.rudder, -rr * dt, rr * dt);
-  const flow = Math.max(Math.abs(b.speed), inp.motor ? Math.abs(inp.throttle) * 2.6 : 0);
+  const flow = Math.max(Math.abs(b.speed), inp.motor ? Math.abs(inp.throttle) * 2.6 : 0, b.stalled ? 1.6 : 0);
   let turn = b.rudder * 32 * (flow / (flow + 1.8)) * (canMove ? 1 : 0);   // deg/s
   turn += side * clamp(Math.abs(b.heel) / 30, 0, 1) * 0.45 * Math.min(1, Math.abs(b.speed) / 5); // weather helm: a heeled boat rounds up
-  b.heading = norm360(b.heading + turn * dt);
+  b.yaw += (turn - b.yaw) * (1 - Math.exp(-dt / 0.7));
+  b.heading = norm360(b.heading + b.yaw * dt);
 
   // ── position (with a little leeway) ──
   const lee = clamp(Math.abs(b.heel) * 0.1, 0, 3.2) * (b.speed > 0.5 ? 1 : 0);

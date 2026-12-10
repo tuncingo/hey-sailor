@@ -957,7 +957,8 @@
    "freeDesc": "Read the wind, trim the sheets, steer.",
    "freeLocked": "Prepare the boat first",
    "academy": "Sailing Academy",
-   "academySoon": "Instructor-led lessons and certificate – coming soon"
+   "academySoon": "Instructor-led lessons and certificate – coming soon",
+   "academyDesc": "6 instructor-led lessons, a docking & mooring final, and a certificate"
   },
   "prep": {
    "title": "Prepare the boat",
@@ -1049,6 +1050,198 @@
    "chase": "Chase",
    "helm": "Helm",
    "top": "Top"
+  },
+  "academy": {
+   "intro": "In each lesson the instructor demonstrates first, then you try. Pass all 6 lessons to unlock the docking & mooring final.",
+   "progress": "{{n}}/{{total}} lessons done",
+   "final": "Final",
+   "dockLocked": "Complete the 6 lessons first",
+   "helm": {
+    "title": "Helm",
+    "sub": "Turning and holding a heading",
+    "goal": "Starboard helm turns the bow right, port helm turns it left. Change course and settle on the new heading.",
+    "demo": [
+     "The helm is the boat’s steering. First I hold my heading steady.",
+     "I turn to starboard (right): the bow swings right. Target heading 130°.",
+     "Now to port (left): target heading 60°.",
+     "When I release the helm the boat holds its heading. Small corrections are enough."
+    ],
+    "goals": [
+     "Steer to 130° and hold for 3 s",
+     "Steer to 60° and hold for 3 s",
+     "Steer to 90° and hold for 3 s"
+    ],
+    "hints": {
+     "stbd": "Turn the helm to starboard (right).",
+     "port": "Turn the helm to port (left).",
+     "hold": "Good, hold that heading!"
+    }
+   },
+   "trim": {
+    "title": "Sail trim",
+    "sub": "Set the sails with the sheets",
+    "goal": "The heading is fixed; you trim the mainsheet and jib sheet. Sheet in a luffing sail, but avoid oversheeting.",
+    "demo": [
+     "The sails are eased too far: they flog and the boat is slow.",
+     "I sheet in: the flogging stops.",
+     "At ideal trim the bar turns green and speed climbs. Oversheet and the sail stalls."
+    ],
+    "goals": [
+     "Stop the sails flogging",
+     "Keep trim above 90% for 5 s"
+    ],
+    "hints": {
+     "luff": "The sail is luffing: sheet in.",
+     "tight": "Sheeted too tight: ease a little.",
+     "tune": "Aim for the green mark; fine-tune.",
+     "hold": "Perfect, hold it!"
+    }
+   },
+   "tack": {
+    "title": "Tack",
+    "sub": "Turn the bow through the wind to change tack",
+    "goal": "Sailing close-hauled, turn toward the wind, take the bow through it and build speed on the new tack.",
+    "demo": [
+     "I’m close-hauled. Ready about? Tacking!",
+     "I turn toward the wind; the sails flog as the bow passes through.",
+     "On the new tack I trim the sheets and speed builds back up."
+    ],
+    "goals": [
+     "Sail close-hauled (45–70°)",
+     "Take the bow through the wind (tack)",
+     "Get above 3 knots on the new tack"
+    ],
+    "hints": {
+     "hold": "Get ready; turn the helm toward the wind.",
+     "close": "Sail 45–70° off the wind: close-hauled.",
+     "turn": "Keep turning toward the wind.",
+     "irons": "You’re stuck head to wind: keep turning toward the new tack.",
+     "trim": "Trim the sheets so speed builds."
+    }
+   },
+   "jibe": {
+    "title": "Jibe",
+    "sub": "Turn the stern through the wind to change tack",
+    "goal": "On a run the boom swings across. Sheet in first, then turn, then ease on the new tack.",
+    "demo": [
+     "Before the jibe I sheet in: the boom comes to the centre and the swing is gentler.",
+     "I turn; as the stern passes through the wind the boom crosses.",
+     "On the new tack I ease the sheet out again."
+    ],
+    "goals": [
+     "Sheet in (boom to the centre)",
+     "Jibe",
+     "Keep the boom swing gentle"
+    ],
+    "hints": {
+     "sheet": "Sheet in the mainsheet first!",
+     "turn": "Now turn the helm to jibe.",
+     "hard": "That was a hard swing; sheet in first next time.",
+     "ok": "A smooth jibe!"
+    }
+   },
+   "upwind": {
+    "title": "Upwind / downwind",
+    "sub": "Zig-zag upwind, wide angles downwind",
+    "goal": "Reach the windward mark by tacking, then return to the leeward mark.",
+    "demo": [
+     "I can’t sail straight into the wind: I sail close-hauled, just outside the no-go zone.",
+     "To make progress I zig-zag by tacking.",
+     "On the new tack I carry on close-hauled.",
+     "Downwind I bear away to a broad reach: sheets eased, speed high."
+    ],
+    "goals": [
+     "Reach the windward (red) mark",
+     "Reach the leeward (yellow) mark"
+    ],
+    "hints": {
+     "beat": "The mark is upwind: zig-zag close-hauled and tack.",
+     "run": "Bear away wide downwind; ease the sheets.",
+     "reach": "Head straight for the mark; trim the sheets."
+    }
+   },
+   "mob": {
+    "title": "Man overboard",
+    "sub": "Quick turn and a safe approach",
+    "goal": "Someone has fallen overboard. Turn back, approach, ease the sheets to kill speed and stop alongside.",
+    "demo": [
+     "Man overboard! I shout “Man overboard!” and keep my eyes on them.",
+     "I turn the boat back and choose an approach angle for the wind.",
+     "On the final approach I ease the sheets: speed drops and I can stop beside them."
+    ],
+    "goals": [
+     "Man overboard: turn back",
+     "Get within 30 m",
+     "Stop within 6 m, under 1.5 knots"
+    ],
+    "hints": {
+     "wait": "Keep sailing… (you’ll be told when someone falls)",
+     "beat": "The course to them is upwind: zig-zag.",
+     "turn": "Turn the bow toward them.",
+     "ease": "Too fast! Ease the sheets and slow down.",
+     "approach": "Close in, ease the sheets and stop alongside."
+    }
+   },
+   "dock": {
+    "title": "Docking & mooring",
+    "sub": "Final: come alongside and tie up",
+    "goal": "Under engine, come alongside parallel to the green area and stop. Then pick the right knot for each line.",
+    "demo": [
+     "Approaching the pontoon under engine; sails down, light throttle.",
+     "I come in parallel and reduce speed with the throttle; I’ll stop right in the green area.",
+     "Stopped. Now it’s time to tie the lines."
+    ],
+    "goals": [
+     "Get within 25 m of the green area",
+     "Come in parallel (within 20°)",
+     "Stay under 0.8 knots for 3 s"
+    ],
+    "hints": {
+     "approach": "Open the throttle and head for the green area.",
+     "slow": "Slow down: cut the throttle, use reverse if needed.",
+     "align": "Turn parallel to the pontoon (90° or 270°).",
+     "brake": "Still too fast: use reverse.",
+     "hold": "Great, hold it!"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Lesson",
+   "watch": "Watch the instructor",
+   "skipTry": "Skip the demo, let me try",
+   "skip": "Skip",
+   "yourTurn": "Your turn!",
+   "yourTurnText": "Try what you saw. The goals are shown at the top.",
+   "try": "I’ll try",
+   "again": "Watch the demo again",
+   "passed": "Lesson complete!",
+   "failed": "A bit more practice",
+   "passText": "{{n}}% was needed; you passed.",
+   "failText": "You need at least {{n}}% to pass. Try again!",
+   "retry": "Try again",
+   "next": "Next lesson",
+   "backList": "Back to lessons",
+   "cert": "View certificate",
+   "instructor": "Instructor",
+   "target": "Target",
+   "dockBreak": "Docking {{dock}}% · Knots {{knots}}/3"
+  },
+  "moor": {
+   "title": "Tie up the lines",
+   "intro": "The boat is at the pontoon. Choose the right knot for each line.",
+   "q": [
+    "Which knot secures the bow line to the pontoon ring so it won’t slip but unties easily?",
+    "Which knot quickly hangs a fender on the rail?",
+    "Which stopper knot do you tie in the end of a line so it can’t run out through a block?"
+   ]
+  },
+  "cert": {
+   "title": "Level 3 Certificate",
+   "givenTo": "This certificate is awarded to",
+   "text": "for successfully completing all lessons and the docking final in the 3D sailing simulator.",
+   "score": "Average score: {{n}}%",
+   "save": "Save as image",
+   "print": "Print"
   }
  }
 }

@@ -957,7 +957,8 @@
    "freeDesc": "Rüzgârı oku, şotları ayarla, dümeni tut.",
    "freeLocked": "Önce tekneyi neta etmelisin",
    "academy": "Seyir Akademisi",
-   "academySoon": "Eğitmenli dersler ve sertifika – yakında"
+   "academySoon": "Eğitmenli dersler ve sertifika – yakında",
+   "academyDesc": "Eğitmenle 6 ders, yanaşma-bağlama finali ve sertifika"
   },
   "prep": {
    "title": "Tekneyi neta et",
@@ -1049,6 +1050,198 @@
    "chase": "Arkadan",
    "helm": "Dümen başı",
    "top": "Kuşbakışı"
+  },
+  "academy": {
+   "intro": "Her derste önce eğitmen gösterir, sonra sen denersin. 6 dersi geçince yanaşma-bağlama finali açılır.",
+   "progress": "{{n}}/{{total}} ders tamam",
+   "final": "Final",
+   "dockLocked": "Önce 6 dersi tamamla",
+   "helm": {
+    "title": "Dümen",
+    "sub": "Rotayı çevirmek ve tutmak",
+    "goal": "Dümeni sancağa çevirince pruva sağa, iskeleye çevirince sola döner. Rota değiştirip yeni rotada kal.",
+    "demo": [
+     "Dümen teknenin direksiyonudur. Önce rotayı sabit tutuyorum.",
+     "Dümeni sancağa (sağa) yatırıyorum: pruva sağa döner. Hedef rota 130°.",
+     "Şimdi iskeleye (sola) yatırıyorum: hedef rota 60°.",
+     "Dümeni bırakınca tekne rotada kalır. Küçük düzeltmeler yeterli."
+    ],
+    "goals": [
+     "Rotayı 130°'ye getir ve 3 sn tut",
+     "Rotayı 60°'ye getir ve 3 sn tut",
+     "Rotayı 90°'ye getir ve 3 sn tut"
+    ],
+    "hints": {
+     "stbd": "Dümeni sancağa (sağa) çevir.",
+     "port": "Dümeni iskeleye (sola) çevir.",
+     "hold": "Güzel, rotayı koru!"
+    }
+   },
+   "trim": {
+    "title": "Yelken ayarı (trim)",
+    "sub": "Şotla yelkeni rüzgâra göre ayarla",
+    "goal": "Rota sabit kalır; sen grandi ve flok şotlarını ayarlarsın. Çırpan yelkeni sık, aşırı sıkmaktan kaçın.",
+    "demo": [
+     "Yelkenler fazla açık: çırpıyor, tekne yavaş.",
+     "Şotu sıkıyorum: çırpma duruyor.",
+     "İdeal ayarda ayar çubuğu yeşil olur ve hız artar. Çok sıkarsam yelken hava almaz."
+    ],
+    "goals": [
+     "Yelkenin çırpmasını durdur",
+     "Ayarı %90 üstünde 5 sn tut"
+    ],
+    "hints": {
+     "luff": "Yelken çırpıyor: şotu sık.",
+     "tight": "Şot fazla sıkı: biraz laçka et.",
+     "tune": "Yeşil işareti hedefle; ayarı incelt.",
+     "hold": "Mükemmel, böyle tut!"
+    }
+   },
+   "tack": {
+    "title": "Tramola",
+    "sub": "Pruvayı rüzgârdan geçirerek amura değiştir",
+    "goal": "Orsada seyrederken dümeni rüzgâra doğru çevir, pruva rüzgârı geçsin, yeni amurda hızı topla.",
+    "demo": [
+     "Orsada seyrediyorum. Hazır mısınız? Tramola!",
+     "Dümeni rüzgâra doğru çeviriyorum; pruva rüzgârı geçerken yelkenler çırpar.",
+     "Yeni amurda şotları ayarlıyorum; hız toparlanıyor."
+    ],
+    "goals": [
+     "Orsada (45–70°) seyret",
+     "Pruvayı rüzgârdan geçir (tramola)",
+     "Yeni amurda 3 knot üstüne çık"
+    ],
+    "hints": {
+     "hold": "Hazır ol; dümeni rüzgâra doğru çevir.",
+     "close": "Rüzgâra 45–70° aç, orsa rotası al.",
+     "turn": "Dümeni rüzgâra doğru çevirmeye devam et.",
+     "irons": "Rüzgâra dönük kaldın: pruvayı yeni amura doğru çevirmeye devam et.",
+     "trim": "Şotları ayarla, hız toplansın."
+    }
+   },
+   "jibe": {
+    "title": "Kavança",
+    "sub": "Kıçı rüzgârdan geçirerek amura değiştir",
+    "goal": "Pupada bumba karşıya savrulur. Önce şotu sık, sonra dümeni çevir, yeni amurda şotu aç.",
+    "demo": [
+     "Kavançadan önce şotu sıkıyorum: bumba ortaya gelir, savrulma yumuşar.",
+     "Dümeni çeviriyorum; kıç rüzgârı geçerken bumba karşıya geçer.",
+     "Yeni amurda şotu tekrar açıyorum."
+    ],
+    "goals": [
+     "Şotu sık (bumba ortaya)",
+     "Kavança et",
+     "Savrulmayı hafif tut"
+    ],
+    "hints": {
+     "sheet": "Önce grandi şotunu sık!",
+     "turn": "Şimdi dümeni çevirerek kavança et.",
+     "hard": "Savrulma sert oldu; bir dahaki sefere önce şotu sık.",
+     "ok": "Yumuşak bir kavança!"
+    }
+   },
+   "upwind": {
+    "title": "Rüzgâr üstü / altı",
+    "sub": "Orsada zikzak, rüzgâr altında geniş rota",
+    "goal": "Rüzgâr üstündeki şamandıraya tramolalarla ulaş, sonra rüzgâr altındaki şamandıraya dön.",
+    "demo": [
+     "Rüzgâra doğru direkt gidemem: orsada, yasak bölgenin dışında seyrediyorum.",
+     "Zikzak çizerek ilerlemek için tramola atıyorum.",
+     "Yeni amurda orsaya devam ediyorum.",
+     "Rüzgâr altına geniş apaz ile iniyorum; şotlar açık, hız yüksek."
+    ],
+    "goals": [
+     "Rüzgâr üstü (kırmızı) şamandıraya ulaş",
+     "Rüzgâr altı (sarı) şamandıraya ulaş"
+    ],
+    "hints": {
+     "beat": "Şamandıra rüzgârın içinde: orsada zikzak yap, tramola at.",
+     "run": "Rüzgâr altına geniş açıyla in; şotu aç.",
+     "reach": "Doğrudan şamandıraya yönel; şotu ayarla."
+    }
+   },
+   "mob": {
+    "title": "Adam denize düştü",
+    "sub": "Hızlı dönüş ve güvenli yaklaşma",
+    "goal": "Biri denize düştü. Rotanı çevir, ona yaklaş; yaklaşırken şotları aç, hızı kes ve yanına dur.",
+    "demo": [
+     "Adam denize düştü! \"Adam denize!\" diye bağırıyorum, gözümü ondan ayırmıyorum.",
+     "Tekneyi çevirip ona dönüyorum; rüzgâra göre yaklaşım rotası seçiyorum.",
+     "Yaklaşırken şotları açıyorum: hız düşer ve yanında durabilirim."
+    ],
+    "goals": [
+     "Adam denize düştü: dönüş yap",
+     "30 m içine yaklaş",
+     "6 m içinde 1,5 knot altında dur"
+    ],
+    "hints": {
+     "wait": "Seyret… (adam düşünce haber verilecek)",
+     "beat": "Ona giden rota rüzgârın içinde: zikzak yap.",
+     "turn": "Pruvayı ona çevir.",
+     "ease": "Çok hızlısın! Şotları aç, hızı kes.",
+     "approach": "Yaklaş, şotları aç ve yanında dur."
+    }
+   },
+   "dock": {
+    "title": "Yanaşma ve bağlama",
+    "sub": "Final: iskeleye yanaş, halatları bağla",
+    "goal": "Motoru kullanarak yeşil alana paralel yanaş, durdur. Sonra halatlar için doğru düğümü seç.",
+    "demo": [
+     "Motorla iskeleye yaklaşıyorum; yelkenler indi, gaz hafif.",
+     "İskeleye paralel gelip gazı kısarak hızı azaltıyorum; tam yeşil alanda duracağım.",
+     "Durdum. Şimdi halatları bağlama zamanı."
+    ],
+    "goals": [
+     "Yeşil alana 25 m yaklaş",
+     "İskeleye paralel gel (20° içinde)",
+     "0,8 knot altında 3 sn dur"
+    ],
+    "hints": {
+     "approach": "Gazı aç ve yeşil alana yönel.",
+     "slow": "Yavaşla: gazı kes, gerekirse geri vites ver.",
+     "align": "Pruvayı iskeleye paralel çevir (90° ya da 270°).",
+     "brake": "Hâlâ çok hızlısın: geri vites ver.",
+     "hold": "Süper, böyle tut!"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Ders",
+   "watch": "Eğitmeni izle",
+   "skipTry": "Demoyu atla, ben deneyeyim",
+   "skip": "Atla",
+   "yourTurn": "Sıra sende!",
+   "yourTurnText": "Gördüklerini kendin dene. Hedefler ekranın üstünde.",
+   "try": "Ben denerim",
+   "again": "Demoyu tekrar izle",
+   "passed": "Ders tamam!",
+   "failed": "Biraz daha çalışmalısın",
+   "passText": "En az %{{n}} gerekiyordu, geçtin.",
+   "failText": "Geçmek için en az %{{n}} gerekiyor. Tekrar dene!",
+   "retry": "Tekrar dene",
+   "next": "Sonraki ders",
+   "backList": "Derslere dön",
+   "cert": "Sertifikayı gör",
+   "instructor": "Eğitmen",
+   "target": "Hedef",
+   "dockBreak": "Yanaşma %{{dock}} · Düğümler {{knots}}/3"
+  },
+  "moor": {
+   "title": "Halatları bağla",
+   "intro": "Tekne iskelede. Her halat için doğru düğümü seç.",
+   "q": [
+    "Baş halatını iskele halkasına kaymayacak, ama kolay çözülecek şekilde bağlamak için hangi düğüm?",
+    "Usturmaçayı korkuluğa çabucak asmak için hangi düğüm?",
+    "Halatın ucu bloktan kaçmasın diye uca hangi durdurucu düğümü atarsın?"
+   ]
+  },
+  "cert": {
+   "title": "Seviye 3 Sertifikası",
+   "givenTo": "Bu sertifika şu kişiye verilmiştir:",
+   "text": "3B tekne simülasyonunda tüm dersleri ve yanaşma finalini başarıyla tamamladı.",
+   "score": "Ortalama başarı: %{{n}}",
+   "save": "Resim olarak kaydet",
+   "print": "Yazdır"
   }
  }
 }
