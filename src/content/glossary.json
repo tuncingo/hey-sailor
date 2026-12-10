@@ -1,0 +1,170 @@
+[
+ {
+  "id": "hull",
+  "cat": "boat"
+ },
+ {
+  "id": "bow",
+  "cat": "boat"
+ },
+ {
+  "id": "stern",
+  "cat": "boat"
+ },
+ {
+  "id": "port",
+  "cat": "boat"
+ },
+ {
+  "id": "starboard",
+  "cat": "boat"
+ },
+ {
+  "id": "keel",
+  "cat": "boat"
+ },
+ {
+  "id": "rudder",
+  "cat": "boat"
+ },
+ {
+  "id": "tiller",
+  "cat": "boat"
+ },
+ {
+  "id": "mast",
+  "cat": "boat"
+ },
+ {
+  "id": "boom",
+  "cat": "boat"
+ },
+ {
+  "id": "mainsail",
+  "cat": "boat"
+ },
+ {
+  "id": "jib",
+  "cat": "boat"
+ },
+ {
+  "id": "halyard",
+  "cat": "boat"
+ },
+ {
+  "id": "sheet",
+  "cat": "boat"
+ },
+ {
+  "id": "winch",
+  "cat": "boat"
+ },
+ {
+  "id": "cleat",
+  "cat": "boat"
+ },
+ {
+  "id": "fender",
+  "cat": "boat"
+ },
+ {
+  "id": "windward",
+  "cat": "sailing"
+ },
+ {
+  "id": "leeward",
+  "cat": "sailing"
+ },
+ {
+  "id": "tack",
+  "cat": "sailing"
+ },
+ {
+  "id": "jibe",
+  "cat": "sailing"
+ },
+ {
+  "id": "closehauled",
+  "cat": "sailing"
+ },
+ {
+  "id": "beamreach",
+  "cat": "sailing"
+ },
+ {
+  "id": "broadreach",
+  "cat": "sailing"
+ },
+ {
+  "id": "run",
+  "cat": "sailing"
+ },
+ {
+  "id": "nogo",
+  "cat": "sailing"
+ },
+ {
+  "id": "apparent",
+  "cat": "sailing"
+ },
+ {
+  "id": "trueWind",
+  "cat": "sailing"
+ },
+ {
+  "id": "heel",
+  "cat": "sailing"
+ },
+ {
+  "id": "luff",
+  "cat": "sailing"
+ },
+ {
+  "id": "reef",
+  "cat": "sailing"
+ },
+ {
+  "id": "telltale",
+  "cat": "sailing"
+ },
+ {
+  "id": "knot",
+  "cat": "weather"
+ },
+ {
+  "id": "beaufort",
+  "cat": "weather"
+ },
+ {
+  "id": "helm",
+  "cat": "safety"
+ },
+ {
+  "id": "mooring",
+  "cat": "safety"
+ },
+ {
+  "id": "anchor",
+  "cat": "safety"
+ },
+ {
+  "id": "lifejacket",
+  "cat": "safety"
+ },
+ {
+  "id": "mob",
+  "cat": "safety"
+ },
+ {
+  "id": "mayday",
+  "cat": "safety"
+ },
+ {
+  "id": "bearing",
+  "cat": "safety"
+ },
+ {
+  "id": "gust",
+  "cat": "weather"
+ }
+]

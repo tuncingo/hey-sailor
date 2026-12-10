@@ -1,0 +1,80 @@
+import { create } from 'zustand';
+
+export type Lang = 'tr' | 'en' | 'fr' | 'it' | 'es' | 'ru';
+export const LANGS: { code: Lang; native: string }[] = [
+  { code: 'tr', native: 'Türkçe' },
+  { code: 'en', native: 'English' },
+  { code: 'fr', native: 'Français' },
+  { code: 'it', native: 'Italiano' },
+  { code: 'es', native: 'Español' },
+  { code: 'ru', native: 'Русский' },
+];
+
+export interface Persisted {
+  name: string;
+  lang: Lang;
+  onboarded: boolean;
+  lessons: Record<string, number>; // lessonId -> best score %
+  examBest: number;
+  examPassed: boolean;
+  knots: string[]; // Level 2 (stage 2)
+  certL3: boolean; // Level 3 (stage 4)
+  easyMode: boolean;
+  quality: 'auto' | 'low' | 'high';
+}
+
+const KEY = 'heysailor.v2';
+const defaults: Persisted = {
+  name: '', lang: 'tr', onboarded: false, lessons: {}, examBest: 0, examPassed: false,
+  knots: [], certL3: false, easyMode: false, quality: 'auto',
+};
+
+function load(): Persisted {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (raw) return { ...defaults, ...JSON.parse(raw) };
+  } catch { /* storage unavailable */ }
+  return { ...defaults };
+}
+function save(s: Persisted) {
+  try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* ignore */ }
+}
+
+interface Actions {
+  update: (p: Partial<Persisted>) => void;
+  setLesson: (id: string, pct: number) => void;
+  setExam: (pct: number, passed: boolean) => void;
+  reset: () => void;
+}
+export const useStore = create<Persisted & Actions>((set, get) => {
+  const commit = (p: Partial<Persisted>) => {
+    set(p);
+    const { update, setLesson, setExam, reset, ...data } = get();
+    void update; void setLesson; void setExam; void reset;
+    save(data as Persisted);
+  };
+  return {
+    ...load(),
+    update: commit,
+    setLesson: (id, pct) => {
+      const prev = get().lessons[id] ?? 0;
+      commit({ lessons: { ...get().lessons, [id]: Math.max(prev, pct) } });
+    },
+    setExam: (pct, passed) => commit({ examBest: Math.max(get().examBest, pct), examPassed: get().examPassed || passed }),
+    reset: () => commit({ ...defaults }),
+  };
+});
+
+export const LESSON_PASS = 66; // % required to complete a lesson quiz
+export const EXAM_PASS = 70;
+
+export function levelStatus(s: Persisted, lessonCount: number) {
+  const lessonsDone = Object.values(s.lessons).filter((v) => v >= LESSON_PASS).length;
+  const l1 = s.examPassed;
+  const l2 = s.knots.length >= 6;
+  return {
+    lessonsDone, lessonCount,
+    unlocked: { 1: true, 2: l1, 3: l1 && l2, 4: l1 && l2 && s.certL3 } as Record<number, boolean>,
+    done: { 1: l1, 2: l2, 3: s.certL3, 4: false } as Record<number, boolean>,
+  };
+}

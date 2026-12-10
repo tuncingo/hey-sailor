@@ -1,0 +1,276 @@
+{
+  "ui": { "back": "Retour", "glossary": "Lexique", "settings": "Réglages" },
+  "app": { "name": "Hey Sailor", "tagline": "Apprends la voile pas à pas. Pour le plaisir, sans prise de tête." },
+  "onb": {
+    "title": "Bienvenue à bord !",
+    "sub": "Faisons connaissance et prenons le large.",
+    "nameLabel": "Comment t’appelles-tu ?",
+    "namePh": "ex. Léo",
+    "langLabel": "Langue",
+    "start": "Appareillons",
+    "local": "Tes données restent uniquement sur cet appareil."
+  },
+  "map": {
+    "hello": "Salut {{name}} !",
+    "sub": "Ton voyage à la voile commence ici. Termine les niveaux dans l’ordre.",
+    "title": "Ta carte de voyage",
+    "level": "NIVEAU",
+    "done": "Terminé",
+    "soon": "Bientôt",
+    "soonText": "Ce niveau ouvrira dans une prochaine mise à jour. Reste à l’écoute !",
+    "lock2": "Réussis l’examen final du niveau 1",
+    "lock3": "Apprends tous les nœuds",
+    "lock4": "Obtiens le certificat du niveau 3"
+  },
+  "levels": {
+    "1": { "title": "Théorie", "desc": "Bateau, vent, règles et sécurité" },
+    "2": { "title": "Nœuds de marin", "desc": "6 nœuds essentiels en animation 3D" },
+    "3": { "title": "Simulateur 3D", "desc": "Prends la barre et navigue pour de vrai" },
+    "4": { "title": "Vraies routes", "desc": "Prépare et navigue des routes sur de vraies côtes" }
+  },
+  "quiz": {
+    "progress": "Question {{n}}/{{total}}", "correct": "Exact !", "wrong": "Pas tout à fait.", "next": "Suivant", "finish": "Terminer",
+    "pass": "Bravo !", "fail": "Continue à t’entraîner", "retry": "Réessayer", "continue": "Continuer"
+  },
+  "l1": {
+    "progress": "{{done}}/{{total}} leçons terminées", "lesson": "Leçon", "startQuiz": "Faire le mini-quiz",
+    "lessonPass": "Leçon terminée !", "lessonFail": "Il faut au moins 2 bonnes réponses. Relis la leçon et réessaie.",
+    "examTitle": "Examen final du niveau 1", "examDesc": "Réussis-le pour débloquer le niveau 2 (70 %).", "examLocked": "Termine d’abord toutes les leçons.",
+    "examRules": "{{n}} questions. Il faut {{pass}} % pour réussir.", "examStart": "Commencer l’examen",
+    "examPass": "Réussi ! Le niveau 2 est ouvert.", "examFail": "Il faut 70 % pour réussir. Revois les leçons et réessaie.",
+    "examPassedTitle": "Bravo, niveau 1 terminé !", "examPassedText": "Le niveau 2 — Nœuds de marin est débloqué.", "toMap": "Retour à la carte",
+    "glossDesc": "Termes de voile — en 6 langues",
+    "lessons": {
+      "parts": {
+        "title": "Les parties du bateau", "sub": "De la coque à la voile : fais connaissance avec ton bateau.",
+        "s": [
+          { "h": "Coque et directions", "p": "Le corps principal du bateau est la coque. L’avant est la proue et l’arrière la poupe. Face à la proue, le côté gauche est bâbord et le côté droit est tribord." },
+          { "h": "Sous l’eau : quille et safran", "p": "La quille maintient le bateau droit et l’empêche de dériver. Le safran est la pale immergée qui change la direction. On le commande avec une barre franche ou une barre à roue." },
+          { "h": "Mât, bôme et voiles", "p": "Le mât porte les voiles. La grand-voile est derrière le mât, son bord inférieur tenu par la bôme. Le foc est devant le mât, fixé à l’étai. Une drisse hisse la voile ; une écoute la règle." }
+        ],
+        "tip": "À bord, il n’y a pas de ‘cordes’ ! Chaque bout a un nom et un rôle : les drisses hissent, les écoutes règlent.",
+        "q": {
+          "q1": { "q": "Face à la proue, comment s’appelle le côté droit ?", "o": ["Tribord", "Bâbord", "Poupe", "Bôme"], "e": "Face à l’avant, la droite est tribord et la gauche est bâbord." },
+          "q2": { "q": "Comment s’appelle le bout qui hisse une voile ?", "o": ["Écoute", "Drisse", "Défense", "Barre franche"], "e": "La drisse hisse la voile ; l’écoute la règle. Une défense est un pare-battage gonflable." },
+          "q3": { "q": "Quelle partie stabilise le bateau et l’empêche de dériver ?", "o": ["Quille", "Bôme", "Foc", "Mât"], "e": "La quille immergée équilibre le bateau et limite la dérive." }
+        }
+      },
+      "wind": {
+        "title": "Vent et allures", "sub": "Le mot le plus important en voile : le vent.",
+        "s": [
+          { "h": "D’où vient le vent ?", "p": "En voile, le vent se nomme toujours d’après sa provenance. Le côté d’où vient le vent est le côté au vent, le côté abrité est sous le vent. Lire l’angle du vent est la base de tout." },
+          { "h": "Les allures", "p": "L’angle entre ton cap et le vent donne l’allure : près (~45°), petit largue, travers (90°), grand largue et vent arrière (180°). Le travers et le grand largue sont souvent les plus rapides." },
+          { "h": "La zone interdite", "p": "De chaque côté du vent se trouve une zone d’environ 45° : la zone interdite. Les voiles ne portent plus et le bateau s’arrête. Pour remonter au vent, on zigzague ; chaque changement de bord face au vent est un virement de bord." }
+        ],
+        "tip": "Joue avec le curseur ci-dessous : vois la vitesse tomber à zéro quand le bateau entre dans la zone interdite.",
+        "q": {
+          "q1": { "q": "À quelle allure le vent vient-il exactement du côté (environ 90°) ?", "o": ["Au près", "Au travers", "Vent arrière", "Grand largue"], "e": "Un vent venant pile de côté, c’est le travers." },
+          "q2": { "q": "À partir de quel angle approximatif ne peut-on plus remonter vers le vent (zone interdite) ?", "o": ["Moins d’environ 45°", "Moins d’environ 90°", "Moins d’environ 135°", "Moins d’environ 180°"], "e": "Un voilier remonte à environ 40–45° du vent ; plus près, les voiles ne portent pas." },
+          "q3": { "q": "Comment appelle-t-on le côté d’où vient le vent ?", "o": ["Sous le vent", "Au vent", "Tribord", "Proue"], "e": "Le côté du vent est ‘au vent’ ; le côté abrité est ‘sous le vent’." }
+        }
+      },
+      "trim": {
+        "title": "Réglage des voiles", "sub": "Bien régler les écoutes et le bateau file.",
+        "s": [
+          { "h": "Pourquoi une voile avance", "p": "Le vent glisse des deux côtés de la voile comme sur une aile d’avion. La différence de pression tire le bateau vers l’avant. L’angle de la voile par rapport au vent se règle avec l’écoute." },
+          { "h": "Régler : choquer et border", "p": "Règle : choque l’écoute jusqu’à ce que la voile faseye (luff), puis borde juste assez pour que cela cesse. Au près les écoutes sont bordées ; vent arrière elles sont choquées." },
+          { "h": "Penons et gîte", "p": "Les petits rubans sur la voile (penons) montrent l’écoulement de l’air : s’ils flottent droit des deux côtés, le réglage est bon. Si le bateau gîte trop, choque l’écoute ou prends un ris." }
+        ],
+        "tip": "Change l’angle du vent et l’écoute ci-dessous ; la couleur de la voile indique si le réglage est bon.",
+        "q": {
+          "q1": { "q": "Ton cap est bon mais l’avant de la voile faseye. Que fais-tu ?", "o": ["Border un peu l’écoute", "Choquer l’écoute", "Affaler la voile", "Venir vers le vent"], "e": "Le faseyement signifie que la voile est trop lâche ; borde jusqu’à ce qu’il cesse." },
+          "q2": { "q": "Le bateau gîte trop. Premier réflexe ?", "o": ["Choquer l’écoute", "Border l’écoute", "Accélérer", "Démarrer le moteur"], "e": "Choquer l’écoute laisse échapper du vent et le bateau se redresse." },
+          "q3": { "q": "Au vent arrière, comment doivent être les écoutes ?", "o": ["Complètement bordées", "Choquées", "Peu importe", "Amarrées"], "e": "Avec le vent dans le dos, les voiles sont ouvertes en grand." }
+        }
+      },
+      "sides": {
+        "title": "Bâbord, tribord et feux", "sub": "Une méthode sûre pour ne plus confondre gauche et droite.",
+        "s": [
+          { "h": "Bâbord et tribord", "p": "Face à la proue, le côté gauche est bâbord et le côté droit est tribord. Bâbord est rouge, tribord est vert. Astuce : bâbord = rouge = gauche." },
+          { "h": "Feux de navigation", "p": "La nuit, les feux colorés d’un bateau indiquent sa route : vert à tribord, rouge à bâbord, feu blanc à l’arrière. Si tu vois à la fois le rouge et le vert, le bateau vient droit sur toi." },
+          { "h": "Pourquoi c’est important", "p": "Les ordres et les règles utilisent toujours bâbord et tribord, car ‘gauche’ et ‘droite’ dépendent de la direction où l’on regarde ; bâbord et tribord sont fixes par rapport au bateau." }
+        ],
+        "tip": "Fais tourner l’observateur autour du bateau dans le schéma et regarde quels feux sont visibles.",
+        "q": {
+          "q1": { "q": "Quelle couleur marque bâbord ?", "o": ["Rouge", "Vert", "Blanc", "Bleu"], "e": "Bâbord est rouge, tribord est vert." },
+          "q2": { "q": "La nuit, tu ne vois que le feu vert d’un bateau en face. Quel côté te montre-t-il ?", "o": ["Son tribord", "Son bâbord", "Sa poupe", "Sa proue"], "e": "Le feu vert est à tribord : tu vois donc son côté tribord." },
+          "q3": { "q": "Tu vois à la fois le feu rouge et le feu vert d’un autre bateau. Que cela signifie-t-il ?", "o": ["Il vient droit sur toi", "Il s’éloigne", "Il est au mouillage", "Il tourne de côté"], "e": "Voir les deux feux de côté ensemble signifie que le bateau arrive de face." }
+        }
+      },
+      "row": {
+        "title": "Règles de priorité", "sub": "Qui s’écarte et qui garde sa route ?",
+        "s": [
+          { "h": "Pourquoi des règles ?", "p": "Il n’y a pas de feux tricolores en mer ; les collisions sont évitées parce que tout le monde connaît les mêmes règles (RIPAM). Un bateau s’écarte, l’autre garde son cap et sa vitesse." },
+          { "h": "Règles pour les voiliers", "p": "1) Amures opposées : le bateau tribord amures est prioritaire sur le bateau bâbord amures. 2) Même amure : le bateau au vent s’écarte de celui sous le vent. 3) Le bateau qui rattrape s’écarte. Ton amure est le côté d’où vient le vent." },
+          { "h": "Moteur, voile et gros navires", "p": "En général un bateau à moteur s’écarte d’un voilier, mais les grands navires en chenal étroit et les bateaux à capacité de manœuvre restreinte sont prioritaires. Même prioritaire, manœuvre tôt et clairement pour éviter l’abordage." }
+        ],
+        "tip": "Ouvre chaque scénario. Un anneau rouge en pointillés s’écarte ; un anneau vert garde sa route.",
+        "q": {
+          "q1": { "q": "Deux voiliers se croisent : l’un est bâbord amures, l’autre tribord amures. Qui s’écarte ?", "o": ["Celui bâbord amures", "Celui tribord amures", "Le plus gros", "Le plus rapide"], "e": "Le bateau bâbord amures doit s’écarter du bateau tribord amures." },
+          "q2": { "q": "Deux voiliers sont à la même amure. Lequel s’écarte ?", "o": ["Celui au vent", "Celui sous le vent", "Celui de gauche", "Le plus petit"], "e": "À la même amure, le bateau au vent s’écarte du bateau sous le vent." },
+          "q3": { "q": "Un bateau en rattrape un autre par l’arrière. Qui doit s’écarter ?", "o": ["Celui qui rattrape", "Celui qui est rattrapé", "Les deux s’arrêtent", "Celui sous le vent"], "e": "Le bateau qui rattrape s’écarte toujours de celui qui est devant." }
+        }
+      },
+      "safety": {
+        "title": "Sécurité et détresse", "sub": "Gilet, radio et homme à la mer.",
+        "s": [
+          { "h": "Gilet et équipement", "p": "Chacun doit avoir un gilet à sa taille ; on le porte par mauvais temps et la nuit, et on s’attache avec un harnais si nécessaire. À bord : ‘une main pour soi, une main pour le bateau’." },
+          { "h": "Radio et appels de détresse", "p": "En VHF, le canal 16 est le canal de détresse et d’appel. MAYDAY : vie en danger. PAN-PAN : urgence sans danger immédiat pour la vie. SÉCURITÉ : message de sécurité. Donne le nom du bateau, la position et le nombre de personnes." },
+          { "h": "Homme à la mer (MOB)", "p": "Crie ‘Homme à la mer !’, continue de pointer la personne du doigt, lance une bouée et note la position. La manœuvre se fait calmement ; tu la pratiqueras au niveau 3." }
+        ],
+        "tip": "Touche les cartes d’appel pour apprendre quel appel faire dans quelle situation.",
+        "q": {
+          "q1": { "q": "Quel canal VHF est le canal de détresse et d’appel ?", "o": ["Canal 16", "Canal 1", "Canal 72", "Canal 9"], "e": "Le canal 16 est le canal international de détresse, de sécurité et d’appel." },
+          "q2": { "q": "Quel appel lance-t-on quand une vie est en danger ?", "o": ["MAYDAY", "PAN-PAN", "SÉCURITÉ", "Aucun"], "e": "MAYDAY est pour un danger grave et imminent. PAN-PAN est une urgence sans danger de mort." },
+          "q3": { "q": "Quelqu’un tombe à l’eau. Que fais-tu en premier ?", "o": ["Crier, lancer une bouée, garder la personne en vue", "Mouiller l’ancre", "Affaler toutes les voiles d’un coup", "Foncer vers la côte"], "e": "Donne l’alerte, lance la bouée et ne perds jamais la personne de vue ; la manœuvre vient ensuite." }
+        }
+      },
+      "weather": {
+        "title": "Bases de la météo", "sub": "Lis la mer avant de partir.",
+        "s": [
+          { "h": "Vérifier avant de partir", "p": "Avant chaque sortie, consulte la météo : direction et force du vent (nœuds), rafales, vagues et visibilité. Si les prévisions sont mauvaises, rester au port est la meilleure manœuvre." },
+          { "h": "L’échelle de Beaufort", "p": "La force du vent est classée de 0 à 12 sur l’échelle de Beaufort. Les forces 1 à 3 sont idéales pour débuter, 4 est agréable mais demande de l’attention, à partir de 5 il faut réduire la voilure, et dès 6 on reste au port." },
+          { "h": "Les signes de la nature", "p": "Un baromètre qui chute vite, un ciel qui s’assombrit d’un coup ou des rafales qui se multiplient annoncent un changement de temps. Les après-midi d’été, la brise de mer souffle de la mer vers la terre et se renforce." }
+        ],
+        "tip": "Joue avec le curseur : vois comment les vagues et le pavillon changent quand la force Beaufort augmente.",
+        "q": {
+          "q1": { "q": "Le vent est de force 6 Beaufort (fort). Que doit faire un débutant ?", "o": ["Rester au port", "Sortir toutes voiles dehors", "Sortir avec la seule grand-voile", "Faire la course entre amis"], "e": "À partir de la force 6, c’est trop pour un débutant ; rester au port est le plus sûr." },
+          "q2": { "q": "Le baromètre chute rapidement. Que cela signifie-t-il ?", "o": ["Le temps se dégrade", "Le temps s’améliore", "Le vent va tomber", "Rien"], "e": "Une chute rapide de pression annonce généralement du mauvais temps et du vent fort." },
+          "q3": { "q": "Dans un bulletin météo, qu’est-ce qu’une ‘rafale’ ?", "o": ["Une hausse soudaine et brève du vent", "La hauteur des vagues", "Le courant", "Le brouillard"], "e": "Une rafale est un coup de vent soudain qui retombe vite ; garde ton réglage prêt." }
+        }
+      }
+    }
+  },
+  "gloss": {
+    "title": "Lexique de la voile", "search": "Chercher un terme…", "none": "Aucun résultat.", "count": "{{n}} termes",
+    "cat": { "all": "Tous", "boat": "Bateau", "sailing": "Navigation", "weather": "Météo", "safety": "Sécurité" }
+  },
+  "set": {
+    "about": "À propos", "aboutText": "Hey Sailor est conçu pour t’apprendre la voile pas à pas. Tes données sont stockées uniquement sur cet appareil.",
+    "install": "Sur téléphone, utilise ‘Ajouter à l’écran d’accueil’ dans le menu du navigateur pour l’installer comme une appli et l’utiliser hors ligne.",
+    "reset": "Réinitialiser la progression", "resetConfirm": "Toute la progression et ton profil seront supprimés. Es-tu sûr ?"
+  },
+  "d": {
+    "parts": {
+      "cap": "Explore le bateau", "hint": "Touche les points.",
+      "items": {
+        "bow": { "n": "Proue (étrave)", "d": "L’avant du bateau, premier à fendre l’eau." },
+        "stern": { "n": "Poupe", "d": "L’arrière du bateau." },
+        "hull": { "n": "Coque", "d": "Le corps principal du bateau, avec la cabine à l’intérieur. Le bord supérieur est le plat-bord." },
+        "keel": { "n": "Quille", "d": "Le lest immergé : garde le bateau droit et limite la dérive." },
+        "rudder": { "n": "Safran", "d": "La pale immergée qui change la direction du bateau." },
+        "tiller": { "n": "Barre franche", "d": "Le levier qui commande le safran. Pousse-la à gauche et le bateau tourne à droite !" },
+        "mast": { "n": "Mât", "d": "L’espar vertical qui porte les voiles, tenu par des haubans et étais." },
+        "boom": { "n": "Bôme", "d": "L’espar horizontal qui tient le bas de la grand-voile. Attention à la tête !" },
+        "mainsail": { "n": "Grand-voile", "d": "La grande voile derrière le mât ; le moteur principal du bateau." },
+        "jib": { "n": "Foc", "d": "La voile triangulaire devant le mât, fixée à l’étai." },
+        "cockpit": { "n": "Cockpit", "d": "La zone en creux où l’on s’assoit, près de la barre et des écoutes." }
+      }
+    },
+    "wind": {
+      "cap": "Vent et allures", "nogo": "ZONE INTERDITE", "wind": "Vent", "slider": "Angle du bateau par rapport au vent", "port": "Bâbord amures", "stbd": "Tribord amures", "speed": "Vitesse relative",
+      "pos": {
+        "nogo": { "n": "Zone interdite", "d": "Tu es trop près du vent ; les voiles faseyent et le bateau s’arrête. Abats." },
+        "closehauled": { "n": "Au près", "d": "Le plus près possible du vent. Écoutes bordées, le bateau gîte, vitesse moyenne." },
+        "closereach": { "n": "Petit largue", "d": "Près du vent mais confortable. Écoutes encore assez bordées ; la vitesse augmente." },
+        "beam": { "n": "Au travers", "d": "Vent pile de côté. Rapide et facile ; voiles à moitié ouvertes." },
+        "broad": { "n": "Grand largue", "d": "Vent venant de l’arrière du travers. Une des allures les plus rapides et confortables." },
+        "run": { "n": "Vent arrière", "d": "Vent pile par l’arrière. Voiles grandes ouvertes ; attention à l’empannage involontaire." }
+      }
+    },
+    "trim": {
+      "cap": "Réglage de la voile", "wind": "Angle du vent", "sheet": "Écoute (angle de la bôme)",
+      "state": {
+        "luff": { "n": "Faseyement", "d": "L’écoute est trop lâche : la voile ne porte pas et bat. Borde." },
+        "good": { "n": "Réglage parfait", "d": "La voile est pleine et les penons flottent droit. Vitesse maximale." },
+        "over": { "n": "Trop bordée", "d": "L’écoute est trop serrée : l’écoulement décroche, le bateau gîte et ralentit. Choque." }
+      }
+    },
+    "sides": {
+      "cap": "Feux de navigation", "port": "BÂBORD", "stbd": "TRIBORD", "slider": "Position de l’observateur (par rapport au bateau)",
+      "lRed": "Rouge", "lGreen": "Vert", "lMast": "Tête de mât (blanc)", "lStern": "Poupe (blanc)",
+      "msg": {
+        "both": "Rouge et vert ensemble : le bateau vient droit sur toi !",
+        "red": "Rouge seul : le bateau te montre son côté bâbord.",
+        "green": "Vert seul : le bateau te montre son côté tribord.",
+        "stern": "Seulement le feu blanc de poupe : le bateau s’éloigne."
+      }
+    },
+    "row": {
+      "cap": "Priorité", "give": "Écarte-toi", "stand": "Garde ta route",
+      "sc": {
+        "tack": { "n": "Amures opposées", "d": "Le bateau bâbord amures (A) s’écarte du bateau tribord amures (B). Celui qui reçoit le vent par tribord garde sa route." },
+        "wind": { "n": "Même amure", "d": "À la même amure, le bateau au vent (A) s’écarte du bateau sous le vent (B)." },
+        "over": { "n": "Rattrapage", "d": "Le bateau qui arrive par l’arrière (A) s’écarte du bateau qui est devant (B)." },
+        "power": { "n": "Moteur contre voile", "d": "Le bateau à moteur (B) s’écarte du voilier (A)." }
+      }
+    },
+    "safety": {
+      "cap": "Appels radio", "hint": "Touche les cartes pour lire.",
+      "items": {
+        "mayday": { "n": "MAYDAY — vie en danger", "when": "Naufrage, incendie, homme à la mer : la vie est en danger.", "say": "Mayday, Mayday, Mayday. Ici Hey Sailor, Hey Sailor, Hey Sailor. Ma position est… Homme à la mer, quatre personnes à bord." },
+        "panpan": { "n": "PAN-PAN — urgence", "when": "Urgent mais sans danger de mort : panne moteur, dérive.", "say": "Pan-pan, pan-pan, pan-pan. Ici Hey Sailor. Moteur en panne, je dérive. Demande assistance." },
+        "securite": { "n": "SÉCURITÉ — message de sécurité", "when": "Information pour la sécurité de la navigation : objet flottant, avis de mauvais temps.", "say": "Sécurité, sécurité, sécurité. Ici Hey Sailor. Bois flottant sur ma route." }
+      }
+    },
+    "weather": {
+      "cap": "Échelle de Beaufort", "slider": "Beaufort", "kn": "nœuds",
+      "a1": "Idéal pour apprendre !", "a2": "Agréable, mais prudence.", "a3": "Prends un ris ; de l’expérience est nécessaire.", "a4": "Débutants : restez au port.",
+      "bf": {
+        "0": { "n": "Calme", "s": "La mer est lisse comme un miroir." },
+        "1": { "n": "Très légère brise", "s": "Petites rides en écailles." },
+        "2": { "n": "Légère brise", "s": "Petites vaguelettes, crêtes non déferlantes." },
+        "3": { "n": "Petite brise", "s": "Quelques moutons." },
+        "4": { "n": "Jolie brise", "s": "Moutons fréquents." },
+        "5": { "n": "Bonne brise", "s": "Vagues modérées et longues, beaucoup d’écume." },
+        "6": { "n": "Vent frais", "s": "Grosses vagues, écume partout." },
+        "7": { "n": "Grand frais", "s": "La mer grossit, l’écume file en traînées." },
+        "8": { "n": "Coup de vent", "s": "Hautes vagues, embruns soufflés." }
+      }
+    }
+  },
+  "g": {
+    "hull": { "t": "Coque", "d": "Le corps principal du bateau, dans l’eau, qui abrite l’espace de vie." },
+    "bow": { "t": "Proue", "d": "L’extrémité avant du bateau." },
+    "stern": { "t": "Poupe", "d": "L’extrémité arrière du bateau." },
+    "port": { "t": "Bâbord", "d": "Le côté gauche face à la proue ; feu rouge." },
+    "starboard": { "t": "Tribord", "d": "Le côté droit face à la proue ; feu vert." },
+    "keel": { "t": "Quille", "d": "L’aileron lesté sous le bateau ; évite le chavirage et la dérive." },
+    "rudder": { "t": "Safran", "d": "La pale mobile immergée qui change la direction du bateau." },
+    "tiller": { "t": "Barre franche", "d": "Le long levier qui commande le safran." },
+    "mast": { "t": "Mât", "d": "L’espar vertical qui porte les voiles." },
+    "boom": { "t": "Bôme", "d": "L’espar horizontal qui tient le bas de la grand-voile." },
+    "mainsail": { "t": "Grand-voile", "d": "La grande voile derrière le mât." },
+    "jib": { "t": "Foc", "d": "La voile triangulaire devant le mât, fixée à l’étai." },
+    "halyard": { "t": "Drisse", "d": "Un bout servant à hisser une voile." },
+    "sheet": { "t": "Écoute", "d": "Un bout servant à régler une voile." },
+    "winch": { "t": "Winch", "d": "Un tambour servant à tirer un bout avec grande force." },
+    "cleat": { "t": "Taquet", "d": "Une pièce sur laquelle on tourne un bout." },
+    "fender": { "t": "Défense", "d": "Un pare-battage gonflable qui protège le bateau du quai ou d’autres bateaux." },
+    "windward": { "t": "Au vent", "d": "Le côté d’où vient le vent." },
+    "leeward": { "t": "Sous le vent", "d": "Le côté abrité, opposé au vent." },
+    "tack": { "t": "Virement de bord", "d": "Changer de direction en faisant passer la proue face au vent. L’amure est le côté d’où vient le vent." },
+    "jibe": { "t": "Empannage", "d": "Changer de direction en faisant passer la poupe dans le vent ; la bôme passe de l’autre côté." },
+    "closehauled": { "t": "Au près", "d": "Naviguer le plus près possible du vent (environ 45°)." },
+    "beamreach": { "t": "Au travers", "d": "Naviguer avec le vent pile de côté (environ 90°)." },
+    "broadreach": { "t": "Grand largue", "d": "Naviguer avec le vent venant de l’arrière du travers." },
+    "run": { "t": "Vent arrière", "d": "Naviguer avec le vent pile par l’arrière." },
+    "nogo": { "t": "Zone interdite", "d": "Angles à moins d’environ 45° du vent, où les voiles ne portent pas." },
+    "apparent": { "t": "Vent apparent", "d": "Le vent ressenti à bord : vent réel combiné au vent créé par la vitesse du bateau." },
+    "trueWind": { "t": "Vent réel", "d": "Le vent ressenti en un point fixe." },
+    "heel": { "t": "Gîte", "d": "L’inclinaison latérale du bateau sous l’effet du vent." },
+    "luff": { "t": "Faseyement", "d": "Une voile qui bat au lieu de porter ; écoute trop lâche ou cap trop près du vent." },
+    "reef": { "t": "Ris", "d": "Réduire la surface de voile, par vent fort." },
+    "telltale": { "t": "Penon", "d": "Un petit ruban sur la voile qui montre l’écoulement de l’air." },
+    "knot": { "t": "Nœud (vitesse)", "d": "Unité de vitesse : un mille marin par heure (environ 1,85 km/h)." },
+    "beaufort": { "t": "Échelle de Beaufort", "d": "Une échelle de 0 à 12 de la force du vent." },
+    "helm": { "t": "Barre", "d": "Le poste de pilotage et la personne qui barre." },
+    "mooring": { "t": "Amarrage", "d": "Fixer le bateau à un quai ou une bouée avec des amarres." },
+    "anchor": { "t": "Ancre", "d": "Un engin lourd qui retient le bateau au fond." },
+    "lifejacket": { "t": "Gilet de sauvetage", "d": "Un gilet qui te maintient à flot dans l’eau." },
+    "mob": { "t": "Homme à la mer (MOB)", "d": "Quelqu’un est tombé à l’eau ; exige une manœuvre urgente." },
+    "mayday": { "t": "Mayday", "d": "L’appel de détresse radio pour un danger de mort." },
+    "bearing": { "t": "Relèvement", "d": "La direction vers un point, en degrés." },
+    "gust": { "t": "Rafale", "d": "Une hausse soudaine et brève de la vitesse du vent." }
+  }
+}

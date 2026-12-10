@@ -1,0 +1,29 @@
+import { useStore } from './store';
+import { useRoute } from './router';
+import Onboarding from './components/Onboarding';
+import MapScreen from './components/MapScreen';
+import Settings from './components/Settings';
+import Glossary from './components/Glossary';
+import Soon from './components/Soon';
+import Level1Hub from './levels/level1/Level1Hub';
+import Lesson from './levels/level1/Lesson';
+import Exam from './levels/level1/Exam';
+import { levelStatus } from './store';
+import l1 from './content/level1.json';
+
+export default function App() {
+  const s = useStore();
+  const r = useRoute();
+  if (!s.onboarded) return <Onboarding />;
+  const st = levelStatus(s, l1.lessons.length);
+  const [a, b, c] = r;
+  if (a === 'settings') return <Settings />;
+  if (a === 'glossary') return <Glossary />;
+  if (a === 'l1') {
+    if (b === 'lesson' && c) return <Lesson key={c} id={c} />;
+    if (b === 'exam') return <Exam />;
+    return <Level1Hub />;
+  }
+  if (a && /^l[234]$/.test(a)) return st.unlocked[+a[1]] ? <Soon level={+a[1]} /> : <MapScreen />;
+  return <MapScreen />;
+}
