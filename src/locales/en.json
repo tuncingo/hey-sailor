@@ -1,276 +1,951 @@
 {
-  "ui": { "back": "Back", "glossary": "Glossary", "settings": "Settings" },
-  "app": { "name": "Hey Sailor", "tagline": "Learn sailing step by step. Fun, not stuffy." },
-  "onb": {
-    "title": "Welcome aboard!",
-    "sub": "Let’s get to know you and set sail.",
-    "nameLabel": "What’s your name?",
-    "namePh": "e.g. Sam",
-    "langLabel": "Language",
-    "start": "Let’s sail",
-    "local": "Your data stays on this device only."
+ "ui": {
+  "back": "Back",
+  "glossary": "Glossary",
+  "settings": "Settings"
+ },
+ "app": {
+  "name": "Hey Sailor",
+  "tagline": "Learn sailing step by step. Fun, not stuffy."
+ },
+ "onb": {
+  "title": "Welcome aboard!",
+  "sub": "Let’s get to know you and set sail.",
+  "nameLabel": "What’s your name?",
+  "namePh": "e.g. Sam",
+  "langLabel": "Language",
+  "start": "Let’s sail",
+  "local": "Your data stays on this device only."
+ },
+ "map": {
+  "hello": "Hi {{name}}!",
+  "sub": "Your sailing journey starts here. Complete the levels in order.",
+  "title": "Your journey map",
+  "level": "LEVEL",
+  "done": "Done",
+  "soon": "Coming soon",
+  "soonText": "This level opens in an upcoming update. Stay tuned!",
+  "lock2": "Pass the Level 1 final exam",
+  "lock3": "Learn all the knots",
+  "lock4": "Earn the Level 3 certificate"
+ },
+ "levels": {
+  "1": {
+   "title": "Theory",
+   "desc": "Boat, wind, rules and safety"
   },
-  "map": {
-    "hello": "Hi {{name}}!",
-    "sub": "Your sailing journey starts here. Complete the levels in order.",
-    "title": "Your journey map",
-    "level": "LEVEL",
-    "done": "Done",
-    "soon": "Coming soon",
-    "soonText": "This level opens in an upcoming update. Stay tuned!",
-    "lock2": "Pass the Level 1 final exam",
-    "lock3": "Learn all the knots",
-    "lock4": "Earn the Level 3 certificate"
+  "2": {
+   "title": "Sailor’s Knots",
+   "desc": "6 essential knots with 3D animation"
   },
-  "levels": {
-    "1": { "title": "Theory", "desc": "Boat, wind, rules and safety" },
-    "2": { "title": "Sailor’s Knots", "desc": "6 essential knots with 3D animation" },
-    "3": { "title": "3D Boat Simulator", "desc": "Take the helm and sail for real" },
-    "4": { "title": "Real Routes", "desc": "Plan and sail routes on real coasts" }
+  "3": {
+   "title": "3D Boat Simulator",
+   "desc": "Take the helm and sail for real"
   },
-  "quiz": {
-    "progress": "Question {{n}}/{{total}}", "correct": "Correct!", "wrong": "Not quite.", "next": "Next", "finish": "Finish",
-    "pass": "Great job!", "fail": "Keep practising", "retry": "Try again", "continue": "Continue"
-  },
-  "l1": {
-    "progress": "{{done}}/{{total}} lessons done", "lesson": "Lesson", "startQuiz": "Take the mini quiz",
-    "lessonPass": "Lesson complete!", "lessonFail": "You need at least 2 correct answers. Re-read the lesson and try again.",
-    "examTitle": "Level 1 Final Exam", "examDesc": "Pass it to unlock Level 2 (70%).", "examLocked": "Complete all lessons first.",
-    "examRules": "{{n}} questions. You need {{pass}}% to pass.", "examStart": "Start the exam",
-    "examPass": "You passed! Level 2 is open.", "examFail": "You need 70% to pass. Review the lessons and try again.",
-    "examPassedTitle": "Congratulations, Level 1 complete!", "examPassedText": "Level 2 — Sailor’s Knots is now unlocked.", "toMap": "Back to the map",
-    "glossDesc": "Sailing terms — in 6 languages",
-    "lessons": {
-      "parts": {
-        "title": "Parts of the Boat", "sub": "From hull to sail: get to know your boat.",
-        "s": [
-          { "h": "Hull and directions", "p": "The main body of the boat is the hull. The front is the bow and the back is the stern. Facing the bow, the left side is port and the right side is starboard." },
-          { "h": "Underwater: keel and rudder", "p": "The keel keeps the boat upright and stops it from sliding sideways. The rudder is the underwater blade that changes direction. It is steered with a tiller or a wheel." },
-          { "h": "Mast, boom and sails", "p": "The mast carries the sails. The mainsail sits behind the mast, its bottom edge held by the boom. The jib is in front of the mast, attached to the forestay. A halyard hoists a sail; a sheet trims it." }
-        ],
-        "tip": "On a boat there are no ‘ropes’! Every line has a name and a job: halyards hoist, sheets trim.",
-        "q": {
-          "q1": { "q": "Facing the bow, what is the right-hand side called?", "o": ["Starboard", "Port", "Stern", "Boom"], "e": "Facing forward, right is starboard and left is port." },
-          "q2": { "q": "What is the line that hoists a sail called?", "o": ["Sheet", "Halyard", "Fender", "Tiller"], "e": "A halyard hoists the sail; a sheet adjusts it. A fender is an inflatable bumper." },
-          "q3": { "q": "Which part keeps the boat stable and stops it sliding sideways?", "o": ["Keel", "Boom", "Jib", "Mast"], "e": "The underwater keel balances the boat and resists sideways slip." }
-        }
-      },
-      "wind": {
-        "title": "Wind and Points of Sail", "sub": "The most important word in sailing: wind.",
-        "s": [
-          { "h": "Where is the wind from?", "p": "In sailing, wind is always named by where it comes from. The side the wind comes from is windward, the sheltered side is leeward. Reading the wind angle is the start of everything." },
-          { "h": "Points of sail", "p": "The angle between your heading and the wind gives the point of sail: close-hauled (~45°), close reach, beam reach (90°), broad reach and run (180°). Beam and broad reaches are usually the fastest." },
-          { "h": "The no-go zone", "p": "On each side of the wind direction is a zone of about 45° called the no-go zone. The sails cannot fill there and the boat stalls. To go upwind you zigzag; each change of direction through the wind is a tack." }
-        ],
-        "tip": "Play with the slider below: watch speed drop to zero as the boat enters the no-go zone.",
-        "q": {
-          "q1": { "q": "On which point of sail does the wind come from straight abeam (about 90°)?", "o": ["Close-hauled", "Beam reach", "Run", "Broad reach"], "e": "Wind straight from the side means a beam reach." },
-          "q2": { "q": "Roughly how close to the wind can a sailboat not sail (no-go zone)?", "o": ["Closer than about 45°", "Closer than about 90°", "Closer than about 135°", "Closer than about 180°"], "e": "Sailboats can point about 40–45° off the wind; closer than that the sails won’t fill." },
-          "q3": { "q": "What is the side the wind comes from called?", "o": ["Leeward", "Windward", "Starboard", "Bow"], "e": "The wind side is windward; the sheltered side is leeward." }
-        }
-      },
-      "trim": {
-        "title": "Sail Trim", "sub": "Set the sheets right and the boat flies.",
-        "s": [
-          { "h": "Why a sail works", "p": "Wind flows along both sides of a sail like over an aircraft wing. The pressure difference pulls the boat forward. You set the sail’s angle to the wind with the sheet." },
-          { "h": "Trimming: ease and pull", "p": "Rule: ease the sheet until the sail starts to flutter (luff), then pull in just until it stops. Sheets are tight when sailing close to the wind and eased when sailing downwind." },
-          { "h": "Telltales and heel", "p": "Short ribbons on the sail (telltales) show the airflow: if both sides stream straight back, the trim is right. If the boat heels too much, ease the sheet or reef." }
-        ],
-        "tip": "Change the wind angle and the sheet below; the sail’s colour tells you if the trim is right.",
-        "q": {
-          "q1": { "q": "Your course is right but the front of the sail is fluttering (luffing). What do you do?", "o": ["Pull the sheet in a little", "Ease the sheet out", "Lower the sail", "Turn towards the wind"], "e": "Luffing means the sail is too loose; trim in until the flutter stops." },
-          "q2": { "q": "The boat is heeling too much. What is the first move?", "o": ["Ease the sheet", "Pull the sheet in", "Speed up", "Start the engine"], "e": "Easing the sheet spills wind and the boat stands up." },
-          "q3": { "q": "Sailing downwind (a run), how should the sheets be?", "o": ["Fully tight", "Eased out", "Doesn’t matter", "Tied off"], "e": "With the wind behind you the sails are let out wide." }
-        }
-      },
-      "sides": {
-        "title": "Port, Starboard and Lights", "sub": "A foolproof way to never mix up left and right.",
-        "s": [
-          { "h": "Port and starboard", "p": "Facing the bow, the left side is port and the right side is starboard. Port is shown in red and starboard in green. Tip: port = red = left." },
-          { "h": "Navigation lights", "p": "At night a boat’s coloured lights tell you where it is heading: green on starboard, red on port, and a white light at the stern. If you see both red and green, the boat is coming straight at you." },
-          { "h": "Why it matters", "p": "Commands and rules always use port and starboard, because ‘left’ and ‘right’ depend on which way you face; port and starboard are fixed to the boat." }
-        ],
-        "tip": "Rotate the observer around the boat in the diagram and see which lights are visible.",
-        "q": {
-          "q1": { "q": "Which colour marks the port side?", "o": ["Red", "Green", "White", "Blue"], "e": "Port is red, starboard is green." },
-          "q2": { "q": "At night you see only the green light of a boat ahead. Which side is it showing you?", "o": ["Its starboard side", "Its port side", "Its stern", "Its bow"], "e": "The green light is on the starboard side, so you are looking at its starboard side." },
-          "q3": { "q": "You see both the red and green lights of another boat. What does it mean?", "o": ["It is heading straight at you", "It is moving away", "It is at anchor", "It is turning sideways"], "e": "Seeing both sidelights together means the boat is coming head-on." }
-        }
-      },
-      "row": {
-        "title": "Right-of-Way Rules", "sub": "Who gives way and who holds course?",
-        "s": [
-          { "h": "Why rules?", "p": "There are no traffic lights at sea; collisions are avoided because everyone knows the same rules (COLREGs). One boat gives way, the other stands on, keeping course and speed." },
-          { "h": "Rules for sailboats", "p": "1) Opposite tacks: the boat on port tack gives way to the boat on starboard tack. 2) Same tack: the windward boat gives way to the leeward boat. 3) A boat overtaking from behind gives way. Your tack is the side the wind comes over." },
-          { "h": "Power, sail and big ships", "p": "Generally a power-driven boat gives way to a sailboat, but large ships in narrow channels and boats with restricted manoeuvrability have priority. Even with right of way, act early and clearly to avoid a collision." }
-        ],
-        "tip": "Open each scenario. A dashed red ring gives way; a green ring holds course.",
-        "q": {
-          "q1": { "q": "Two sailboats meet: one is on port tack, the other on starboard tack. Who gives way?", "o": ["The port-tack boat", "The starboard-tack boat", "The bigger boat", "The faster boat"], "e": "The boat on port tack keeps clear of the boat on starboard tack." },
-          "q2": { "q": "Two sailboats are on the same tack. Which one gives way?", "o": ["The windward boat", "The leeward boat", "The one on the left", "The smaller one"], "e": "On the same tack, windward gives way to leeward." },
-          "q3": { "q": "One boat is overtaking another from behind. Who must give way?", "o": ["The overtaking boat", "The boat being overtaken", "Both stop", "The leeward boat"], "e": "The overtaking boat always keeps clear of the boat ahead." }
-        }
-      },
-      "safety": {
-        "title": "Safety and Distress", "sub": "Lifejackets, radio and man overboard.",
-        "s": [
-          { "h": "Lifejackets and gear", "p": "Everyone needs a properly sized lifejacket; wear it in rough weather and at night, and clip on with a harness when needed. On board: ‘one hand for yourself, one for the boat’." },
-          { "h": "Radio and distress calls", "p": "On VHF, channel 16 is the distress and calling channel. MAYDAY: life in danger. PAN-PAN: urgent, but no immediate danger to life. SÉCURITÉ: safety announcement. Give your boat name, position and number of people." },
-          { "h": "Man overboard (MOB)", "p": "Shout ‘Man overboard!’, keep pointing at the person, throw a lifebuoy and mark the position. The manoeuvre is done calmly; you will practise it in Level 3." }
-        ],
-        "tip": "Tap the call cards to learn which call to use in which situation.",
-        "q": {
-          "q1": { "q": "Which VHF channel is the distress and calling channel?", "o": ["Channel 16", "Channel 1", "Channel 72", "Channel 9"], "e": "Channel 16 is the international distress, safety and calling channel." },
-          "q2": { "q": "Which call do you make when life is in danger?", "o": ["MAYDAY", "PAN-PAN", "SÉCURITÉ", "None"], "e": "MAYDAY is for grave and imminent danger. PAN-PAN is urgent without danger to life." },
-          "q3": { "q": "Someone falls overboard. What do you do first?", "o": ["Shout, throw a lifebuoy, keep eyes on them", "Drop the anchor", "Lower all sails at once", "Head for shore"], "e": "Raise the alarm, throw the lifebuoy and never lose sight of the person; the manoeuvre comes next." }
-        }
-      },
-      "weather": {
-        "title": "Weather Basics", "sub": "Read the sea before you leave.",
-        "s": [
-          { "h": "Check before you go", "p": "Before every trip check the forecast: wind direction and speed (knots), gusts, waves and visibility. If the forecast is poor, staying in port is the best manoeuvre." },
-          { "h": "The Beaufort scale", "p": "Wind force is graded from 0 to 12 on the Beaufort scale. Force 1–3 is ideal for beginners, 4 is fun but needs care, 5 and above calls for a reef, and from 6 you stay in port." },
-          { "h": "Signs in nature", "p": "A quickly falling barometer, a sky suddenly darkening or rising gusts mean the weather is turning. On summer afternoons the sea breeze blows from sea to land and strengthens." }
-        ],
-        "tip": "Play with the slider: see how waves and the flag change as the Beaufort force rises.",
-        "q": {
-          "q1": { "q": "The wind is Beaufort 6 (strong). What should a beginner do?", "o": ["Stay in port", "Go out under full sail", "Go out with only the mainsail", "Race with friends"], "e": "Force 6 and above is too much for beginners; staying in port is safest." },
-          "q2": { "q": "The barometer is falling fast. What does it mean?", "o": ["The weather is getting worse", "The weather is improving", "The wind will stop", "Nothing"], "e": "A rapid pressure drop usually warns of bad weather and strong wind." },
-          "q3": { "q": "In a forecast, what is a ‘gust’?", "o": ["A sudden, short-lived increase in wind", "Wave height", "Current", "Fog"], "e": "A gust is a sudden surge of wind that quickly fades; keep your trim ready." }
-        }
-      }
+  "4": {
+   "title": "Real Routes",
+   "desc": "Plan and sail routes on real coasts"
+  }
+ },
+ "quiz": {
+  "progress": "Question {{n}}/{{total}}",
+  "correct": "Correct!",
+  "wrong": "Not quite.",
+  "next": "Next",
+  "finish": "Finish",
+  "pass": "Great job!",
+  "fail": "Keep practising",
+  "retry": "Try again",
+  "continue": "Continue"
+ },
+ "l1": {
+  "progress": "{{done}}/{{total}} lessons done",
+  "lesson": "Lesson",
+  "startQuiz": "Take the mini quiz",
+  "lessonPass": "Lesson complete!",
+  "lessonFail": "You need at least 2 correct answers. Re-read the lesson and try again.",
+  "examTitle": "Level 1 Final Exam",
+  "examDesc": "Pass it to unlock Level 2 (70%).",
+  "examLocked": "Complete all lessons first.",
+  "examRules": "{{n}} questions. You need {{pass}}% to pass.",
+  "examStart": "Start the exam",
+  "examPass": "You passed! Level 2 is open.",
+  "examFail": "You need 70% to pass. Review the lessons and try again.",
+  "examPassedTitle": "Congratulations, Level 1 complete!",
+  "examPassedText": "Level 2 — Sailor’s Knots is now unlocked.",
+  "toMap": "Back to the map",
+  "glossDesc": "Sailing terms — in 6 languages",
+  "lessons": {
+   "parts": {
+    "title": "Parts of the Boat",
+    "sub": "From hull to sail: get to know your boat.",
+    "s": [
+     {
+      "h": "Hull and directions",
+      "p": "The main body of the boat is the hull. The front is the bow and the back is the stern. Facing the bow, the left side is port and the right side is starboard."
+     },
+     {
+      "h": "Underwater: keel and rudder",
+      "p": "The keel keeps the boat upright and stops it from sliding sideways. The rudder is the underwater blade that changes direction. It is steered with a tiller or a wheel."
+     },
+     {
+      "h": "Mast, boom and sails",
+      "p": "The mast carries the sails. The mainsail sits behind the mast, its bottom edge held by the boom. The jib is in front of the mast, attached to the forestay. A halyard hoists a sail; a sheet trims it."
+     }
+    ],
+    "tip": "On a boat there are no ‘ropes’! Every line has a name and a job: halyards hoist, sheets trim.",
+    "q": {
+     "q1": {
+      "q": "Facing the bow, what is the right-hand side called?",
+      "o": [
+       "Starboard",
+       "Port",
+       "Stern",
+       "Boom"
+      ],
+      "e": "Facing forward, right is starboard and left is port."
+     },
+     "q2": {
+      "q": "What is the line that hoists a sail called?",
+      "o": [
+       "Sheet",
+       "Halyard",
+       "Fender",
+       "Tiller"
+      ],
+      "e": "A halyard hoists the sail; a sheet adjusts it. A fender is an inflatable bumper."
+     },
+     "q3": {
+      "q": "Which part keeps the boat stable and stops it sliding sideways?",
+      "o": [
+       "Keel",
+       "Boom",
+       "Jib",
+       "Mast"
+      ],
+      "e": "The underwater keel balances the boat and resists sideways slip."
+     }
     }
+   },
+   "wind": {
+    "title": "Wind and Points of Sail",
+    "sub": "The most important word in sailing: wind.",
+    "s": [
+     {
+      "h": "Where is the wind from?",
+      "p": "In sailing, wind is always named by where it comes from. The side the wind comes from is windward, the sheltered side is leeward. Reading the wind angle is the start of everything."
+     },
+     {
+      "h": "Points of sail",
+      "p": "The angle between your heading and the wind gives the point of sail: close-hauled (~45°), close reach, beam reach (90°), broad reach and run (180°). Beam and broad reaches are usually the fastest."
+     },
+     {
+      "h": "The no-go zone",
+      "p": "On each side of the wind direction is a zone of about 45° called the no-go zone. The sails cannot fill there and the boat stalls. To go upwind you zigzag; each change of direction through the wind is a tack."
+     }
+    ],
+    "tip": "Play with the slider below: watch speed drop to zero as the boat enters the no-go zone.",
+    "q": {
+     "q1": {
+      "q": "On which point of sail does the wind come from straight abeam (about 90°)?",
+      "o": [
+       "Close-hauled",
+       "Beam reach",
+       "Run",
+       "Broad reach"
+      ],
+      "e": "Wind straight from the side means a beam reach."
+     },
+     "q2": {
+      "q": "Roughly how close to the wind can a sailboat not sail (no-go zone)?",
+      "o": [
+       "Closer than about 45°",
+       "Closer than about 90°",
+       "Closer than about 135°",
+       "Closer than about 180°"
+      ],
+      "e": "Sailboats can point about 40–45° off the wind; closer than that the sails won’t fill."
+     },
+     "q3": {
+      "q": "What is the side the wind comes from called?",
+      "o": [
+       "Leeward",
+       "Windward",
+       "Starboard",
+       "Bow"
+      ],
+      "e": "The wind side is windward; the sheltered side is leeward."
+     }
+    }
+   },
+   "trim": {
+    "title": "Sail Trim",
+    "sub": "Set the sheets right and the boat flies.",
+    "s": [
+     {
+      "h": "Why a sail works",
+      "p": "Wind flows along both sides of a sail like over an aircraft wing. The pressure difference pulls the boat forward. You set the sail’s angle to the wind with the sheet."
+     },
+     {
+      "h": "Trimming: ease and pull",
+      "p": "Rule: ease the sheet until the sail starts to flutter (luff), then pull in just until it stops. Sheets are tight when sailing close to the wind and eased when sailing downwind."
+     },
+     {
+      "h": "Telltales and heel",
+      "p": "Short ribbons on the sail (telltales) show the airflow: if both sides stream straight back, the trim is right. If the boat heels too much, ease the sheet or reef."
+     }
+    ],
+    "tip": "Change the wind angle and the sheet below; the sail’s colour tells you if the trim is right.",
+    "q": {
+     "q1": {
+      "q": "Your course is right but the front of the sail is fluttering (luffing). What do you do?",
+      "o": [
+       "Pull the sheet in a little",
+       "Ease the sheet out",
+       "Lower the sail",
+       "Turn towards the wind"
+      ],
+      "e": "Luffing means the sail is too loose; trim in until the flutter stops."
+     },
+     "q2": {
+      "q": "The boat is heeling too much. What is the first move?",
+      "o": [
+       "Ease the sheet",
+       "Pull the sheet in",
+       "Speed up",
+       "Start the engine"
+      ],
+      "e": "Easing the sheet spills wind and the boat stands up."
+     },
+     "q3": {
+      "q": "Sailing downwind (a run), how should the sheets be?",
+      "o": [
+       "Fully tight",
+       "Eased out",
+       "Doesn’t matter",
+       "Tied off"
+      ],
+      "e": "With the wind behind you the sails are let out wide."
+     }
+    }
+   },
+   "sides": {
+    "title": "Port, Starboard and Lights",
+    "sub": "A foolproof way to never mix up left and right.",
+    "s": [
+     {
+      "h": "Port and starboard",
+      "p": "Facing the bow, the left side is port and the right side is starboard. Port is shown in red and starboard in green. Tip: port = red = left."
+     },
+     {
+      "h": "Navigation lights",
+      "p": "At night a boat’s coloured lights tell you where it is heading: green on starboard, red on port, and a white light at the stern. If you see both red and green, the boat is coming straight at you."
+     },
+     {
+      "h": "Why it matters",
+      "p": "Commands and rules always use port and starboard, because ‘left’ and ‘right’ depend on which way you face; port and starboard are fixed to the boat."
+     }
+    ],
+    "tip": "Rotate the observer around the boat in the diagram and see which lights are visible.",
+    "q": {
+     "q1": {
+      "q": "Which colour marks the port side?",
+      "o": [
+       "Red",
+       "Green",
+       "White",
+       "Blue"
+      ],
+      "e": "Port is red, starboard is green."
+     },
+     "q2": {
+      "q": "At night you see only the green light of a boat ahead. Which side is it showing you?",
+      "o": [
+       "Its starboard side",
+       "Its port side",
+       "Its stern",
+       "Its bow"
+      ],
+      "e": "The green light is on the starboard side, so you are looking at its starboard side."
+     },
+     "q3": {
+      "q": "You see both the red and green lights of another boat. What does it mean?",
+      "o": [
+       "It is heading straight at you",
+       "It is moving away",
+       "It is at anchor",
+       "It is turning sideways"
+      ],
+      "e": "Seeing both sidelights together means the boat is coming head-on."
+     }
+    }
+   },
+   "row": {
+    "title": "Right-of-Way Rules",
+    "sub": "Who gives way and who holds course?",
+    "s": [
+     {
+      "h": "Why rules?",
+      "p": "There are no traffic lights at sea; collisions are avoided because everyone knows the same rules (COLREGs). One boat gives way, the other stands on, keeping course and speed."
+     },
+     {
+      "h": "Rules for sailboats",
+      "p": "1) Opposite tacks: the boat on port tack gives way to the boat on starboard tack. 2) Same tack: the windward boat gives way to the leeward boat. 3) A boat overtaking from behind gives way. Your tack is the side the wind comes over."
+     },
+     {
+      "h": "Power, sail and big ships",
+      "p": "Generally a power-driven boat gives way to a sailboat, but large ships in narrow channels and boats with restricted manoeuvrability have priority. Even with right of way, act early and clearly to avoid a collision."
+     }
+    ],
+    "tip": "Open each scenario. A dashed red ring gives way; a green ring holds course.",
+    "q": {
+     "q1": {
+      "q": "Two sailboats meet: one is on port tack, the other on starboard tack. Who gives way?",
+      "o": [
+       "The port-tack boat",
+       "The starboard-tack boat",
+       "The bigger boat",
+       "The faster boat"
+      ],
+      "e": "The boat on port tack keeps clear of the boat on starboard tack."
+     },
+     "q2": {
+      "q": "Two sailboats are on the same tack. Which one gives way?",
+      "o": [
+       "The windward boat",
+       "The leeward boat",
+       "The one on the left",
+       "The smaller one"
+      ],
+      "e": "On the same tack, windward gives way to leeward."
+     },
+     "q3": {
+      "q": "One boat is overtaking another from behind. Who must give way?",
+      "o": [
+       "The overtaking boat",
+       "The boat being overtaken",
+       "Both stop",
+       "The leeward boat"
+      ],
+      "e": "The overtaking boat always keeps clear of the boat ahead."
+     }
+    }
+   },
+   "safety": {
+    "title": "Safety and Distress",
+    "sub": "Lifejackets, radio and man overboard.",
+    "s": [
+     {
+      "h": "Lifejackets and gear",
+      "p": "Everyone needs a properly sized lifejacket; wear it in rough weather and at night, and clip on with a harness when needed. On board: ‘one hand for yourself, one for the boat’."
+     },
+     {
+      "h": "Radio and distress calls",
+      "p": "On VHF, channel 16 is the distress and calling channel. MAYDAY: life in danger. PAN-PAN: urgent, but no immediate danger to life. SÉCURITÉ: safety announcement. Give your boat name, position and number of people."
+     },
+     {
+      "h": "Man overboard (MOB)",
+      "p": "Shout ‘Man overboard!’, keep pointing at the person, throw a lifebuoy and mark the position. The manoeuvre is done calmly; you will practise it in Level 3."
+     }
+    ],
+    "tip": "Tap the call cards to learn which call to use in which situation.",
+    "q": {
+     "q1": {
+      "q": "Which VHF channel is the distress and calling channel?",
+      "o": [
+       "Channel 16",
+       "Channel 1",
+       "Channel 72",
+       "Channel 9"
+      ],
+      "e": "Channel 16 is the international distress, safety and calling channel."
+     },
+     "q2": {
+      "q": "Which call do you make when life is in danger?",
+      "o": [
+       "MAYDAY",
+       "PAN-PAN",
+       "SÉCURITÉ",
+       "None"
+      ],
+      "e": "MAYDAY is for grave and imminent danger. PAN-PAN is urgent without danger to life."
+     },
+     "q3": {
+      "q": "Someone falls overboard. What do you do first?",
+      "o": [
+       "Shout, throw a lifebuoy, keep eyes on them",
+       "Drop the anchor",
+       "Lower all sails at once",
+       "Head for shore"
+      ],
+      "e": "Raise the alarm, throw the lifebuoy and never lose sight of the person; the manoeuvre comes next."
+     }
+    }
+   },
+   "weather": {
+    "title": "Weather Basics",
+    "sub": "Read the sea before you leave.",
+    "s": [
+     {
+      "h": "Check before you go",
+      "p": "Before every trip check the forecast: wind direction and speed (knots), gusts, waves and visibility. If the forecast is poor, staying in port is the best manoeuvre."
+     },
+     {
+      "h": "The Beaufort scale",
+      "p": "Wind force is graded from 0 to 12 on the Beaufort scale. Force 1–3 is ideal for beginners, 4 is fun but needs care, 5 and above calls for a reef, and from 6 you stay in port."
+     },
+     {
+      "h": "Signs in nature",
+      "p": "A quickly falling barometer, a sky suddenly darkening or rising gusts mean the weather is turning. On summer afternoons the sea breeze blows from sea to land and strengthens."
+     }
+    ],
+    "tip": "Play with the slider: see how waves and the flag change as the Beaufort force rises.",
+    "q": {
+     "q1": {
+      "q": "The wind is Beaufort 6 (strong). What should a beginner do?",
+      "o": [
+       "Stay in port",
+       "Go out under full sail",
+       "Go out with only the mainsail",
+       "Race with friends"
+      ],
+      "e": "Force 6 and above is too much for beginners; staying in port is safest."
+     },
+     "q2": {
+      "q": "The barometer is falling fast. What does it mean?",
+      "o": [
+       "The weather is getting worse",
+       "The weather is improving",
+       "The wind will stop",
+       "Nothing"
+      ],
+      "e": "A rapid pressure drop usually warns of bad weather and strong wind."
+     },
+     "q3": {
+      "q": "In a forecast, what is a ‘gust’?",
+      "o": [
+       "A sudden, short-lived increase in wind",
+       "Wave height",
+       "Current",
+       "Fog"
+      ],
+      "e": "A gust is a sudden surge of wind that quickly fades; keep your trim ready."
+     }
+    }
+   }
+  }
+ },
+ "gloss": {
+  "title": "Sailing Glossary",
+  "search": "Search a term…",
+  "none": "No results.",
+  "count": "{{n}} terms",
+  "cat": {
+   "all": "All",
+   "boat": "Boat",
+   "sailing": "Sailing",
+   "weather": "Weather",
+   "safety": "Safety"
+  }
+ },
+ "set": {
+  "about": "About",
+  "aboutText": "Hey Sailor is designed to teach you sailing step by step. Your data is stored only on this device.",
+  "install": "On your phone, use the browser menu’s ‘Add to Home Screen’ to install it like an app and use it offline.",
+  "reset": "Reset progress",
+  "resetConfirm": "All progress and your profile will be deleted. Are you sure?"
+ },
+ "d": {
+  "parts": {
+   "cap": "Explore the boat",
+   "hint": "Tap the dots.",
+   "items": {
+    "bow": {
+     "n": "Bow",
+     "d": "The front of the boat, first to meet the water."
+    },
+    "stern": {
+     "n": "Stern",
+     "d": "The back of the boat."
+    },
+    "hull": {
+     "n": "Hull",
+     "d": "The main body of the boat, with the cabin inside. The upper edge is the gunwale."
+    },
+    "keel": {
+     "n": "Keel",
+     "d": "The heavy underwater fin: keeps the boat upright and stops sideways slip."
+    },
+    "rudder": {
+     "n": "Rudder",
+     "d": "The underwater blade that changes the boat’s direction."
+    },
+    "tiller": {
+     "n": "Tiller",
+     "d": "The lever that steers the rudder. Push it left and the boat turns right!"
+    },
+    "mast": {
+     "n": "Mast",
+     "d": "The vertical spar that carries the sails, supported by stays."
+    },
+    "boom": {
+     "n": "Boom",
+     "d": "The horizontal spar holding the bottom of the mainsail. Mind your head!"
+    },
+    "mainsail": {
+     "n": "Mainsail",
+     "d": "The big sail behind the mast; the boat’s main engine."
+    },
+    "jib": {
+     "n": "Jib",
+     "d": "The triangular sail in front of the mast, hanked to the forestay."
+    },
+    "cockpit": {
+     "n": "Cockpit",
+     "d": "The recessed seating area where the helm and sheets are."
+    }
+   }
   },
-  "gloss": {
-    "title": "Sailing Glossary", "search": "Search a term…", "none": "No results.", "count": "{{n}} terms",
-    "cat": { "all": "All", "boat": "Boat", "sailing": "Sailing", "weather": "Weather", "safety": "Safety" }
+  "wind": {
+   "cap": "Wind and points of sail",
+   "nogo": "NO-GO ZONE",
+   "wind": "Wind",
+   "slider": "Boat angle to the wind",
+   "port": "Port tack",
+   "stbd": "Starboard tack",
+   "speed": "Relative speed",
+   "pos": {
+    "nogo": {
+     "n": "No-go zone",
+     "d": "You are too close to the wind; the sails flap and the boat stops. Bear away."
+    },
+    "closehauled": {
+     "n": "Close-hauled",
+     "d": "As close to the wind as possible. Sheets tight, the boat heels, medium speed."
+    },
+    "closereach": {
+     "n": "Close reach",
+     "d": "Close to the wind but comfortable. Sheets still fairly tight; speed rises."
+    },
+    "beam": {
+     "n": "Beam reach",
+     "d": "Wind straight from the side. Fast and easy; sails half out."
+    },
+    "broad": {
+     "n": "Broad reach",
+     "d": "Wind from behind the beam. One of the fastest and most comfortable courses."
+    },
+    "run": {
+     "n": "Run",
+     "d": "Wind straight from behind. Sails fully out; beware of an accidental gybe."
+    }
+   }
   },
-  "set": {
-    "about": "About", "aboutText": "Hey Sailor is designed to teach you sailing step by step. Your data is stored only on this device.",
-    "install": "On your phone, use the browser menu’s ‘Add to Home Screen’ to install it like an app and use it offline.",
-    "reset": "Reset progress", "resetConfirm": "All progress and your profile will be deleted. Are you sure?"
+  "trim": {
+   "cap": "Sail trim",
+   "wind": "Wind angle",
+   "sheet": "Sheet (boom angle)",
+   "state": {
+    "luff": {
+     "n": "Luffing",
+     "d": "The sheet is too loose: the sail doesn’t fill and flutters. Pull it in."
+    },
+    "good": {
+     "n": "Perfect trim",
+     "d": "The sail is full and the telltales stream straight. Best speed."
+    },
+    "over": {
+     "n": "Oversheeted",
+     "d": "The sheet is too tight: the flow stalls, the boat heels and slows. Ease the sheet."
+    }
+   }
   },
-  "d": {
-    "parts": {
-      "cap": "Explore the boat", "hint": "Tap the dots.",
-      "items": {
-        "bow": { "n": "Bow", "d": "The front of the boat, first to meet the water." },
-        "stern": { "n": "Stern", "d": "The back of the boat." },
-        "hull": { "n": "Hull", "d": "The main body of the boat, with the cabin inside. The upper edge is the gunwale." },
-        "keel": { "n": "Keel", "d": "The heavy underwater fin: keeps the boat upright and stops sideways slip." },
-        "rudder": { "n": "Rudder", "d": "The underwater blade that changes the boat’s direction." },
-        "tiller": { "n": "Tiller", "d": "The lever that steers the rudder. Push it left and the boat turns right!" },
-        "mast": { "n": "Mast", "d": "The vertical spar that carries the sails, supported by stays." },
-        "boom": { "n": "Boom", "d": "The horizontal spar holding the bottom of the mainsail. Mind your head!" },
-        "mainsail": { "n": "Mainsail", "d": "The big sail behind the mast; the boat’s main engine." },
-        "jib": { "n": "Jib", "d": "The triangular sail in front of the mast, hanked to the forestay." },
-        "cockpit": { "n": "Cockpit", "d": "The recessed seating area where the helm and sheets are." }
-      }
+  "sides": {
+   "cap": "Navigation lights",
+   "port": "PORT",
+   "stbd": "STARBOARD",
+   "slider": "Observer position (relative to the boat)",
+   "lRed": "Red",
+   "lGreen": "Green",
+   "lMast": "Masthead (white)",
+   "lStern": "Stern (white)",
+   "msg": {
+    "both": "Red and green together: the boat is coming straight at you!",
+    "red": "Red only: the boat is showing you its port side.",
+    "green": "Green only: the boat is showing you its starboard side.",
+    "stern": "Only the white stern light: the boat is moving away from you."
+   }
+  },
+  "row": {
+   "cap": "Right of way",
+   "give": "Give way",
+   "stand": "Hold course",
+   "sc": {
+    "tack": {
+     "n": "Opposite tacks",
+     "d": "The boat on port tack (A) gives way to the boat on starboard tack (B). The boat with the wind over its starboard side holds course."
     },
     "wind": {
-      "cap": "Wind and points of sail", "nogo": "NO-GO ZONE", "wind": "Wind", "slider": "Boat angle to the wind", "port": "Port tack", "stbd": "Starboard tack", "speed": "Relative speed",
-      "pos": {
-        "nogo": { "n": "No-go zone", "d": "You are too close to the wind; the sails flap and the boat stops. Bear away." },
-        "closehauled": { "n": "Close-hauled", "d": "As close to the wind as possible. Sheets tight, the boat heels, medium speed." },
-        "closereach": { "n": "Close reach", "d": "Close to the wind but comfortable. Sheets still fairly tight; speed rises." },
-        "beam": { "n": "Beam reach", "d": "Wind straight from the side. Fast and easy; sails half out." },
-        "broad": { "n": "Broad reach", "d": "Wind from behind the beam. One of the fastest and most comfortable courses." },
-        "run": { "n": "Run", "d": "Wind straight from behind. Sails fully out; beware of an accidental gybe." }
-      }
+     "n": "Same tack",
+     "d": "On the same tack, the windward boat (A) gives way to the leeward boat (B)."
     },
-    "trim": {
-      "cap": "Sail trim", "wind": "Wind angle", "sheet": "Sheet (boom angle)",
-      "state": {
-        "luff": { "n": "Luffing", "d": "The sheet is too loose: the sail doesn’t fill and flutters. Pull it in." },
-        "good": { "n": "Perfect trim", "d": "The sail is full and the telltales stream straight. Best speed." },
-        "over": { "n": "Oversheeted", "d": "The sheet is too tight: the flow stalls, the boat heels and slows. Ease the sheet." }
-      }
+    "over": {
+     "n": "Overtaking",
+     "d": "The boat coming up from behind (A) gives way to the boat ahead (B)."
     },
-    "sides": {
-      "cap": "Navigation lights", "port": "PORT", "stbd": "STARBOARD", "slider": "Observer position (relative to the boat)",
-      "lRed": "Red", "lGreen": "Green", "lMast": "Masthead (white)", "lStern": "Stern (white)",
-      "msg": {
-        "both": "Red and green together: the boat is coming straight at you!",
-        "red": "Red only: the boat is showing you its port side.",
-        "green": "Green only: the boat is showing you its starboard side.",
-        "stern": "Only the white stern light: the boat is moving away from you."
-      }
-    },
-    "row": {
-      "cap": "Right of way", "give": "Give way", "stand": "Hold course",
-      "sc": {
-        "tack": { "n": "Opposite tacks", "d": "The boat on port tack (A) gives way to the boat on starboard tack (B). The boat with the wind over its starboard side holds course." },
-        "wind": { "n": "Same tack", "d": "On the same tack, the windward boat (A) gives way to the leeward boat (B)." },
-        "over": { "n": "Overtaking", "d": "The boat coming up from behind (A) gives way to the boat ahead (B)." },
-        "power": { "n": "Power vs sail", "d": "The motor boat (B) gives way to the sailboat (A)." }
-      }
-    },
-    "safety": {
-      "cap": "Radio calls", "hint": "Tap the cards to read.",
-      "items": {
-        "mayday": { "n": "MAYDAY — life in danger", "when": "Sinking, fire, man overboard: life is at risk.", "say": "Mayday, Mayday, Mayday. This is Hey Sailor, Hey Sailor, Hey Sailor. My position is… Man overboard, four people on board." },
-        "panpan": { "n": "PAN-PAN — urgent", "when": "Urgent but no danger to life: engine failure, drifting.", "say": "Pan-pan, pan-pan, pan-pan. This is Hey Sailor. Engine failed, I am drifting. Requesting assistance." },
-        "securite": { "n": "SÉCURITÉ — safety message", "when": "Information for safe navigation: floating object, weather warning.", "say": "Sécurité, sécurité, sécurité. This is Hey Sailor. Floating timber on my course." }
-      }
-    },
-    "weather": {
-      "cap": "Beaufort scale", "slider": "Beaufort", "kn": "knots",
-      "a1": "Great for learning!", "a2": "Fun, but take care.", "a3": "Reef the sails; experience needed.", "a4": "Beginners: stay in port.",
-      "bf": {
-        "0": { "n": "Calm", "s": "The sea is like a mirror." },
-        "1": { "n": "Light air", "s": "Small scaly ripples." },
-        "2": { "n": "Light breeze", "s": "Small wavelets, crests don’t break." },
-        "3": { "n": "Gentle breeze", "s": "Occasional whitecaps." },
-        "4": { "n": "Moderate breeze", "s": "Frequent whitecaps." },
-        "5": { "n": "Fresh breeze", "s": "Moderate long waves, plenty of foam." },
-        "6": { "n": "Strong breeze", "s": "Large waves, foam everywhere." },
-        "7": { "n": "Near gale", "s": "Sea heaps up, foam blows in streaks." },
-        "8": { "n": "Gale", "s": "High waves, blown spray." }
-      }
+    "power": {
+     "n": "Power vs sail",
+     "d": "The motor boat (B) gives way to the sailboat (A)."
     }
+   }
   },
-  "g": {
-    "hull": { "t": "Hull", "d": "The main body of the boat that sits in the water and holds the living space." },
-    "bow": { "t": "Bow", "d": "The front end of the boat." },
-    "stern": { "t": "Stern", "d": "The back end of the boat." },
-    "port": { "t": "Port", "d": "The left side when facing the bow; red light." },
-    "starboard": { "t": "Starboard", "d": "The right side when facing the bow; green light." },
-    "keel": { "t": "Keel", "d": "The heavy fin under the boat; prevents capsizing and sideways slip." },
-    "rudder": { "t": "Rudder", "d": "The movable underwater blade that changes the boat’s direction." },
-    "tiller": { "t": "Tiller", "d": "The long lever used to steer the rudder." },
-    "mast": { "t": "Mast", "d": "The vertical spar that carries the sails." },
-    "boom": { "t": "Boom", "d": "The horizontal spar holding the foot of the mainsail." },
-    "mainsail": { "t": "Mainsail", "d": "The large sail behind the mast." },
-    "jib": { "t": "Jib", "d": "The triangular sail in front of the mast, attached to the forestay." },
-    "halyard": { "t": "Halyard", "d": "A line used to hoist a sail." },
-    "sheet": { "t": "Sheet", "d": "A line used to trim (adjust) a sail." },
-    "winch": { "t": "Winch", "d": "A drum used to pull a line with great force." },
-    "cleat": { "t": "Cleat", "d": "A fitting to which a line is made fast." },
-    "fender": { "t": "Fender", "d": "An inflatable bumper that protects the boat from the dock or other boats." },
-    "windward": { "t": "Windward", "d": "The side the wind comes from." },
-    "leeward": { "t": "Leeward", "d": "The sheltered side, away from the wind." },
-    "tack": { "t": "Tack", "d": "Changing direction by turning the bow through the wind. Also the side the wind comes over." },
-    "jibe": { "t": "Jibe (gybe)", "d": "Changing direction by turning the stern through the wind; the boom swings across." },
-    "closehauled": { "t": "Close-hauled", "d": "Sailing as close to the wind as possible (about 45°)." },
-    "beamreach": { "t": "Beam reach", "d": "Sailing with the wind straight from the side (about 90°)." },
-    "broadreach": { "t": "Broad reach", "d": "Sailing with the wind from behind the beam." },
-    "run": { "t": "Run", "d": "Sailing with the wind straight from behind." },
-    "nogo": { "t": "No-go zone", "d": "Angles closer than about 45° to the wind, where the sails can’t fill." },
-    "apparent": { "t": "Apparent wind", "d": "The wind felt on board: true wind combined with the wind created by the boat’s speed." },
-    "trueWind": { "t": "True wind", "d": "The wind felt at a fixed point." },
-    "heel": { "t": "Heel", "d": "The sideways lean of the boat caused by the wind." },
-    "luff": { "t": "Luff", "d": "A sail fluttering instead of filling; sheet too loose or heading too close to the wind." },
-    "reef": { "t": "Reef", "d": "To reduce sail area, done in strong wind." },
-    "telltale": { "t": "Telltale", "d": "A short ribbon on the sail that shows airflow." },
-    "knot": { "t": "Knot", "d": "Unit of speed: one nautical mile per hour (about 1.85 km/h)." },
-    "beaufort": { "t": "Beaufort scale", "d": "A 0–12 scale of wind force." },
-    "helm": { "t": "Helm", "d": "The steering position and the person steering." },
-    "mooring": { "t": "Mooring", "d": "Securing the boat to a dock or buoy with lines." },
-    "anchor": { "t": "Anchor", "d": "A heavy device that holds the boat to the seabed." },
-    "lifejacket": { "t": "Lifejacket", "d": "A vest that keeps you afloat in the water." },
-    "mob": { "t": "Man overboard (MOB)", "d": "Someone has fallen into the water; needs an urgent manoeuvre." },
-    "mayday": { "t": "Mayday", "d": "The radio distress call for danger to life." },
-    "bearing": { "t": "Bearing", "d": "The direction to a point, in degrees." },
-    "gust": { "t": "Gust", "d": "A sudden, brief increase in wind speed." }
+  "safety": {
+   "cap": "Radio calls",
+   "hint": "Tap the cards to read.",
+   "items": {
+    "mayday": {
+     "n": "MAYDAY — life in danger",
+     "when": "Sinking, fire, man overboard: life is at risk.",
+     "say": "Mayday, Mayday, Mayday. This is Hey Sailor, Hey Sailor, Hey Sailor. My position is… Man overboard, four people on board."
+    },
+    "panpan": {
+     "n": "PAN-PAN — urgent",
+     "when": "Urgent but no danger to life: engine failure, drifting.",
+     "say": "Pan-pan, pan-pan, pan-pan. This is Hey Sailor. Engine failed, I am drifting. Requesting assistance."
+    },
+    "securite": {
+     "n": "SÉCURITÉ — safety message",
+     "when": "Information for safe navigation: floating object, weather warning.",
+     "say": "Sécurité, sécurité, sécurité. This is Hey Sailor. Floating timber on my course."
+    }
+   }
+  },
+  "weather": {
+   "cap": "Beaufort scale",
+   "slider": "Beaufort",
+   "kn": "knots",
+   "a1": "Great for learning!",
+   "a2": "Fun, but take care.",
+   "a3": "Reef the sails; experience needed.",
+   "a4": "Beginners: stay in port.",
+   "bf": {
+    "0": {
+     "n": "Calm",
+     "s": "The sea is like a mirror."
+    },
+    "1": {
+     "n": "Light air",
+     "s": "Small scaly ripples."
+    },
+    "2": {
+     "n": "Light breeze",
+     "s": "Small wavelets, crests don’t break."
+    },
+    "3": {
+     "n": "Gentle breeze",
+     "s": "Occasional whitecaps."
+    },
+    "4": {
+     "n": "Moderate breeze",
+     "s": "Frequent whitecaps."
+    },
+    "5": {
+     "n": "Fresh breeze",
+     "s": "Moderate long waves, plenty of foam."
+    },
+    "6": {
+     "n": "Strong breeze",
+     "s": "Large waves, foam everywhere."
+    },
+    "7": {
+     "n": "Near gale",
+     "s": "Sea heaps up, foam blows in streaks."
+    },
+    "8": {
+     "n": "Gale",
+     "s": "High waves, blown spray."
+    }
+   }
   }
+ },
+ "g": {
+  "hull": {
+   "t": "Hull",
+   "d": "The main body of the boat that sits in the water and holds the living space."
+  },
+  "bow": {
+   "t": "Bow",
+   "d": "The front end of the boat."
+  },
+  "stern": {
+   "t": "Stern",
+   "d": "The back end of the boat."
+  },
+  "port": {
+   "t": "Port",
+   "d": "The left side when facing the bow; red light."
+  },
+  "starboard": {
+   "t": "Starboard",
+   "d": "The right side when facing the bow; green light."
+  },
+  "keel": {
+   "t": "Keel",
+   "d": "The heavy fin under the boat; prevents capsizing and sideways slip."
+  },
+  "rudder": {
+   "t": "Rudder",
+   "d": "The movable underwater blade that changes the boat’s direction."
+  },
+  "tiller": {
+   "t": "Tiller",
+   "d": "The long lever used to steer the rudder."
+  },
+  "mast": {
+   "t": "Mast",
+   "d": "The vertical spar that carries the sails."
+  },
+  "boom": {
+   "t": "Boom",
+   "d": "The horizontal spar holding the foot of the mainsail."
+  },
+  "mainsail": {
+   "t": "Mainsail",
+   "d": "The large sail behind the mast."
+  },
+  "jib": {
+   "t": "Jib",
+   "d": "The triangular sail in front of the mast, attached to the forestay."
+  },
+  "halyard": {
+   "t": "Halyard",
+   "d": "A line used to hoist a sail."
+  },
+  "sheet": {
+   "t": "Sheet",
+   "d": "A line used to trim (adjust) a sail."
+  },
+  "winch": {
+   "t": "Winch",
+   "d": "A drum used to pull a line with great force."
+  },
+  "cleat": {
+   "t": "Cleat",
+   "d": "A fitting to which a line is made fast."
+  },
+  "fender": {
+   "t": "Fender",
+   "d": "An inflatable bumper that protects the boat from the dock or other boats."
+  },
+  "windward": {
+   "t": "Windward",
+   "d": "The side the wind comes from."
+  },
+  "leeward": {
+   "t": "Leeward",
+   "d": "The sheltered side, away from the wind."
+  },
+  "tack": {
+   "t": "Tack",
+   "d": "Changing direction by turning the bow through the wind. Also the side the wind comes over."
+  },
+  "jibe": {
+   "t": "Jibe (gybe)",
+   "d": "Changing direction by turning the stern through the wind; the boom swings across."
+  },
+  "closehauled": {
+   "t": "Close-hauled",
+   "d": "Sailing as close to the wind as possible (about 45°)."
+  },
+  "beamreach": {
+   "t": "Beam reach",
+   "d": "Sailing with the wind straight from the side (about 90°)."
+  },
+  "broadreach": {
+   "t": "Broad reach",
+   "d": "Sailing with the wind from behind the beam."
+  },
+  "run": {
+   "t": "Run",
+   "d": "Sailing with the wind straight from behind."
+  },
+  "nogo": {
+   "t": "No-go zone",
+   "d": "Angles closer than about 45° to the wind, where the sails can’t fill."
+  },
+  "apparent": {
+   "t": "Apparent wind",
+   "d": "The wind felt on board: true wind combined with the wind created by the boat’s speed."
+  },
+  "trueWind": {
+   "t": "True wind",
+   "d": "The wind felt at a fixed point."
+  },
+  "heel": {
+   "t": "Heel",
+   "d": "The sideways lean of the boat caused by the wind."
+  },
+  "luff": {
+   "t": "Luff",
+   "d": "A sail fluttering instead of filling; sheet too loose or heading too close to the wind."
+  },
+  "reef": {
+   "t": "Reef",
+   "d": "To reduce sail area, done in strong wind."
+  },
+  "telltale": {
+   "t": "Telltale",
+   "d": "A short ribbon on the sail that shows airflow."
+  },
+  "knot": {
+   "t": "Knot",
+   "d": "Unit of speed: one nautical mile per hour (about 1.85 km/h)."
+  },
+  "beaufort": {
+   "t": "Beaufort scale",
+   "d": "A 0–12 scale of wind force."
+  },
+  "helm": {
+   "t": "Helm",
+   "d": "The steering position and the person steering."
+  },
+  "mooring": {
+   "t": "Mooring",
+   "d": "Securing the boat to a dock or buoy with lines."
+  },
+  "anchor": {
+   "t": "Anchor",
+   "d": "A heavy device that holds the boat to the seabed."
+  },
+  "lifejacket": {
+   "t": "Lifejacket",
+   "d": "A vest that keeps you afloat in the water."
+  },
+  "mob": {
+   "t": "Man overboard (MOB)",
+   "d": "Someone has fallen into the water; needs an urgent manoeuvre."
+  },
+  "mayday": {
+   "t": "Mayday",
+   "d": "The radio distress call for danger to life."
+  },
+  "bearing": {
+   "t": "Bearing",
+   "d": "The direction to a point, in degrees."
+  },
+  "gust": {
+   "t": "Gust",
+   "d": "A sudden, brief increase in wind speed."
+  }
+ },
+ "l2": {
+  "intro": "6 essential sailor’s knots. Learn each one step by step, rotate it in 3D, then recognise it in the test.",
+  "knots": "Knots",
+  "progress": "{{n}}/6 knots done",
+  "testCard": {
+   "title": "Recognition test",
+   "desc": "Pick the right knot from 5 options; get it right to complete the knot."
+  },
+  "page": {
+   "use": "What is it for?",
+   "steps": "Steps",
+   "finished": "Finished",
+   "viewer": "3D view",
+   "drag": "Drag to rotate, pinch or scroll to zoom.",
+   "play": "Play",
+   "pause": "Pause",
+   "back": "Previous step",
+   "next": "Next step",
+   "restart": "Restart",
+   "stepOf": "Step {{n}}/{{total}}",
+   "done": "Done",
+   "tryTest": "Go to the recognition test",
+   "fin": "Done"
+  },
+  "test": {
+   "q": "Which knot is this?",
+   "right": "Correct! Knot completed.",
+   "wrong": "Not quite. It was: {{name}}. This knot will come up again.",
+   "left": "Left: {{n}}",
+   "next": "Next",
+   "allDone": "You completed all 6 knots!",
+   "unlocked": "Level 3 — 3D Boat Simulator is unlocked.",
+   "toMap": "Back to the map",
+   "empty": "All knots are done. Revisit the knot pages to practise again."
+  },
+  "k": {
+   "bowline": {
+    "n": "Bowline",
+    "use": "Makes a fixed loop that doesn’t slip and is easy to untie even after loading. Used to attach a sheet or line to a ring, cleat or post.",
+    "s": [
+     "Make a small loop (the hole) in the standing part, with the working end on top.",
+     "Pass the working end up through the loop (the rabbit comes out of the hole).",
+     "Take the end behind the standing part (the rabbit goes round the tree).",
+     "Pass the end back down the same hole (the rabbit goes back into the hole).",
+     "Pull the end and the standing part together to tighten. It holds, yet unties easily."
+    ],
+    "tip": "The rabbit comes out of the hole, round the tree, and back down the hole."
+   },
+   "clovehitch": {
+    "n": "Clove Hitch",
+    "use": "Quickly ties a line to a post, cleat or rail; easy to adjust. Great for hanging fenders.",
+    "s": [
+     "Pass the line up in front of the post.",
+     "Take it round the back and bring it to the front again.",
+     "Cross the second turn over the first (an X appears).",
+     "Pass it round the back once more and leave the end free.",
+     "Pull both ends to tighten; the two turns lock each other."
+    ],
+    "tip": "You should see an X on the front."
+   },
+   "reefknot": {
+    "n": "Reef Knot",
+    "use": "Joins two lines or the two ends of one line; used to tie the reef points when reefing. Not reliable under heavy load.",
+    "s": [
+     "Make a bight (hook) with the end of the first line.",
+     "Pass the second line through the first hook.",
+     "Bring the second line back under the first hook so the hooks interlock.",
+     "The two hooks are locked together; the ends should lie in pairs on each side.",
+     "Pull all four ends to tighten. It should look flat and symmetrical."
+    ],
+    "tip": "Right over left, left over right: two half knots in opposite directions."
+   },
+   "sheetbend": {
+    "n": "Sheet Bend",
+    "use": "Joins two lines of different thickness, e.g. a sheet to the clew of a jib.",
+    "s": [
+     "Make a bight with the thicker line.",
+     "Bring the end of the thinner line next to the bight.",
+     "Pass the thin line up through the bight.",
+     "Take it round behind both legs of the bight.",
+     "Tuck it under itself and tighten; both ends should lie on the same side."
+    ],
+    "tip": "The thin line wraps the thick line’s bight."
+   },
+   "doublebowline": {
+    "n": "Double Bowline",
+    "use": "A bowline with a doubled eye: stronger, and the load is shared better round the ring.",
+    "s": [
+     "Make a small loop in the standing part.",
+     "Take the end round twice to make a doubled eye, then pass it up through the loop.",
+     "Take the end behind the standing part.",
+     "Pass the end back down the same hole.",
+     "Pull tight: the double turn makes the eye stronger."
+    ],
+    "tip": "Tied like a bowline; the only difference is the eye is wound twice."
+   },
+   "figure8": {
+    "n": "Figure-Eight Stopper",
+    "use": "A stopper tied in the end of a line so it can’t run out through a block or fairlead. Easy to untie.",
+    "s": [
+     "Make a loop with the end of the line.",
+     "Take the end behind the standing part.",
+     "Bring it to the front and pass it through the loop.",
+     "It should look like a figure 8; pull the end through the loop.",
+     "Tighten: a figure-eight stopper that unties easily."
+    ],
+    "tip": "It’s named after its shape: an ‘8’."
+   }
+  }
+ }
 }

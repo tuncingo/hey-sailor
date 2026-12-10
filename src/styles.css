@@ -96,3 +96,18 @@ input[type=range] { width: 100%; accent-color: var(--coral); height: 36px; }
 .center { text-align: center; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media (min-width: 700px) { .app { padding-top: 10px; } .hero h1 { font-size: 2.4rem; } .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .grid2 > .card { margin: 0; } }
+
+/* Level 2 — knots */
+.kstrip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.kfig { margin: 0; border: 2px solid var(--line); border-radius: 12px; background: #f5faff; padding: 4px; text-align: center; cursor: pointer; min-width: 0; }
+.kfig.on { border-color: var(--coral); }
+.kfig svg { width: 100%; height: auto; display: block; }
+.kfig figcaption { font-size: .72rem; color: var(--mute); }
+.kfig.fin { border-style: dashed; }
+.ksteps { padding-left: 22px; margin: 14px 0 0; } .ksteps li { margin-bottom: 8px; color: var(--mute); } .ksteps li.on { color: var(--ink); font-weight: 700; }
+.k3d { height: 320px; border-radius: 18px; overflow: hidden; background: #e3f0fb; }
+.kc { font-size: 1.5rem; } .kc:disabled { opacity: .35; }
+.knotcard { display: block; text-decoration: none; color: inherit; }
+.kthumb { background: #f5faff; border-radius: 12px; margin-bottom: 8px; padding: 4px; } .kthumb svg { width: 100%; height: auto; display: block; max-height: 130px; }
+.kthumb.big svg { max-height: 240px; margin: 0 auto; }
+@media (max-width: 520px) { .kstrip { gap: 4px; } }

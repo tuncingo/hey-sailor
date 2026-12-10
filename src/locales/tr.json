@@ -1,276 +1,951 @@
 {
-  "ui": { "back": "Geri", "glossary": "Sözlük", "settings": "Ayarlar" },
-  "app": { "name": "Hey Sailor", "tagline": "Yelkeni adım adım öğren. Eğlenceli, ciddi değil." },
-  "onb": {
-    "title": "Hoş geldin, tayfa!",
-    "sub": "Seni tanıyalım ve yolculuğa çıkalım.",
-    "nameLabel": "Adın ne?",
-    "namePh": "Örn. Deniz",
-    "langLabel": "Dil",
-    "start": "Yola çıkalım",
-    "local": "Verilerin yalnızca bu cihazda saklanır."
+ "ui": {
+  "back": "Geri",
+  "glossary": "Sözlük",
+  "settings": "Ayarlar"
+ },
+ "app": {
+  "name": "Hey Sailor",
+  "tagline": "Yelkeni adım adım öğren. Eğlenceli, ciddi değil."
+ },
+ "onb": {
+  "title": "Hoş geldin, tayfa!",
+  "sub": "Seni tanıyalım ve yolculuğa çıkalım.",
+  "nameLabel": "Adın ne?",
+  "namePh": "Örn. Deniz",
+  "langLabel": "Dil",
+  "start": "Yola çıkalım",
+  "local": "Verilerin yalnızca bu cihazda saklanır."
+ },
+ "map": {
+  "hello": "Merhaba {{name}}!",
+  "sub": "Yelken yolculuğun burada başlıyor. Seviyeleri sırayla tamamla.",
+  "title": "Yolculuk haritan",
+  "level": "SEVİYE",
+  "done": "Tamam",
+  "soon": "Yakında",
+  "soonText": "Bu seviye bir sonraki güncellemede açılacak. Takipte kal!",
+  "lock2": "Seviye 1 final sınavını geç",
+  "lock3": "Tüm düğümleri öğren",
+  "lock4": "Seviye 3 sertifikasını al"
+ },
+ "levels": {
+  "1": {
+   "title": "Teori",
+   "desc": "Tekne, rüzgâr, kurallar ve güvenlik"
   },
-  "map": {
-    "hello": "Merhaba {{name}}!",
-    "sub": "Yelken yolculuğun burada başlıyor. Seviyeleri sırayla tamamla.",
-    "title": "Yolculuk haritan",
-    "level": "SEVİYE",
-    "done": "Tamam",
-    "soon": "Yakında",
-    "soonText": "Bu seviye bir sonraki güncellemede açılacak. Takipte kal!",
-    "lock2": "Seviye 1 final sınavını geç",
-    "lock3": "Tüm düğümleri öğren",
-    "lock4": "Seviye 3 sertifikasını al"
+  "2": {
+   "title": "Denizci Düğümleri",
+   "desc": "6 temel düğüm, 3B animasyonla"
   },
-  "levels": {
-    "1": { "title": "Teori", "desc": "Tekne, rüzgâr, kurallar ve güvenlik" },
-    "2": { "title": "Denizci Düğümleri", "desc": "6 temel düğüm, 3B animasyonla" },
-    "3": { "title": "3B Tekne Simülasyonu", "desc": "Dümene geç ve gerçek gibi seyret" },
-    "4": { "title": "Gerçek Rotalar", "desc": "Gerçek koylarda rota planla ve seyret" }
+  "3": {
+   "title": "3B Tekne Simülasyonu",
+   "desc": "Dümene geç ve gerçek gibi seyret"
   },
-  "quiz": {
-    "progress": "Soru {{n}}/{{total}}", "correct": "Doğru!", "wrong": "Yanlış.", "next": "Sonraki", "finish": "Bitir",
-    "pass": "Harika!", "fail": "Biraz daha çalış", "retry": "Tekrar dene", "continue": "Devam"
-  },
-  "l1": {
-    "progress": "{{done}}/{{total}} ders tamam", "lesson": "Ders", "startQuiz": "Mini testi çöz",
-    "lessonPass": "Dersi tamamladın!", "lessonFail": "Geçmek için en az 2 doğru gerekir. Dersi tekrar okuyup yeniden dene.",
-    "examTitle": "Seviye 1 Final Sınavı", "examDesc": "Geçersen Seviye 2 açılır (%70).", "examLocked": "Önce tüm dersleri tamamla.",
-    "examRules": "{{n}} soru. Geçmek için %{{pass}} gerekir.", "examStart": "Sınava başla",
-    "examPass": "Sınavı geçtin! Seviye 2 açıldı.", "examFail": "Geçmek için %70 gerekir. Derslere göz atıp yeniden dene.",
-    "examPassedTitle": "Tebrikler, Seviye 1 tamam!", "examPassedText": "Seviye 2 — Denizci Düğümleri açıldı.", "toMap": "Haritaya dön",
-    "glossDesc": "Denizcilik terimleri — 6 dilde",
-    "lessons": {
-      "parts": {
-        "title": "Teknenin Parçaları", "sub": "Gövdeden yelkene: tekneyi tanıyalım.",
-        "s": [
-          { "h": "Gövde ve yönler", "p": "Teknenin ana gövdesine gövde (hull) denir. Ön tarafı pruva (baş), arka tarafı pupa (kıç) olarak adlandırılır. Pruvaya bakarken sol taraf iskele, sağ taraf sancaktır." },
-          { "h": "Su altı: omurga ve dümen", "p": "Omurga (keel) tekneyi devrilmeye karşı dengeler ve yana kaymasını önler. Dümen (rudder) suyun altındaki kanattır; yönü o değiştirir. Yeke (tiller) ya da dümen simidi ile kumanda edilir." },
-          { "h": "Direk, bumba ve yelkenler", "p": "Direk (mast) yelkenleri taşır. Ana yelken direğin arkasındadır ve alt kenarı bumba denen kolda durur. Flok ise direğin önünde, ön stay halatına bağlıdır. Drizya yelkeni yukarı çeker, şot yelkeni ayarlar." }
-        ],
-        "tip": "Teknede ‘ip’ yoktur! Her halatın bir adı ve görevi vardır: drizya yukarı çeker, şot ayarlar.",
-        "q": {
-          "q1": { "q": "Pruvaya bakarken sağ tarafınıza ne denir?", "o": ["Sancak", "İskele", "Pupa", "Bumba"], "e": "Pruvaya bakarken sağ taraf sancak, sol taraf iskeledir." },
-          "q2": { "q": "Yelkeni yukarı çeken halatın adı nedir?", "o": ["Şot", "Drizya", "Usturmaça", "Yeke"], "e": "Drizya yelkeni çeker; şot ise yelkeni ayarlar. Usturmaça tekneyi koruyan şişme balondur." },
-          "q3": { "q": "Teknenin yana kaymasını önleyen ve dengeyi sağlayan parça hangisidir?", "o": ["Omurga", "Bumba", "Flok", "Direk"], "e": "Su altındaki omurga hem ağırlığıyla dengeler hem yana kaymayı önler." }
-        }
-      },
-      "wind": {
-        "title": "Rüzgâr ve Seyir Açıları", "sub": "Yelkenciliğin en önemli üç harfi: rüzgâr.",
-        "s": [
-          { "h": "Rüzgâr nereden esiyor?", "p": "Yelkencilikte rüzgâr her zaman geldiği yöne göre adlandırılır. Rüzgârın geldiği tarafa rüzgâr üstü (windward), gittiği tarafa rüzgâr altı (leeward) denir. Rüzgâr açısını okumak her şeyin başıdır." },
-          { "h": "Seyir açıları", "p": "Tekne yönünün rüzgâra göre açısı seyri belirler: orsa (~45°), dar apaz, apaz (90°), geniş apaz ve pupa (180°). En hızlı seyir genellikle apaz ve geniş apazdadır." },
-          { "h": "Yasak bölge", "p": "Rüzgârın geldiği yönün iki yanında yaklaşık 45°’lik bir bölge vardır: yasak bölge (no-go zone). Burada yelkenler dolmaz, tekne durur. Rüzgâra doğru ilerlemek için zikzak çizersiniz; her yön değiştirmeye kavança (tack) denir." }
-        ],
-        "tip": "Aşağıdaki diyagramda kaydırıcıyı oynat: tekne yasak bölgeye girince hızın sıfıra düştüğünü gör.",
-        "q": {
-          "q1": { "q": "Hangi seyirde rüzgâr tam yandan (yaklaşık 90°) gelir?", "o": ["Orsa", "Apaz", "Pupa", "Geniş apaz"], "e": "Rüzgâr tam yandan geliyorsa apaz (beam reach) seyredilir." },
-          "q2": { "q": "Rüzgâra yaklaşık kaç dereceden daha dar açıyla seyredilemez (yasak bölge)?", "o": ["Yaklaşık 45°", "Yaklaşık 90°", "Yaklaşık 135°", "Yaklaşık 180°"], "e": "Yelkenli tekneler rüzgâra yaklaşık 40-45° kadar yaklaşabilir; daha dar açıda yelken dolmaz." },
-          "q3": { "q": "Rüzgârın geldiği tarafa ne ad verilir?", "o": ["Rüzgâr altı", "Rüzgâr üstü", "Sancak", "Pruva"], "e": "Rüzgârın geldiği taraf rüzgâr üstü (windward), korunaklı taraf rüzgâr altıdır." }
-        }
-      },
-      "trim": {
-        "title": "Yelken Trimi", "sub": "Şotu doğru ayarla, tekne uçsun.",
-        "s": [
-          { "h": "Yelken neden çalışır?", "p": "Rüzgâr yelkenin iki yüzünden uçak kanadı gibi akar; iki yüz arasındaki basınç farkı tekneyi ileri çeker. Yelkenin rüzgâra göre açısını şot ile ayarlarsınız." },
-          { "h": "Şot ayarı: bırak ve çek", "p": "Kural: yelken titremeye (luff) başlayana kadar şotu bırakın, sonra titreme durana kadar azıcık çekin. Rüzgâra yakın seyirde şotlar sıkı, rüzgâr altında bol olur." },
-          { "h": "İpçikler ve yatma", "p": "Yelkendeki kısa ipçikler (telltale) akışı gösterir: iki yandaki ipçik de düz akıyorsa yelken doğru ayarlıdır. Tekne fazla yatıyorsa (heel) şotu bırakın ya da camadan alın." }
-        ],
-        "tip": "Aşağıda rüzgâr açısını ve şotu değiştir; yelkenin rengi ayarın doğru olup olmadığını söyler.",
-        "q": {
-          "q1": { "q": "Rotan doğru ama yelkenin ön kenarı titriyor (luff). Ne yapmalısın?", "o": ["Şotu biraz çekmek", "Şotu bırakmak", "Yelkeni indirmek", "Rüzgâra doğru dönmek"], "e": "Titreme yelkenin fazla bol olduğunu gösterir; titreme duruncaya kadar şotu çekin." },
-          "q2": { "q": "Tekne aşırı yatıyor. İlk müdahale ne olmalı?", "o": ["Şotu bırakmak", "Şotu çekmek", "Hızlanmak", "Motoru çalıştırmak"], "e": "Şotu bırakmak rüzgârın itişini azaltır, tekne doğrulur." },
-          "q3": { "q": "Rüzgâr altında (pupa) şotlar nasıl olmalı?", "o": ["Sonuna kadar sıkı", "Bol (açık)", "Hiç fark etmez", "Bağlı kalmalı"], "e": "Rüzgâr arkadan gelirken yelken dışarı açılır; şotlar bol olur." }
-        }
-      },
-      "sides": {
-        "title": "İskele, Sancak ve Fenerler", "sub": "Sağı solu karıştırmamanın yolu.",
-        "s": [
-          { "h": "İskele ve sancak", "p": "Pruvaya bakarken sol taraf iskele (port), sağ taraf sancak (starboard)’tır. İskele kırmızı, sancak yeşil renkle gösterilir. İpucu: iskele = kırmızı = sol." },
-          { "h": "Seyir fenerleri", "p": "Gece teknelerin renkli feneri size yönünü söyler: sancakta yeşil, iskelede kırmızı. Kıçta beyaz fener bulunur. Hem kırmızı hem yeşil görüyorsanız tekne size doğru geliyordur." },
-          { "h": "Neden önemli?", "p": "Komutlar ve kurallar hep iskele/sancak ile verilir, çünkü ‘sağ’ ve ‘sol’ bakılan yöne göre karışabilir; iskele ve sancak ise tekneye göre sabittir." }
-        ],
-        "tip": "Diyagramda gözlemciyi tekne etrafında döndür ve hangi fenerlerin göründüğüne bak.",
-        "q": {
-          "q1": { "q": "İskele hangi renkle gösterilir?", "o": ["Kırmızı", "Yeşil", "Beyaz", "Mavi"], "e": "İskele kırmızı, sancak yeşildir." },
-          "q2": { "q": "Gece karşınızdaki teknenin yalnızca yeşil fenerini görüyorsunuz. Tekne size hangi tarafını gösteriyor?", "o": ["Sancak tarafını", "İskele tarafını", "Kıçını", "Pruvasını"], "e": "Yeşil fener sancaktadır; yeşil görüyorsanız teknenin sancak tarafını görüyorsunuz." },
-          "q3": { "q": "Karşınızdaki teknenin hem kırmızı hem yeşil fenerini görüyorsunuz. Anlamı nedir?", "o": ["Tekne size doğru geliyor", "Tekne sizden uzaklaşıyor", "Tekne demirli", "Tekne yan dönmüş"], "e": "İki yan feneri birlikte görmek, teknenin tam size doğru geldiği anlamına gelir." }
-        }
-      },
-      "row": {
-        "title": "Yol Hakkı Kuralları", "sub": "Kim yol verir, kim rotasını korur?",
-        "s": [
-          { "h": "Neden kural var?", "p": "Denizde trafik ışığı yoktur; çarpışmayı herkesin aynı kuralları bilmesi önler (COLREG). İki tekneden biri yol verir (give-way), diğeri rotasını ve hızını korur (stand-on)." },
-          { "h": "Yelkenlilerde kurallar", "p": "1) Farklı amurada: iskele amuradaki tekne, sancak amuradaki tekneye yol verir. 2) Aynı amurada: rüzgâr üstündeki tekne, rüzgâr altındakine yol verir. 3) Arkadan yetişen (sollayan) tekne öndekine yol verir. Amura, rüzgârı hangi taraftan aldığınızdır." },
-          { "h": "Motorlu, yelkenli ve büyük gemiler", "p": "Genel olarak motorlu tekne yelkenliye yol verir; ancak dar kanalda seyreden büyük gemilerin ve manevra kabiliyeti kısıtlı teknelerin önceliği vardır. Hak sahibi olsanız da çarpışmayı önlemek için erken ve net manevra yapın." }
-        ],
-        "tip": "Diyagramdaki senaryoları tek tek aç. Kırmızı kesikli halka yol verir, yeşil halka rotasını korur.",
-        "q": {
-          "q1": { "q": "Karşılaşan iki yelkenliden biri iskele amurada, diğeri sancak amurada seyrediyor. Kim yol verir?", "o": ["İskele amuradaki", "Sancak amuradaki", "Büyük olan", "Hızlı olan"], "e": "İskele amurada seyreden tekne, sancak amuradakine yol verir." },
-          "q2": { "q": "Aynı amurada seyreden iki yelkenliden hangisi yol verir?", "o": ["Rüzgâr üstündeki", "Rüzgâr altındaki", "Hep soldaki", "Küçük olan"], "e": "Aynı amurada rüzgâr üstündeki tekne, rüzgâr altındakine yol verir." },
-          "q3": { "q": "Bir tekne diğerine arkadan yetişip onu sollayacak. Kim yol vermelidir?", "o": ["Sollayan tekne", "Sollanan tekne", "İkisi de durur", "Rüzgâr altındaki"], "e": "Sollayan tekne, her zaman öndeki tekneye yol verir." }
-        }
-      },
-      "safety": {
-        "title": "Güvenlik ve İmdat", "sub": "Can yeleği, telsiz ve adam denize düştü.",
-        "s": [
-          { "h": "Can yeleği ve donanım", "p": "Herkes için uygun boyda can yeleği şarttır; sert havada ve geceleri takılır, gerekirse emniyet kemeri (harness) ile tekneye bağlanılır. Teknede ‘bir el kendine, bir el tekneye’ kuralı geçerlidir." },
-          { "h": "Telsiz ve imdat çağrıları", "p": "VHF telsizde 16. kanal imdat ve çağrı kanalıdır. MAYDAY: can tehlikesi. PAN-PAN: acil ama ani can tehlikesi yok. SÉCURITÉ: güvenlik duyurusu. Tekne adınızı, konumunuzu ve kişi sayısını söyleyin." },
-          { "h": "Adam denize düştü (MOB)", "p": "‘Adam denize!’ diye bağırın, kişiyi parmağınızla göstermeyi bırakmayın, can simidini atın ve konumu kaydedin. Panik yapmadan manevra yapılır; bunu Seviye 3’te uygulayacaksınız." }
-        ],
-        "tip": "Çağrı kartlarına dokun: hangi durumda hangi çağrının yapılacağını öğren.",
-        "q": {
-          "q1": { "q": "VHF telsizde imdat ve çağrı kanalı hangisidir?", "o": ["Kanal 16", "Kanal 1", "Kanal 72", "Kanal 9"], "e": "Kanal 16 uluslararası imdat, güvenlik ve çağrı kanalıdır." },
-          "q2": { "q": "Can tehlikesi olduğunda hangi çağrı yapılır?", "o": ["MAYDAY", "PAN-PAN", "SÉCURITÉ", "Hiçbiri"], "e": "MAYDAY can ve tekne tehlikesi içindir. PAN-PAN acil ama can tehlikesi olmayan durumlar içindir." },
-          "q3": { "q": "Adam denize düştüğünde hemen ne yapılmalı?", "o": ["Bağırıp can simidi atmak, kişiyi gözden kaybetmemek", "Demir atmak", "Tüm yelkenleri hemen indirmek", "Kıyıya doğru kaçmak"], "e": "Önce alarm verin, can simidini atın ve gözünüzü kişiden ayırmayın; manevra sonra gelir." }
-        }
-      },
-      "weather": {
-        "title": "Hava Durumu Temelleri", "sub": "Çıkmadan önce denizi oku.",
-        "s": [
-          { "h": "Çıkmadan önce bak", "p": "Her seyir öncesi hava tahminine bakın: rüzgâr yönü, hızı (knot), hamleler (gust), dalga ve görüş. Tahmin kötüyse limanda kalmak en iyi manevradır." },
-          { "h": "Beaufort ölçeği", "p": "Rüzgâr kuvveti Beaufort ölçeğiyle 0’dan 12’ye sınıflandırılır. Yeni başlayanlar için 1-3 idealdir, 4 güzel ama dikkatlidir, 5 ve üzeri camadan gerektirir, 6 ve üzerinde limanda kalın." },
-          { "h": "Doğanın işaretleri", "p": "Barometre hızla düşüyorsa, gökyüzü aniden kararıyorsa ya da hamleler artıyorsa hava bozuyordur. Yaz öğleden sonraları kıyıdan denize doğru deniz meltemi (imbat) güçlenir." }
-        ],
-        "tip": "Kaydırıcıyı oynat: Beaufort arttıkça dalgaların ve flamanın nasıl değiştiğine bak.",
-        "q": {
-          "q1": { "q": "Rüzgâr Beaufort 6 (kuvvetli) ise yeni başlayan biri ne yapmalı?", "o": ["Limanda kalmak", "Tam yelkenle çıkmak", "Yalnız ana yelkenle çıkmak", "Arkadaşlarla yarışmak"], "e": "Beaufort 6 ve üzeri yeni başlayanlar için fazla zordur; limanda kalmak en güvenlisidir." },
-          "q2": { "q": "Barometre hızla düşüyor. Bu ne anlama gelir?", "o": ["Hava bozuyor", "Hava düzeliyor", "Rüzgâr kesilecek", "Hiçbir şey"], "e": "Hızlı basınç düşüşü genellikle kötü havanın ve güçlü rüzgârın habercisidir." },
-          "q3": { "q": "Hava durumunda ‘hamle’ (gust) nedir?", "o": ["Rüzgârın ani, kısa süreli şiddetlenmesi", "Dalga yüksekliği", "Akıntı", "Sis"], "e": "Hamle, rüzgârın birdenbire kuvvetlenip tekrar sakinleşmesidir; trimi hazırlıklı tutun." }
-        }
-      }
+  "4": {
+   "title": "Gerçek Rotalar",
+   "desc": "Gerçek koylarda rota planla ve seyret"
+  }
+ },
+ "quiz": {
+  "progress": "Soru {{n}}/{{total}}",
+  "correct": "Doğru!",
+  "wrong": "Yanlış.",
+  "next": "Sonraki",
+  "finish": "Bitir",
+  "pass": "Harika!",
+  "fail": "Biraz daha çalış",
+  "retry": "Tekrar dene",
+  "continue": "Devam"
+ },
+ "l1": {
+  "progress": "{{done}}/{{total}} ders tamam",
+  "lesson": "Ders",
+  "startQuiz": "Mini testi çöz",
+  "lessonPass": "Dersi tamamladın!",
+  "lessonFail": "Geçmek için en az 2 doğru gerekir. Dersi tekrar okuyup yeniden dene.",
+  "examTitle": "Seviye 1 Final Sınavı",
+  "examDesc": "Geçersen Seviye 2 açılır (%70).",
+  "examLocked": "Önce tüm dersleri tamamla.",
+  "examRules": "{{n}} soru. Geçmek için %{{pass}} gerekir.",
+  "examStart": "Sınava başla",
+  "examPass": "Sınavı geçtin! Seviye 2 açıldı.",
+  "examFail": "Geçmek için %70 gerekir. Derslere göz atıp yeniden dene.",
+  "examPassedTitle": "Tebrikler, Seviye 1 tamam!",
+  "examPassedText": "Seviye 2 — Denizci Düğümleri açıldı.",
+  "toMap": "Haritaya dön",
+  "glossDesc": "Denizcilik terimleri — 6 dilde",
+  "lessons": {
+   "parts": {
+    "title": "Teknenin Parçaları",
+    "sub": "Gövdeden yelkene: tekneyi tanıyalım.",
+    "s": [
+     {
+      "h": "Gövde ve yönler",
+      "p": "Teknenin ana gövdesine gövde (hull) denir. Ön tarafı pruva (baş), arka tarafı pupa (kıç) olarak adlandırılır. Pruvaya bakarken sol taraf iskele, sağ taraf sancaktır."
+     },
+     {
+      "h": "Su altı: omurga ve dümen",
+      "p": "Omurga (keel) tekneyi devrilmeye karşı dengeler ve yana kaymasını önler. Dümen (rudder) suyun altındaki kanattır; yönü o değiştirir. Yeke (tiller) ya da dümen simidi ile kumanda edilir."
+     },
+     {
+      "h": "Direk, bumba ve yelkenler",
+      "p": "Direk (mast) yelkenleri taşır. Ana yelken direğin arkasındadır ve alt kenarı bumba denen kolda durur. Flok ise direğin önünde, ön stay halatına bağlıdır. Drizya yelkeni yukarı çeker, şot yelkeni ayarlar."
+     }
+    ],
+    "tip": "Teknede ‘ip’ yoktur! Her halatın bir adı ve görevi vardır: drizya yukarı çeker, şot ayarlar.",
+    "q": {
+     "q1": {
+      "q": "Pruvaya bakarken sağ tarafınıza ne denir?",
+      "o": [
+       "Sancak",
+       "İskele",
+       "Pupa",
+       "Bumba"
+      ],
+      "e": "Pruvaya bakarken sağ taraf sancak, sol taraf iskeledir."
+     },
+     "q2": {
+      "q": "Yelkeni yukarı çeken halatın adı nedir?",
+      "o": [
+       "Şot",
+       "Drizya",
+       "Usturmaça",
+       "Yeke"
+      ],
+      "e": "Drizya yelkeni çeker; şot ise yelkeni ayarlar. Usturmaça tekneyi koruyan şişme balondur."
+     },
+     "q3": {
+      "q": "Teknenin yana kaymasını önleyen ve dengeyi sağlayan parça hangisidir?",
+      "o": [
+       "Omurga",
+       "Bumba",
+       "Flok",
+       "Direk"
+      ],
+      "e": "Su altındaki omurga hem ağırlığıyla dengeler hem yana kaymayı önler."
+     }
     }
+   },
+   "wind": {
+    "title": "Rüzgâr ve Seyir Açıları",
+    "sub": "Yelkenciliğin en önemli üç harfi: rüzgâr.",
+    "s": [
+     {
+      "h": "Rüzgâr nereden esiyor?",
+      "p": "Yelkencilikte rüzgâr her zaman geldiği yöne göre adlandırılır. Rüzgârın geldiği tarafa rüzgâr üstü (windward), gittiği tarafa rüzgâr altı (leeward) denir. Rüzgâr açısını okumak her şeyin başıdır."
+     },
+     {
+      "h": "Seyir açıları",
+      "p": "Tekne yönünün rüzgâra göre açısı seyri belirler: orsa (~45°), dar apaz, apaz (90°), geniş apaz ve pupa (180°). En hızlı seyir genellikle apaz ve geniş apazdadır."
+     },
+     {
+      "h": "Yasak bölge",
+      "p": "Rüzgârın geldiği yönün iki yanında yaklaşık 45°’lik bir bölge vardır: yasak bölge (no-go zone). Burada yelkenler dolmaz, tekne durur. Rüzgâra doğru ilerlemek için zikzak çizersiniz; her yön değiştirmeye tramola (tack) denir."
+     }
+    ],
+    "tip": "Aşağıdaki diyagramda kaydırıcıyı oynat: tekne yasak bölgeye girince hızın sıfıra düştüğünü gör.",
+    "q": {
+     "q1": {
+      "q": "Hangi seyirde rüzgâr tam yandan (yaklaşık 90°) gelir?",
+      "o": [
+       "Orsa",
+       "Apaz",
+       "Pupa",
+       "Geniş apaz"
+      ],
+      "e": "Rüzgâr tam yandan geliyorsa apaz (beam reach) seyredilir."
+     },
+     "q2": {
+      "q": "Rüzgâra yaklaşık kaç dereceden daha dar açıyla seyredilemez (yasak bölge)?",
+      "o": [
+       "Yaklaşık 45°",
+       "Yaklaşık 90°",
+       "Yaklaşık 135°",
+       "Yaklaşık 180°"
+      ],
+      "e": "Yelkenli tekneler rüzgâra yaklaşık 40-45° kadar yaklaşabilir; daha dar açıda yelken dolmaz."
+     },
+     "q3": {
+      "q": "Rüzgârın geldiği tarafa ne ad verilir?",
+      "o": [
+       "Rüzgâr altı",
+       "Rüzgâr üstü",
+       "Sancak",
+       "Pruva"
+      ],
+      "e": "Rüzgârın geldiği taraf rüzgâr üstü (windward), korunaklı taraf rüzgâr altıdır."
+     }
+    }
+   },
+   "trim": {
+    "title": "Yelken Trimi",
+    "sub": "Şotu doğru ayarla, tekne uçsun.",
+    "s": [
+     {
+      "h": "Yelken neden çalışır?",
+      "p": "Rüzgâr yelkenin iki yüzünden uçak kanadı gibi akar; iki yüz arasındaki basınç farkı tekneyi ileri çeker. Yelkenin rüzgâra göre açısını şot ile ayarlarsınız."
+     },
+     {
+      "h": "Şot ayarı: bırak ve çek",
+      "p": "Kural: yelken titremeye (luff) başlayana kadar şotu laçka edin (bırakın), sonra titreme durana kadar azıcık çekin. Rüzgâra yakın seyirde şotlar sıkı, rüzgâr altında bol olur."
+     },
+     {
+      "h": "İpçikler ve yatma",
+      "p": "Yelkendeki kısa ipçikler (telltale) akışı gösterir: iki yandaki ipçik de düz akıyorsa yelken doğru ayarlıdır. Tekne fazla yatıyorsa (heel) şotu bırakın ya da camadan alın."
+     }
+    ],
+    "tip": "Aşağıda rüzgâr açısını ve şotu değiştir; yelkenin rengi ayarın doğru olup olmadığını söyler.",
+    "q": {
+     "q1": {
+      "q": "Rotan doğru ama yelkenin ön kenarı titriyor (luff). Ne yapmalısın?",
+      "o": [
+       "Şotu biraz çekmek",
+       "Şotu bırakmak",
+       "Yelkeni indirmek",
+       "Rüzgâra doğru dönmek"
+      ],
+      "e": "Titreme yelkenin fazla bol olduğunu gösterir; titreme duruncaya kadar şotu çekin."
+     },
+     "q2": {
+      "q": "Tekne aşırı yatıyor. İlk müdahale ne olmalı?",
+      "o": [
+       "Şotu bırakmak",
+       "Şotu çekmek",
+       "Hızlanmak",
+       "Motoru çalıştırmak"
+      ],
+      "e": "Şotu bırakmak rüzgârın itişini azaltır, tekne doğrulur."
+     },
+     "q3": {
+      "q": "Rüzgâr altında (pupa) şotlar nasıl olmalı?",
+      "o": [
+       "Sonuna kadar sıkı",
+       "Bol (açık)",
+       "Hiç fark etmez",
+       "Bağlı kalmalı"
+      ],
+      "e": "Rüzgâr arkadan gelirken yelken dışarı açılır; şotlar bol olur."
+     }
+    }
+   },
+   "sides": {
+    "title": "İskele, Sancak ve Fenerler",
+    "sub": "Sağı solu karıştırmamanın yolu.",
+    "s": [
+     {
+      "h": "İskele ve sancak",
+      "p": "Pruvaya bakarken sol taraf iskele (port), sağ taraf sancak (starboard)’tır. İskele kırmızı, sancak yeşil renkle gösterilir. İpucu: iskele = kırmızı = sol."
+     },
+     {
+      "h": "Seyir fenerleri",
+      "p": "Gece teknelerin renkli feneri size yönünü söyler: sancakta yeşil, iskelede kırmızı. Kıçta beyaz fener bulunur. Hem kırmızı hem yeşil görüyorsanız tekne size doğru geliyordur."
+     },
+     {
+      "h": "Neden önemli?",
+      "p": "Komutlar ve kurallar hep iskele/sancak ile verilir, çünkü ‘sağ’ ve ‘sol’ bakılan yöne göre karışabilir; iskele ve sancak ise tekneye göre sabittir."
+     }
+    ],
+    "tip": "Diyagramda gözlemciyi tekne etrafında döndür ve hangi fenerlerin göründüğüne bak.",
+    "q": {
+     "q1": {
+      "q": "İskele hangi renkle gösterilir?",
+      "o": [
+       "Kırmızı",
+       "Yeşil",
+       "Beyaz",
+       "Mavi"
+      ],
+      "e": "İskele kırmızı, sancak yeşildir."
+     },
+     "q2": {
+      "q": "Gece karşınızdaki teknenin yalnızca yeşil fenerini görüyorsunuz. Tekne size hangi tarafını gösteriyor?",
+      "o": [
+       "Sancak tarafını",
+       "İskele tarafını",
+       "Kıçını",
+       "Pruvasını"
+      ],
+      "e": "Yeşil fener sancaktadır; yeşil görüyorsanız teknenin sancak tarafını görüyorsunuz."
+     },
+     "q3": {
+      "q": "Karşınızdaki teknenin hem kırmızı hem yeşil fenerini görüyorsunuz. Anlamı nedir?",
+      "o": [
+       "Tekne size doğru geliyor",
+       "Tekne sizden uzaklaşıyor",
+       "Tekne demirli",
+       "Tekne yan dönmüş"
+      ],
+      "e": "İki yan feneri birlikte görmek, teknenin tam size doğru geldiği anlamına gelir."
+     }
+    }
+   },
+   "row": {
+    "title": "Yol Hakkı Kuralları",
+    "sub": "Kim yol verir, kim rotasını korur?",
+    "s": [
+     {
+      "h": "Neden kural var?",
+      "p": "Denizde trafik ışığı yoktur; çarpışmayı herkesin aynı kuralları bilmesi önler (COLREG). İki tekneden biri yol verir (give-way), diğeri rotasını ve hızını korur (stand-on)."
+     },
+     {
+      "h": "Yelkenlilerde kurallar",
+      "p": "1) Farklı amurada: iskele amuradaki tekne, sancak amuradaki tekneye yol verir. 2) Aynı amurada: rüzgâr üstündeki tekne, rüzgâr altındakine yol verir. 3) Arkadan yetişen (sollayan) tekne öndekine yol verir. Amura, rüzgârı hangi taraftan aldığınızdır."
+     },
+     {
+      "h": "Motorlu, yelkenli ve büyük gemiler",
+      "p": "Genel olarak motorlu tekne yelkenliye yol verir; ancak dar kanalda seyreden büyük gemilerin ve manevra kabiliyeti kısıtlı teknelerin önceliği vardır. Hak sahibi olsanız da çarpışmayı önlemek için erken ve net manevra yapın."
+     }
+    ],
+    "tip": "Diyagramdaki senaryoları tek tek aç. Kırmızı kesikli halka yol verir, yeşil halka rotasını korur.",
+    "q": {
+     "q1": {
+      "q": "Karşılaşan iki yelkenliden biri iskele amurada, diğeri sancak amurada seyrediyor. Kim yol verir?",
+      "o": [
+       "İskele amuradaki",
+       "Sancak amuradaki",
+       "Büyük olan",
+       "Hızlı olan"
+      ],
+      "e": "İskele amurada seyreden tekne, sancak amuradakine yol verir."
+     },
+     "q2": {
+      "q": "Aynı amurada seyreden iki yelkenliden hangisi yol verir?",
+      "o": [
+       "Rüzgâr üstündeki",
+       "Rüzgâr altındaki",
+       "Hep soldaki",
+       "Küçük olan"
+      ],
+      "e": "Aynı amurada rüzgâr üstündeki tekne, rüzgâr altındakine yol verir."
+     },
+     "q3": {
+      "q": "Bir tekne diğerine arkadan yetişip onu sollayacak. Kim yol vermelidir?",
+      "o": [
+       "Sollayan tekne",
+       "Sollanan tekne",
+       "İkisi de durur",
+       "Rüzgâr altındaki"
+      ],
+      "e": "Sollayan tekne, her zaman öndeki tekneye yol verir."
+     }
+    }
+   },
+   "safety": {
+    "title": "Güvenlik ve İmdat",
+    "sub": "Can yeleği, telsiz ve adam denize düştü.",
+    "s": [
+     {
+      "h": "Can yeleği ve donanım",
+      "p": "Herkes için uygun boyda can yeleği şarttır; sert havada ve geceleri takılır, gerekirse emniyet kemeri (harness) ile tekneye bağlanılır. Teknede ‘bir el kendine, bir el tekneye’ kuralı geçerlidir."
+     },
+     {
+      "h": "Telsiz ve imdat çağrıları",
+      "p": "VHF telsizde 16. kanal imdat ve çağrı kanalıdır. MAYDAY: can tehlikesi. PAN-PAN: acil ama ani can tehlikesi yok. SÉCURITÉ: güvenlik duyurusu. Tekne adınızı, konumunuzu ve kişi sayısını söyleyin."
+     },
+     {
+      "h": "Adam denize düştü (MOB)",
+      "p": "‘Adam denize!’ diye bağırın, kişiyi parmağınızla göstermeyi bırakmayın, can simidini atın ve konumu kaydedin. Panik yapmadan manevra yapılır; bunu Seviye 3’te uygulayacaksınız."
+     }
+    ],
+    "tip": "Çağrı kartlarına dokun: hangi durumda hangi çağrının yapılacağını öğren.",
+    "q": {
+     "q1": {
+      "q": "VHF telsizde imdat ve çağrı kanalı hangisidir?",
+      "o": [
+       "Kanal 16",
+       "Kanal 1",
+       "Kanal 72",
+       "Kanal 9"
+      ],
+      "e": "Kanal 16 uluslararası imdat, güvenlik ve çağrı kanalıdır."
+     },
+     "q2": {
+      "q": "Can tehlikesi olduğunda hangi çağrı yapılır?",
+      "o": [
+       "MAYDAY",
+       "PAN-PAN",
+       "SÉCURITÉ",
+       "Hiçbiri"
+      ],
+      "e": "MAYDAY can ve tekne tehlikesi içindir. PAN-PAN acil ama can tehlikesi olmayan durumlar içindir."
+     },
+     "q3": {
+      "q": "Adam denize düştüğünde hemen ne yapılmalı?",
+      "o": [
+       "Bağırıp can simidi atmak, kişiyi gözden kaybetmemek",
+       "Demir atmak",
+       "Tüm yelkenleri hemen indirmek",
+       "Kıyıya doğru kaçmak"
+      ],
+      "e": "Önce alarm verin, can simidini atın ve gözünüzü kişiden ayırmayın; manevra sonra gelir."
+     }
+    }
+   },
+   "weather": {
+    "title": "Hava Durumu Temelleri",
+    "sub": "Çıkmadan önce denizi oku.",
+    "s": [
+     {
+      "h": "Çıkmadan önce bak",
+      "p": "Her seyir öncesi hava tahminine bakın: rüzgâr yönü, hızı (knot), hamleler (gust), dalga ve görüş. Tahmin kötüyse limanda kalmak en iyi manevradır."
+     },
+     {
+      "h": "Beaufort ölçeği",
+      "p": "Rüzgâr kuvveti Beaufort ölçeğiyle 0’dan 12’ye sınıflandırılır. Yeni başlayanlar için 1-3 idealdir, 4 güzel ama dikkatlidir, 5 ve üzeri camadan gerektirir, 6 ve üzerinde limanda kalın."
+     },
+     {
+      "h": "Doğanın işaretleri",
+      "p": "Barometre hızla düşüyorsa, gökyüzü aniden kararıyorsa ya da hamleler artıyorsa hava bozuyordur. Yaz öğleden sonraları kıyıdan denize doğru deniz meltemi (imbat) güçlenir."
+     }
+    ],
+    "tip": "Kaydırıcıyı oynat: Beaufort arttıkça dalgaların ve flamanın nasıl değiştiğine bak.",
+    "q": {
+     "q1": {
+      "q": "Rüzgâr Beaufort 6 (kuvvetli) ise yeni başlayan biri ne yapmalı?",
+      "o": [
+       "Limanda kalmak",
+       "Tam yelkenle çıkmak",
+       "Yalnız ana yelkenle çıkmak",
+       "Arkadaşlarla yarışmak"
+      ],
+      "e": "Beaufort 6 ve üzeri yeni başlayanlar için fazla zordur; limanda kalmak en güvenlisidir."
+     },
+     "q2": {
+      "q": "Barometre hızla düşüyor. Bu ne anlama gelir?",
+      "o": [
+       "Hava bozuyor",
+       "Hava düzeliyor",
+       "Rüzgâr kesilecek",
+       "Hiçbir şey"
+      ],
+      "e": "Hızlı basınç düşüşü genellikle kötü havanın ve güçlü rüzgârın habercisidir."
+     },
+     "q3": {
+      "q": "Hava durumunda ‘hamle’ (gust) nedir?",
+      "o": [
+       "Rüzgârın ani, kısa süreli şiddetlenmesi",
+       "Dalga yüksekliği",
+       "Akıntı",
+       "Sis"
+      ],
+      "e": "Hamle, rüzgârın birdenbire kuvvetlenip tekrar sakinleşmesidir; trimi hazırlıklı tutun."
+     }
+    }
+   }
+  }
+ },
+ "gloss": {
+  "title": "Denizcilik Terimleri Sözlüğü",
+  "search": "Terim ara…",
+  "none": "Sonuç bulunamadı.",
+  "count": "{{n}} terim",
+  "cat": {
+   "all": "Tümü",
+   "boat": "Tekne",
+   "sailing": "Seyir",
+   "weather": "Hava",
+   "safety": "Güvenlik"
+  }
+ },
+ "set": {
+  "about": "Hakkında",
+  "aboutText": "Hey Sailor, yelkeni adım adım öğrenmen için tasarlandı. Verilerin yalnızca bu cihazda saklanır.",
+  "install": "Telefonda tarayıcı menüsünden ‘Ana ekrana ekle’ diyerek uygulama gibi kurabilir ve çevrimdışı kullanabilirsin.",
+  "reset": "İlerlemeyi sıfırla",
+  "resetConfirm": "Tüm ilerleme ve profil silinecek. Emin misin?"
+ },
+ "d": {
+  "parts": {
+   "cap": "Tekneyi keşfet",
+   "hint": "Noktalara dokun.",
+   "items": {
+    "bow": {
+     "n": "Pruva (baş)",
+     "d": "Teknenin ön ucu; ileri giderken suyu ilk karşılayan yer."
+    },
+    "stern": {
+     "n": "Pupa (kıç)",
+     "d": "Teknenin arka ucu."
+    },
+    "hull": {
+     "n": "Gövde",
+     "d": "Teknenin ana gövdesi; içinde kabin bulunur. Suyun üstündeki kenarına borda denir."
+    },
+    "keel": {
+     "n": "Omurga",
+     "d": "Suyun altındaki ağır kanat: tekneyi dik tutar ve yana kaymayı önler."
+    },
+    "rudder": {
+     "n": "Dümen",
+     "d": "Suyun altındaki hareketli kanat; teknenin yönünü o değiştirir."
+    },
+    "tiller": {
+     "n": "Yeke",
+     "d": "Dümeni kumanda eden kol. Yeke sola giderse tekne sağa döner!"
+    },
+    "mast": {
+     "n": "Direk",
+     "d": "Yelkenleri taşıyan dikey direk; halatlarla (stay) desteklenir."
+    },
+    "boom": {
+     "n": "Bumba",
+     "d": "Ana yelkenin alt kenarını tutan yatay kol. Başınızı çarpmayın!"
+    },
+    "mainsail": {
+     "n": "Ana yelken",
+     "d": "Direğin arkasındaki büyük yelken; teknenin ana itici gücü."
+    },
+    "jib": {
+     "n": "Flok",
+     "d": "Direğin önündeki üçgen yelken; ön stay’e bağlıdır."
+    },
+    "cockpit": {
+     "n": "Kokpit",
+     "d": "Dümenin ve şotların başında oturulan, güvertedeki çukur bölüm."
+    }
+   }
   },
-  "gloss": {
-    "title": "Denizcilik Terimleri Sözlüğü", "search": "Terim ara…", "none": "Sonuç bulunamadı.", "count": "{{n}} terim",
-    "cat": { "all": "Tümü", "boat": "Tekne", "sailing": "Seyir", "weather": "Hava", "safety": "Güvenlik" }
+  "wind": {
+   "cap": "Rüzgâr ve seyir açıları",
+   "nogo": "YASAK BÖLGE",
+   "wind": "Rüzgâr",
+   "slider": "Rüzgâra göre tekne açısı",
+   "port": "İskele amura",
+   "stbd": "Sancak amura",
+   "speed": "Göreli hız",
+   "pos": {
+    "nogo": {
+     "n": "Yasak bölge (no-go)",
+     "d": "Rüzgâra çok yakınsınız; yelkenler çırpınır, tekne durur. Pruvayı rüzgârdan açın."
+    },
+    "closehauled": {
+     "n": "Orsa seyir (close-hauled)",
+     "d": "Rüzgâra en yakın seyir. Şotlar sıkı, tekne yatar, hız orta."
+    },
+    "closereach": {
+     "n": "Dar apaz (close reach)",
+     "d": "Rüzgâra yakın ama rahat. Şotlar yine sıkıca; hız artar."
+    },
+    "beam": {
+     "n": "Apaz (beam reach)",
+     "d": "Rüzgâr tam yandan. Hızlı ve kolay; yelkenler yarı açık."
+    },
+    "broad": {
+     "n": "Geniş apaz (broad reach)",
+     "d": "Rüzgâr kıç omuzluktan. En hızlı ve konforlu seyirlerden biri."
+    },
+    "run": {
+     "n": "Pupa seyir (run)",
+     "d": "Rüzgâr tam arkadan. Yelkenler sonuna kadar açık; bumba savrulması (jibe) riskine dikkat."
+    }
+   }
   },
-  "set": {
-    "about": "Hakkında", "aboutText": "Hey Sailor, yelkeni adım adım öğrenmen için tasarlandı. Verilerin yalnızca bu cihazda saklanır.",
-    "install": "Telefonda tarayıcı menüsünden ‘Ana ekrana ekle’ diyerek uygulama gibi kurabilir ve çevrimdışı kullanabilirsin.",
-    "reset": "İlerlemeyi sıfırla", "resetConfirm": "Tüm ilerleme ve profil silinecek. Emin misin?"
+  "trim": {
+   "cap": "Yelken ayarı",
+   "wind": "Rüzgâr açısı",
+   "sheet": "Şot (bumba açısı)",
+   "state": {
+    "luff": {
+     "n": "Yelken çarpıyor (luff)",
+     "d": "Şot fazla bol: yelken dolmuyor, titriyor. Şotu çekin."
+    },
+    "good": {
+     "n": "Mükemmel ayar",
+     "d": "Yelken tam dolu, ipçikler düz akıyor. Hız en yüksek."
+    },
+    "over": {
+     "n": "Fazla sıkı",
+     "d": "Şot fazla sıkı: akış kopar, tekne fazla yatar ve yavaşlar. Şotu bırakın."
+    }
+   }
   },
-  "d": {
-    "parts": {
-      "cap": "Tekneyi keşfet", "hint": "Noktalara dokun.",
-      "items": {
-        "bow": { "n": "Pruva (baş)", "d": "Teknenin ön ucu; ileri giderken suyu ilk karşılayan yer." },
-        "stern": { "n": "Pupa (kıç)", "d": "Teknenin arka ucu." },
-        "hull": { "n": "Gövde", "d": "Teknenin ana gövdesi; içinde kabin bulunur. Suyun üstündeki kenarına borda denir." },
-        "keel": { "n": "Omurga", "d": "Suyun altındaki ağır kanat: tekneyi dik tutar ve yana kaymayı önler." },
-        "rudder": { "n": "Dümen", "d": "Suyun altındaki hareketli kanat; teknenin yönünü o değiştirir." },
-        "tiller": { "n": "Yeke", "d": "Dümeni kumanda eden kol. Yeke sola giderse tekne sağa döner!" },
-        "mast": { "n": "Direk", "d": "Yelkenleri taşıyan dikey direk; halatlarla (stay) desteklenir." },
-        "boom": { "n": "Bumba", "d": "Ana yelkenin alt kenarını tutan yatay kol. Başınızı çarpmayın!" },
-        "mainsail": { "n": "Ana yelken", "d": "Direğin arkasındaki büyük yelken; teknenin ana itici gücü." },
-        "jib": { "n": "Flok", "d": "Direğin önündeki üçgen yelken; ön stay’e bağlıdır." },
-        "cockpit": { "n": "Kokpit", "d": "Dümenin ve şotların başında oturulan, güvertedeki çukur bölüm." }
-      }
+  "sides": {
+   "cap": "Seyir fenerleri",
+   "port": "İSKELE",
+   "stbd": "SANCAK",
+   "slider": "Gözlemcinin konumu (tekneye göre)",
+   "lRed": "Kırmızı",
+   "lGreen": "Yeşil",
+   "lMast": "Direk (beyaz)",
+   "lStern": "Kıç (beyaz)",
+   "msg": {
+    "both": "Kırmızı ve yeşil birlikte: tekne size doğrudan geliyor!",
+    "red": "Yalnız kırmızı: tekne size iskele tarafını gösteriyor.",
+    "green": "Yalnız yeşil: tekne size sancak tarafını gösteriyor.",
+    "stern": "Yalnız beyaz kıç feneri: tekne sizden uzaklaşıyor."
+   }
+  },
+  "row": {
+   "cap": "Yol hakkı",
+   "give": "Yol ver",
+   "stand": "Rotanı koru",
+   "sc": {
+    "tack": {
+     "n": "Farklı amura",
+     "d": "İskele amuradaki tekne (A), sancak amuradaki tekneye (B) yol verir. Rüzgârı sancaktan alan tekne rotasını korur."
     },
     "wind": {
-      "cap": "Rüzgâr ve seyir açıları", "nogo": "YASAK BÖLGE", "wind": "Rüzgâr", "slider": "Rüzgâra göre tekne açısı", "port": "İskele amura", "stbd": "Sancak amura", "speed": "Göreli hız",
-      "pos": {
-        "nogo": { "n": "Yasak bölge (no-go)", "d": "Rüzgâra çok yakınsınız; yelkenler çırpınır, tekne durur. Pruvayı rüzgârdan açın." },
-        "closehauled": { "n": "Orsa seyir (close-hauled)", "d": "Rüzgâra en yakın seyir. Şotlar sıkı, tekne yatar, hız orta." },
-        "closereach": { "n": "Dar apaz (close reach)", "d": "Rüzgâra yakın ama rahat. Şotlar yine sıkıca; hız artar." },
-        "beam": { "n": "Apaz (beam reach)", "d": "Rüzgâr tam yandan. Hızlı ve kolay; yelkenler yarı açık." },
-        "broad": { "n": "Geniş apaz (broad reach)", "d": "Rüzgâr kıç omuzluktan. En hızlı ve konforlu seyirlerden biri." },
-        "run": { "n": "Pupa seyir (run)", "d": "Rüzgâr tam arkadan. Yelkenler sonuna kadar açık; bumba savrulması (jibe) riskine dikkat." }
-      }
+     "n": "Aynı amura",
+     "d": "Aynı amurada rüzgâr üstündeki tekne (A), rüzgâr altındakine (B) yol verir."
     },
-    "trim": {
-      "cap": "Yelken ayarı", "wind": "Rüzgâr açısı", "sheet": "Şot (bumba açısı)",
-      "state": {
-        "luff": { "n": "Yelken çarpıyor (luff)", "d": "Şot fazla bol: yelken dolmuyor, titriyor. Şotu çekin." },
-        "good": { "n": "Mükemmel ayar", "d": "Yelken tam dolu, ipçikler düz akıyor. Hız en yüksek." },
-        "over": { "n": "Fazla sıkı", "d": "Şot fazla sıkı: akış kopar, tekne fazla yatar ve yavaşlar. Şotu bırakın." }
-      }
+    "over": {
+     "n": "Sollama",
+     "d": "Arkadan yetişen tekne (A), öndeki tekneye (B) yol verir."
     },
-    "sides": {
-      "cap": "Seyir fenerleri", "port": "İSKELE", "stbd": "SANCAK", "slider": "Gözlemcinin konumu (tekneye göre)",
-      "lRed": "Kırmızı", "lGreen": "Yeşil", "lMast": "Direk (beyaz)", "lStern": "Kıç (beyaz)",
-      "msg": {
-        "both": "Kırmızı ve yeşil birlikte: tekne size doğrudan geliyor!",
-        "red": "Yalnız kırmızı: tekne size iskele tarafını gösteriyor.",
-        "green": "Yalnız yeşil: tekne size sancak tarafını gösteriyor.",
-        "stern": "Yalnız beyaz kıç feneri: tekne sizden uzaklaşıyor."
-      }
-    },
-    "row": {
-      "cap": "Yol hakkı", "give": "Yol ver", "stand": "Rotanı koru",
-      "sc": {
-        "tack": { "n": "Farklı amura", "d": "İskele amuradaki tekne (A), sancak amuradaki tekneye (B) yol verir. Rüzgârı sancaktan alan tekne rotasını korur." },
-        "wind": { "n": "Aynı amura", "d": "Aynı amurada rüzgâr üstündeki tekne (A), rüzgâr altındakine (B) yol verir." },
-        "over": { "n": "Sollama", "d": "Arkadan yetişen tekne (A), öndeki tekneye (B) yol verir." },
-        "power": { "n": "Motorlu", "d": "Motorlu tekne (B), yelkenliye (A) yol verir." }
-      }
-    },
-    "safety": {
-      "cap": "Telsiz çağrıları", "hint": "Kartlara dokunarak oku.",
-      "items": {
-        "mayday": { "n": "MAYDAY — can tehlikesi", "when": "Batma, yangın, adam denize: hayat tehlikede.", "say": "Mayday, Mayday, Mayday. Burası Hey Sailor, Hey Sailor, Hey Sailor. Konumum şu… Adam denize düştü, 4 kişiyiz." },
-        "panpan": { "n": "PAN-PAN — acil durum", "when": "Acil ama can tehlikesi yok: motor arızası, sürüklenme.", "say": "Pan-pan, pan-pan, pan-pan. Burası Hey Sailor. Motorum arızalı, sürükleniyorum. Yardım rica ediyorum." },
-        "securite": { "n": "SÉCURITÉ — güvenlik duyurusu", "when": "Seyir güvenliği için bilgi: yüzen cisim, hava uyarısı.", "say": "Sécurité, sécurité, sécurité. Burası Hey Sailor. Rotada yüzen kereste var." }
-      }
-    },
-    "weather": {
-      "cap": "Beaufort ölçeği", "slider": "Beaufort", "kn": "knot",
-      "a1": "Öğrenmek için harika!", "a2": "Keyifli ama dikkatli olun.", "a3": "Camadan alın; deneyim gerekir.", "a4": "Yeni başlayanlar için limanda kalın.",
-      "bf": {
-        "0": { "n": "Sakin", "s": "Deniz ayna gibi." },
-        "1": { "n": "Çok hafif", "s": "Küçük pul pul dalgacıklar." },
-        "2": { "n": "Hafif", "s": "Küçük dalgalar, tepeleri kırılmaz." },
-        "3": { "n": "Yumuşak", "s": "Ara sıra köpüklü tepeler." },
-        "4": { "n": "Orta", "s": "Köpüklü dalgalar sık görülür." },
-        "5": { "n": "Ferah", "s": "Orta boy uzun dalgalar, bolca köpük." },
-        "6": { "n": "Kuvvetli", "s": "Büyük dalgalar, her yerde köpük." },
-        "7": { "n": "Çok kuvvetli", "s": "Deniz kabarır, köpükler şeritler halinde savrulur." },
-        "8": { "n": "Fırtına", "s": "Yüksek dalgalar, savrulan serpinti." }
-      }
+    "power": {
+     "n": "Motorlu",
+     "d": "Motorlu tekne (B), yelkenliye (A) yol verir."
     }
+   }
   },
-  "g": {
-    "hull": { "t": "Gövde", "d": "Teknenin suya oturan ve içinde yaşam alanı bulunan ana gövdesi." },
-    "bow": { "t": "Pruva (baş)", "d": "Teknenin ön ucu." },
-    "stern": { "t": "Pupa (kıç)", "d": "Teknenin arka ucu." },
-    "port": { "t": "İskele", "d": "Pruvaya bakarken sol taraf; kırmızı fener." },
-    "starboard": { "t": "Sancak", "d": "Pruvaya bakarken sağ taraf; yeşil fener." },
-    "keel": { "t": "Omurga", "d": "Teknenin altındaki ağır kanat; devrilmeyi ve yana kaymayı önler." },
-    "rudder": { "t": "Dümen", "d": "Su altındaki hareketli kanat; teknenin yönünü değiştirir." },
-    "tiller": { "t": "Yeke", "d": "Dümeni kumanda eden uzun kol." },
-    "mast": { "t": "Direk", "d": "Yelkenleri taşıyan dikey direk." },
-    "boom": { "t": "Bumba", "d": "Ana yelkenin alt kenarını tutan yatay kol." },
-    "mainsail": { "t": "Ana yelken", "d": "Direğin arkasındaki büyük yelken." },
-    "jib": { "t": "Flok", "d": "Direğin önündeki, ön stay’e bağlı üçgen yelken." },
-    "halyard": { "t": "Drizya", "d": "Yelkeni yukarı çeken halat." },
-    "sheet": { "t": "Şot", "d": "Yelkeni açıp kapatarak ayarlayan halat." },
-    "winch": { "t": "Irgat", "d": "Halatı kuvvetle çekmeye yarayan makine." },
-    "cleat": { "t": "Klemens", "d": "Halatı bağlayıp tutan bağlama elemanı." },
-    "fender": { "t": "Usturmaça", "d": "Tekneyi rıhtıma ya da diğer teknelere çarpmaktan koruyan şişme balon." },
-    "windward": { "t": "Rüzgâr üstü", "d": "Rüzgârın geldiği taraf." },
-    "leeward": { "t": "Rüzgâr altı", "d": "Rüzgârın gittiği, korunaklı taraf." },
-    "tack": { "t": "Kavança", "d": "Pruvayı rüzgârın içinden geçirerek yön değiştirme manevrası. Rüzgârı aldığınız tarafa amura denir." },
-    "jibe": { "t": "Pupa kavançası", "d": "Kıçı rüzgârın içinden geçirerek yön değiştirme; bumba karşıya savrulur." },
-    "closehauled": { "t": "Orsa seyir", "d": "Rüzgâra mümkün olan en yakın seyir (yaklaşık 45°)." },
-    "beamreach": { "t": "Apaz", "d": "Rüzgârın tam yandan (yaklaşık 90°) geldiği seyir." },
-    "broadreach": { "t": "Geniş apaz", "d": "Rüzgârın kıç omuzluktan geldiği seyir." },
-    "run": { "t": "Pupa seyir", "d": "Rüzgârın tam arkadan geldiği seyir." },
-    "nogo": { "t": "Yasak bölge", "d": "Rüzgâra yaklaşık 45°’den dar açı; yelkenler dolmaz, tekne ilerleyemez." },
-    "apparent": { "t": "Görünür rüzgâr", "d": "Teknede hissedilen rüzgâr: gerçek rüzgâr ile teknenin hızından doğan rüzgârın toplamı." },
-    "trueWind": { "t": "Gerçek rüzgâr", "d": "Hareketsiz bir noktada hissedilen rüzgâr." },
-    "heel": { "t": "Yatma", "d": "Teknenin rüzgârın etkisiyle yana eğilmesi." },
-    "luff": { "t": "Yelken çarpması", "d": "Yelkenin dolmayıp titremesi; şot fazla bol ya da rota rüzgâra fazla yakındır." },
-    "reef": { "t": "Camadan", "d": "Yelken alanını küçültme; kuvvetli rüzgârda yapılır." },
-    "telltale": { "t": "İpçik", "d": "Yelkene bağlanan, hava akışını gösteren kısa şerit." },
-    "knot": { "t": "Knot", "d": "Hız birimi: saatte 1 deniz mili (yaklaşık 1,85 km/s)." },
-    "beaufort": { "t": "Beaufort ölçeği", "d": "Rüzgâr şiddetini 0’dan 12’ye sınıflayan ölçek." },
-    "helm": { "t": "Dümen başı", "d": "Dümenin bulunduğu yer ve dümeni tutan kişi." },
-    "mooring": { "t": "Bağlama", "d": "Tekneyi rıhtıma ya da şamandıraya halatlarla bağlamak." },
-    "anchor": { "t": "Çapa (demir)", "d": "Tekneyi deniz tabanına tutturan ağır araç." },
-    "lifejacket": { "t": "Can yeleği", "d": "Suda yüzer kalmayı sağlayan yelek." },
-    "mob": { "t": "Adam denize (MOB)", "d": "Birinin tekneden suya düşmesi; acil manevra gerektirir." },
-    "mayday": { "t": "Mayday", "d": "Can tehlikesini bildiren telsiz imdat çağrısı." },
-    "bearing": { "t": "Kerteriz", "d": "Bir noktaya olan yön, derece cinsinden." },
-    "gust": { "t": "Hamle", "d": "Rüzgârın ani, kısa süreli şiddetlenmesi." }
+  "safety": {
+   "cap": "Telsiz çağrıları",
+   "hint": "Kartlara dokunarak oku.",
+   "items": {
+    "mayday": {
+     "n": "MAYDAY — can tehlikesi",
+     "when": "Batma, yangın, adam denize: hayat tehlikede.",
+     "say": "Mayday, Mayday, Mayday. Burası Hey Sailor, Hey Sailor, Hey Sailor. Konumum şu… Adam denize düştü, 4 kişiyiz."
+    },
+    "panpan": {
+     "n": "PAN-PAN — acil durum",
+     "when": "Acil ama can tehlikesi yok: motor arızası, sürüklenme.",
+     "say": "Pan-pan, pan-pan, pan-pan. Burası Hey Sailor. Motorum arızalı, sürükleniyorum. Yardım rica ediyorum."
+    },
+    "securite": {
+     "n": "SÉCURITÉ — güvenlik duyurusu",
+     "when": "Seyir güvenliği için bilgi: yüzen cisim, hava uyarısı.",
+     "say": "Sécurité, sécurité, sécurité. Burası Hey Sailor. Rotada yüzen kereste var."
+    }
+   }
+  },
+  "weather": {
+   "cap": "Beaufort ölçeği",
+   "slider": "Beaufort",
+   "kn": "knot",
+   "a1": "Öğrenmek için harika!",
+   "a2": "Keyifli ama dikkatli olun.",
+   "a3": "Camadan alın; deneyim gerekir.",
+   "a4": "Yeni başlayanlar için limanda kalın.",
+   "bf": {
+    "0": {
+     "n": "Sakin",
+     "s": "Deniz ayna gibi."
+    },
+    "1": {
+     "n": "Çok hafif",
+     "s": "Küçük pul pul dalgacıklar."
+    },
+    "2": {
+     "n": "Hafif",
+     "s": "Küçük dalgalar, tepeleri kırılmaz."
+    },
+    "3": {
+     "n": "Yumuşak",
+     "s": "Ara sıra köpüklü tepeler."
+    },
+    "4": {
+     "n": "Orta",
+     "s": "Köpüklü dalgalar sık görülür."
+    },
+    "5": {
+     "n": "Ferah",
+     "s": "Orta boy uzun dalgalar, bolca köpük."
+    },
+    "6": {
+     "n": "Kuvvetli",
+     "s": "Büyük dalgalar, her yerde köpük."
+    },
+    "7": {
+     "n": "Çok kuvvetli",
+     "s": "Deniz kabarır, köpükler şeritler halinde savrulur."
+    },
+    "8": {
+     "n": "Fırtına",
+     "s": "Yüksek dalgalar, savrulan serpinti."
+    }
+   }
   }
+ },
+ "g": {
+  "hull": {
+   "t": "Gövde",
+   "d": "Teknenin suya oturan ve içinde yaşam alanı bulunan ana gövdesi."
+  },
+  "bow": {
+   "t": "Pruva (baş)",
+   "d": "Teknenin ön ucu."
+  },
+  "stern": {
+   "t": "Pupa (kıç)",
+   "d": "Teknenin arka ucu."
+  },
+  "port": {
+   "t": "İskele",
+   "d": "Pruvaya bakarken sol taraf; kırmızı fener."
+  },
+  "starboard": {
+   "t": "Sancak",
+   "d": "Pruvaya bakarken sağ taraf; yeşil fener."
+  },
+  "keel": {
+   "t": "Omurga",
+   "d": "Teknenin altındaki ağır kanat; devrilmeyi ve yana kaymayı önler."
+  },
+  "rudder": {
+   "t": "Dümen",
+   "d": "Su altındaki hareketli kanat; teknenin yönünü değiştirir."
+  },
+  "tiller": {
+   "t": "Yeke",
+   "d": "Dümeni kumanda eden uzun kol."
+  },
+  "mast": {
+   "t": "Direk",
+   "d": "Yelkenleri taşıyan dikey direk."
+  },
+  "boom": {
+   "t": "Bumba",
+   "d": "Ana yelkenin alt kenarını tutan yatay kol."
+  },
+  "mainsail": {
+   "t": "Ana yelken",
+   "d": "Direğin arkasındaki büyük yelken."
+  },
+  "jib": {
+   "t": "Flok",
+   "d": "Direğin önündeki, ön stay’e bağlı üçgen yelken."
+  },
+  "halyard": {
+   "t": "Drizya",
+   "d": "Yelkeni yukarı çeken halat."
+  },
+  "sheet": {
+   "t": "Şot (ıskota)",
+   "d": "Yelkeni açıp kapatarak ayarlayan halat. Bırakmaya laçka etmek, çekmeye sıkmak denir."
+  },
+  "winch": {
+   "t": "Irgat",
+   "d": "Halatı kuvvetle çekmeye yarayan makine."
+  },
+  "cleat": {
+   "t": "Klemens",
+   "d": "Halatı bağlayıp tutan bağlama elemanı."
+  },
+  "fender": {
+   "t": "Usturmaça",
+   "d": "Tekneyi rıhtıma ya da diğer teknelere çarpmaktan koruyan şişme balon."
+  },
+  "windward": {
+   "t": "Rüzgâr üstü",
+   "d": "Rüzgârın geldiği taraf."
+  },
+  "leeward": {
+   "t": "Rüzgâr altı",
+   "d": "Rüzgârın gittiği, korunaklı taraf."
+  },
+  "tack": {
+   "t": "Tramola",
+   "d": "Pruvayı rüzgârın içinden geçirerek yön değiştirme manevrası (tramola atmak). Rüzgârı aldığınız tarafa amura denir."
+  },
+  "jibe": {
+   "t": "Kavança",
+   "d": "Kıçı rüzgârın içinden geçirerek yön değiştirme (kavança etmek); bumba karşıya savrulur."
+  },
+  "closehauled": {
+   "t": "Orsa seyir",
+   "d": "Rüzgâra mümkün olan en yakın seyir (yaklaşık 45°)."
+  },
+  "beamreach": {
+   "t": "Apaz",
+   "d": "Rüzgârın tam yandan (yaklaşık 90°) geldiği seyir."
+  },
+  "broadreach": {
+   "t": "Geniş apaz",
+   "d": "Rüzgârın kıç omuzluktan geldiği seyir."
+  },
+  "run": {
+   "t": "Pupa seyir",
+   "d": "Rüzgârın tam arkadan geldiği seyir."
+  },
+  "nogo": {
+   "t": "Yasak bölge",
+   "d": "Rüzgâra yaklaşık 45°’den dar açı; yelkenler dolmaz, tekne ilerleyemez."
+  },
+  "apparent": {
+   "t": "Görünür rüzgâr",
+   "d": "Teknede hissedilen rüzgâr: gerçek rüzgâr ile teknenin hızından doğan rüzgârın toplamı."
+  },
+  "trueWind": {
+   "t": "Gerçek rüzgâr",
+   "d": "Hareketsiz bir noktada hissedilen rüzgâr."
+  },
+  "heel": {
+   "t": "Yatma",
+   "d": "Teknenin rüzgârın etkisiyle yana eğilmesi."
+  },
+  "luff": {
+   "t": "Yelken çarpması",
+   "d": "Yelkenin dolmayıp titremesi; şot fazla bol ya da rota rüzgâra fazla yakındır."
+  },
+  "reef": {
+   "t": "Camadan",
+   "d": "Yelken alanını küçültme; kuvvetli rüzgârda yapılır."
+  },
+  "telltale": {
+   "t": "İpçik",
+   "d": "Yelkene bağlanan, hava akışını gösteren kısa şerit."
+  },
+  "knot": {
+   "t": "Knot",
+   "d": "Hız birimi: saatte 1 deniz mili (yaklaşık 1,85 km/s)."
+  },
+  "beaufort": {
+   "t": "Beaufort ölçeği",
+   "d": "Rüzgâr şiddetini 0’dan 12’ye sınıflayan ölçek."
+  },
+  "helm": {
+   "t": "Dümen başı",
+   "d": "Dümenin bulunduğu yer ve dümeni tutan kişi."
+  },
+  "mooring": {
+   "t": "Bağlama",
+   "d": "Tekneyi rıhtıma ya da şamandıraya halatlarla bağlamak."
+  },
+  "anchor": {
+   "t": "Çapa (demir)",
+   "d": "Tekneyi deniz tabanına tutturan ağır araç."
+  },
+  "lifejacket": {
+   "t": "Can yeleği",
+   "d": "Suda yüzer kalmayı sağlayan yelek."
+  },
+  "mob": {
+   "t": "Adam denize (MOB)",
+   "d": "Birinin tekneden suya düşmesi; acil manevra gerektirir."
+  },
+  "mayday": {
+   "t": "Mayday",
+   "d": "Can tehlikesini bildiren telsiz imdat çağrısı."
+  },
+  "bearing": {
+   "t": "Kerteriz",
+   "d": "Bir noktaya olan yön, derece cinsinden."
+  },
+  "gust": {
+   "t": "Hamle",
+   "d": "Rüzgârın ani, kısa süreli şiddetlenmesi."
+  }
+ },
+ "l2": {
+  "intro": "6 temel denizci düğümü. Her düğümü adım adım öğren, 3B’de döndür, sonra tanıma testinde bil.",
+  "knots": "Düğümler",
+  "progress": "{{n}}/6 düğüm tamam",
+  "testCard": {
+   "title": "Tanıma testi",
+   "desc": "5 seçenekten doğru düğümü seç; bilince düğüm tamamlanır."
+  },
+  "page": {
+   "use": "Ne işe yarar?",
+   "steps": "Adımlar",
+   "finished": "Bitmiş",
+   "viewer": "3B görünüm",
+   "drag": "Sürükleyerek döndür, kaydırarak yaklaş.",
+   "play": "Oynat",
+   "pause": "Durdur",
+   "back": "Önceki adım",
+   "next": "Sonraki adım",
+   "restart": "Baştan",
+   "stepOf": "Adım {{n}}/{{total}}",
+   "done": "Tamamlandı",
+   "tryTest": "Tanıma testine geç",
+   "fin": "Bitti"
+  },
+  "test": {
+   "q": "Bu hangi düğüm?",
+   "right": "Doğru! Düğüm tamamlandı.",
+   "wrong": "Yanlış. Doğrusu: {{name}}. Bu düğüm tekrar çıkacak.",
+   "left": "Kalan: {{n}}",
+   "next": "Sonraki",
+   "allDone": "6 düğümü de tamamladın!",
+   "unlocked": "Seviye 3 — 3B Tekne Simülasyonu açıldı.",
+   "toMap": "Haritaya dön",
+   "empty": "Tüm düğümler tamam. Tekrar çalışmak için düğüm sayfalarına bakabilirsin."
+  },
+  "k": {
+   "bowline": {
+    "n": "Bowline",
+    "use": "Kaymayan ve yük altında bile kolay çözülen bir ilmik yapar. Şotu ya da halatı bir halkaya, babaya veya direğe bağlamak için kullanılır.",
+    "s": [
+     "Uzun uca (standing part) küçük bir ilmik (delik) yapın; çalışan uç ilmiğin üstünde dursun.",
+     "Çalışan ucu ilmiğin içinden aşağıdan yukarı geçirin (tavşan çukurdan çıkar).",
+     "Ucu standing part’ın arkasından dolaştırın (tavşan ağacın etrafında döner).",
+     "Ucu aynı delikten geri aşağı sokun (tavşan çukura döner).",
+     "Ucu ve standing part’ı birlikte çekip sıkın. İlmik kaymaz, yük kalkınca kolay çözülür."
+    ],
+    "tip": "Tavşan çukurdan çıkar, ağacın etrafında döner, çukura geri girer."
+   },
+   "clovehitch": {
+    "n": "Clove Hitch",
+    "use": "Halatı bir direğe, babaya ya da korkuluğa çabucak bağlar; boyu kolayca ayarlanır. Usturmaçaları asmak için çok uygundur.",
+    "s": [
+     "Halatı direğin önünden yukarı doğru dolayın.",
+     "Direğin arkasından dolaştırıp tekrar öne getirin.",
+     "İkinci sargıyı birincinin üzerinden çaprazlayın (X oluşur).",
+     "Direğin arkasından bir kez daha geçirip ucu serbest bırakın.",
+     "İki ucu çekip sıkın; iki sargı birbirini kilitler."
+    ],
+    "tip": "Önde bir X görmelisin."
+   },
+   "reefknot": {
+    "n": "Camadan Düğümü (Reef Knot)",
+    "use": "İki halatı ya da bir halatın iki ucunu birbirine bağlar; camadan alırken yelkeni toplayan bağları düğümlemek için kullanılır. Ağır yükte güvenilmezdir.",
+    "s": [
+     "İlk halatın ucuyla bir kanca (bight) yapın.",
+     "İkinci halatı birinci kancanın içinden geçirin.",
+     "İkinci halat birinci kancanın altından dönsün; kancalar birbirine geçsin.",
+     "İki kanca iç içe kilitlendi; uçlar iki tarafta çiftler halinde kalmalı.",
+     "Dört ucu çekip sıkın. Şeklin düz ve simetrik olmalı."
+    ],
+    "tip": "Sağ-sol, sol-sağ: iki yarım düğüm ters yönde olmalı."
+   },
+   "sheetbend": {
+    "n": "Şot Bağı (Sheet Bend)",
+    "use": "Farklı kalınlıktaki iki halatı birbirine bağlar; örneğin şotu flok yelkeninin kulağına.",
+    "s": [
+     "Kalın halatla bir kanca (bight) yapın.",
+     "İnce halatın ucunu kancanın yanına getirin.",
+     "İnce halatı kancanın içinden geçirin.",
+     "Ucu kancanın iki kolunun arkasından dolaştırın.",
+     "Ucu kendi altından geçirip sıkın; iki uç aynı tarafta kalmalı."
+    ],
+    "tip": "İnce halat kalın halatın kancasını sarar."
+   },
+   "doublebowline": {
+    "n": "Çift Bowline (Double Bowline)",
+    "use": "Bowline’ın iki turlu hali: ilmik daha sağlam durur ve yük halkaya daha dengeli dağılır.",
+    "s": [
+     "Uzun uca küçük bir ilmik yapın.",
+     "Ucu iki tur kuşak şeklinde dolaştırın, sonra ilmiğin içinden geçirin.",
+     "Ucu standing part’ın arkasından dolaştırın.",
+     "Ucu aynı delikten geri aşağı sokun.",
+     "Çekip sıkın: çift sarım ilmiği daha güçlü yapar."
+    ],
+    "tip": "Bowline gibi yapılır; tek fark ilmiğin iki tur olması."
+   },
+   "figure8": {
+    "n": "Sekiz Düğümü (Figure-Eight)",
+    "use": "Halatın ucuna konan durdurucu (stopper) düğüm; halatın makaradan ya da bloktan kaçmasını önler ve çözülmesi kolaydır.",
+    "s": [
+     "Halatın ucuyla bir ilmik yapın.",
+     "Ucu uzun ucun (standing part) arkasından dolaştırın.",
+     "Öne getirin ve ilmiğin içinden geçirin.",
+     "Şekil 8 rakamına benzemeli; ucu ilmikten çekin.",
+     "Sıkın: sekiz biçimli, kolay çözülen durdurucu hazır."
+    ],
+    "tip": "Adı şeklinden gelir: bir ‘8’."
+   }
+  }
+ }
 }
