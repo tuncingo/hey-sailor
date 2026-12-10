@@ -947,5 +947,108 @@
     "tip": "Son nom vient de sa forme : un « 8 »."
    }
   }
+ },
+ "l3": {
+  "loading": "Préparation de la mer…",
+  "hub": {
+   "intro": "Pilote un sloop de 10 m avec une physique réaliste : prépare d’abord le bateau, puis navigue librement pour sentir le vent et le réglage des voiles.",
+   "prepDesc": "Liste de contrôle avant le départ",
+   "free": "Navigation libre",
+   "freeDesc": "Lis le vent, règle les écoutes, barre.",
+   "freeLocked": "Prépare d’abord le bateau",
+   "academy": "Académie de voile",
+   "academySoon": "Cours avec instructeur et certificat – bientôt"
+  },
+  "prep": {
+   "title": "Préparer le bateau",
+   "intro": "Le bateau ne peut pas bouger tant que la liste n’est pas complète. Touche chaque point une fois vérifié.",
+   "remaining": "{{n}} points restants",
+   "allDone": "Le bateau est prêt, bon vent !",
+   "goSail": "Prendre la mer",
+   "items": {
+    "weather": {
+     "t": "Météo et prévision du vent",
+     "d": "Vérifie que la force et la direction du vent et l’état de la mer conviennent."
+    },
+    "crew": {
+     "t": "Briefing de l’équipage",
+     "d": "Chacun connaît son rôle, le plan d’urgence et la manœuvre d’homme à la mer."
+    },
+    "lifejackets": {
+     "t": "Gilets de sauvetage",
+     "d": "Chacun porte son gilet ; vérifie boucles et fermetures."
+    },
+    "engine": {
+     "t": "Moteur et carburant",
+     "d": "Vérifie le niveau de carburant, l’eau de refroidissement et le démarrage."
+    },
+    "halyard": {
+     "t": "Drisses de grand-voile et de foc",
+     "d": "Retire la housse ; drisses fixées et prêtes à hisser."
+    },
+    "sheets": {
+     "t": "Écoutes et manœuvres",
+     "d": "Écoutes bien passées dans les poulies, nœuds d’arrêt aux bouts, pas d’emmêlement."
+    },
+    "fenders": {
+     "t": "Rentrer les défenses",
+     "d": "Défenses rentrées et solidement amarrées."
+    },
+    "radio": {
+     "t": "Radio VHF",
+     "d": "Radio allumée, à l’écoute du canal 16."
+    },
+    "safety": {
+     "t": "Matériel de sécurité",
+     "d": "Bouée, fusées, trousse de secours et ancre en place."
+    },
+    "lines": {
+     "t": "Larguer les amarres",
+     "d": "Largue les amarres dans l’ordre et quitte le ponton en tenant compte du vent et du courant."
+    }
+   }
+  },
+  "cantMove": {
+   "title": "Ce bateau ne peut pas bouger",
+   "text": "Prépare d’abord le bateau. Points manquants :",
+   "go": "Aller à la liste"
+  },
+  "hud": {
+   "trueWind": "Vent réel",
+   "appWind": "Vent apparent",
+   "speed": "Vitesse",
+   "kt": "nd",
+   "heading": "Cap",
+   "heel": "Gîte",
+   "trim": "Réglage"
+  },
+  "pos": {
+   "nogo": "Face au vent",
+   "closehauled": "Au près",
+   "closereach": "Petit largue",
+   "beam": "Travers",
+   "broad": "Grand largue",
+   "run": "Vent arrière"
+  },
+  "tip": {
+   "ok": "Bon réglage",
+   "nogo": "Face au vent ! Abats",
+   "luff": "La voile faseye : borde",
+   "over": "Réglage peu efficace : ajuste les écoutes"
+  },
+  "ctl": {
+   "rudder": "Barre",
+   "port": "Bâbord",
+   "stbd": "Tribord",
+   "main": "Écoute de GV",
+   "jib": "Écoute de foc",
+   "throttle": "Gaz",
+   "motor": "Moteur",
+   "easy": "Mode facile",
+   "view": "Vue",
+   "chase": "Arrière",
+   "helm": "Barre",
+   "top": "Dessus"
+  }
  }
 }

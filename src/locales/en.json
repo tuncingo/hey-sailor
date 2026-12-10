@@ -947,5 +947,108 @@
     "tip": "It’s named after its shape: an ‘8’."
    }
   }
+ },
+ "l3": {
+  "loading": "Preparing the sea…",
+  "hub": {
+   "intro": "Sail a 10 m sloop with realistic physics: first prepare the boat, then free-sail to feel the wind and sail trim.",
+   "prepDesc": "Pre-departure checklist",
+   "free": "Free sailing",
+   "freeDesc": "Read the wind, trim the sheets, steer.",
+   "freeLocked": "Prepare the boat first",
+   "academy": "Sailing Academy",
+   "academySoon": "Instructor-led lessons and certificate – coming soon"
+  },
+  "prep": {
+   "title": "Prepare the boat",
+   "intro": "The boat cannot move until the checklist is complete. Tap each item as you check it.",
+   "remaining": "{{n}} items left",
+   "allDone": "The boat is ready, fair winds!",
+   "goSail": "Go sailing",
+   "items": {
+    "weather": {
+     "t": "Weather and wind forecast",
+     "d": "Check that wind strength, direction and sea state suit the trip."
+    },
+    "crew": {
+     "t": "Crew briefing",
+     "d": "Everyone knows their job, the emergency plan and the man-overboard drill."
+    },
+    "lifejackets": {
+     "t": "Lifejackets",
+     "d": "Everyone wears a lifejacket; check buckles and zips."
+    },
+    "engine": {
+     "t": "Engine and fuel",
+     "d": "Check fuel level, cooling water and that the engine runs."
+    },
+    "halyard": {
+     "t": "Main and jib halyards",
+     "d": "Remove the sail cover; halyards attached and free to hoist."
+    },
+    "sheets": {
+     "t": "Sheets and lines",
+     "d": "Sheets run clear through the blocks, stopper knots in the ends, no tangles."
+    },
+    "fenders": {
+     "t": "Bring in the fenders",
+     "d": "Fenders brought in and stowed securely."
+    },
+    "radio": {
+     "t": "VHF radio",
+     "d": "Radio on, listening on channel 16."
+    },
+    "safety": {
+     "t": "Safety equipment",
+     "d": "Lifebuoy, flares, first-aid kit and anchor in place."
+    },
+    "lines": {
+     "t": "Cast off the lines",
+     "d": "Release the lines in order and move off the pontoon, allowing for wind and current."
+    }
+   }
+  },
+  "cantMove": {
+   "title": "This boat can’t move",
+   "text": "Prepare the boat first. Missing items:",
+   "go": "Go to the checklist"
+  },
+  "hud": {
+   "trueWind": "True wind",
+   "appWind": "Apparent wind",
+   "speed": "Speed",
+   "kt": "kt",
+   "heading": "Heading",
+   "heel": "Heel",
+   "trim": "Trim"
+  },
+  "pos": {
+   "nogo": "Head to wind",
+   "closehauled": "Close-hauled",
+   "closereach": "Close reach",
+   "beam": "Beam reach",
+   "broad": "Broad reach",
+   "run": "Running"
+  },
+  "tip": {
+   "ok": "Good trim",
+   "nogo": "Head to wind! Bear away",
+   "luff": "Sail is luffing: sheet in",
+   "over": "Inefficient trim: adjust the sheets"
+  },
+  "ctl": {
+   "rudder": "Rudder",
+   "port": "Port",
+   "stbd": "Starboard",
+   "main": "Mainsheet",
+   "jib": "Jib sheet",
+   "throttle": "Throttle",
+   "motor": "Engine",
+   "easy": "Easy mode",
+   "view": "View",
+   "chase": "Chase",
+   "helm": "Helm",
+   "top": "Top"
+  }
  }
 }

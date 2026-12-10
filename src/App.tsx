@@ -10,6 +10,9 @@ import Lesson from './levels/level1/Lesson';
 import Level2Hub from './levels/level2/Level2Hub';
 import KnotPage from './levels/level2/KnotPage';
 import KnotTest from './levels/level2/KnotTest';
+import Level3Hub from './levels/level3/Level3Hub';
+import Checklist from './levels/level3/Checklist';
+import SailPage from './levels/level3/SailPage';
 import Exam from './levels/level1/Exam';
 import { levelStatus } from './store';
 import l1 from './content/level1.json';
@@ -37,6 +40,11 @@ function Screen() {
     if (b === 'test') return <KnotTest />;
     return <Level2Hub />;
   }
-  if (a && /^l[34]$/.test(a)) return st.unlocked[+a[1]] ? <Soon level={+a[1]} /> : <MapScreen />;
+  if (a === 'l3' && st.unlocked[3]) {
+    if (b === 'prep') return <Checklist />;
+    if (b === 'sail') return <SailPage />;
+    return <Level3Hub />;
+  }
+  if (a && /^l4$/.test(a)) return st.unlocked[+a[1]] ? <Soon level={+a[1]} /> : <MapScreen />;
   return <MapScreen />;
 }

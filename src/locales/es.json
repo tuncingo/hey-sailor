@@ -947,5 +947,108 @@
     "tip": "Su nombre viene de su forma: un «8»."
    }
   }
+ },
+ "l3": {
+  "loading": "Preparando el mar…",
+  "hub": {
+   "intro": "Maneja un balandro de 10 m con física realista: primero prepara el barco y luego navega libremente para sentir el viento y el ajuste de velas.",
+   "prepDesc": "Lista de comprobación antes de salir",
+   "free": "Navegación libre",
+   "freeDesc": "Lee el viento, ajusta las escotas, lleva el timón.",
+   "freeLocked": "Prepara primero el barco",
+   "academy": "Academia de vela",
+   "academySoon": "Clases con instructor y certificado – próximamente"
+  },
+  "prep": {
+   "title": "Prepara el barco",
+   "intro": "El barco no puede moverse hasta completar la lista. Toca cada punto al comprobarlo.",
+   "remaining": "Quedan {{n}} puntos",
+   "allDone": "El barco está listo, ¡buen viento!",
+   "goSail": "Salir a navegar",
+   "items": {
+    "weather": {
+     "t": "Meteorología y previsión de viento",
+     "d": "Comprueba que la fuerza y dirección del viento y el estado de la mar sean adecuados."
+    },
+    "crew": {
+     "t": "Briefing a la tripulación",
+     "d": "Todos conocen su tarea, el plan de emergencia y la maniobra de hombre al agua."
+    },
+    "lifejackets": {
+     "t": "Chalecos salvavidas",
+     "d": "Todos llevan chaleco; revisa hebillas y cremalleras."
+    },
+    "engine": {
+     "t": "Motor y combustible",
+     "d": "Comprueba el combustible, el agua de refrigeración y el arranque."
+    },
+    "halyard": {
+     "t": "Drizas de mayor y foque",
+     "d": "Quita la funda; drizas enganchadas y listas para izar."
+    },
+    "sheets": {
+     "t": "Escotas y cabos",
+     "d": "Escotas bien pasadas por los motones, nudos de tope en los chicotes, sin enredos."
+    },
+    "fenders": {
+     "t": "Recoger las defensas",
+     "d": "Defensas recogidas y bien sujetas."
+    },
+    "radio": {
+     "t": "Radio VHF",
+     "d": "Radio encendida, escuchando el canal 16."
+    },
+    "safety": {
+     "t": "Equipo de seguridad",
+     "d": "Aro salvavidas, bengalas, botiquín y ancla en su sitio."
+    },
+    "lines": {
+     "t": "Largar amarras",
+     "d": "Suelta los cabos en orden y sepárate del pantalán teniendo en cuenta viento y corriente."
+    }
+   }
+  },
+  "cantMove": {
+   "title": "Este barco no puede moverse",
+   "text": "Prepara primero el barco. Puntos pendientes:",
+   "go": "Ir a la lista"
+  },
+  "hud": {
+   "trueWind": "Viento real",
+   "appWind": "Viento aparente",
+   "speed": "Velocidad",
+   "kt": "nudos",
+   "heading": "Rumbo",
+   "heel": "Escora",
+   "trim": "Ajuste"
+  },
+  "pos": {
+   "nogo": "Proa al viento",
+   "closehauled": "Ceñida",
+   "closereach": "Través cerrado",
+   "beam": "Través",
+   "broad": "Largo",
+   "run": "Empopada"
+  },
+  "tip": {
+   "ok": "Buen ajuste",
+   "nogo": "¡Proa al viento! Arribar",
+   "luff": "La vela flamea: cazar",
+   "over": "Ajuste poco eficaz: regula las escotas"
+  },
+  "ctl": {
+   "rudder": "Timón",
+   "port": "Babor",
+   "stbd": "Estribor",
+   "main": "Escota mayor",
+   "jib": "Escota foque",
+   "throttle": "Acelerador",
+   "motor": "Motor",
+   "easy": "Modo fácil",
+   "view": "Vista",
+   "chase": "Detrás",
+   "helm": "Timón",
+   "top": "Cenital"
+  }
  }
 }

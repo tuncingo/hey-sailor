@@ -947,5 +947,108 @@
     "tip": "Adı şeklinden gelir: bir ‘8’."
    }
   }
+ },
+ "l3": {
+  "loading": "Deniz hazırlanıyor…",
+  "hub": {
+   "intro": "Gerçek fizikle çalışan 10 metrelik bir yelkenliyi kullan: önce tekneyi neta et, sonra serbest seyirle rüzgârı ve yelken ayarını hisset.",
+   "prepDesc": "Denize çıkmadan önce kontrol listesi",
+   "free": "Serbest seyir",
+   "freeDesc": "Rüzgârı oku, şotları ayarla, dümeni tut.",
+   "freeLocked": "Önce tekneyi neta etmelisin",
+   "academy": "Seyir Akademisi",
+   "academySoon": "Eğitmenli dersler ve sertifika – yakında"
+  },
+  "prep": {
+   "title": "Tekneyi neta et",
+   "intro": "Tekne, kontrol listesi bitmeden hareket edemez. Her maddeyi kontrol ettikçe dokun.",
+   "remaining": "{{n}} madde kaldı",
+   "allDone": "Tekne hazır, iyi seyirler!",
+   "goSail": "Denize çık",
+   "items": {
+    "weather": {
+     "t": "Hava durumu ve rüzgâr tahmini",
+     "d": "Rüzgâr şiddeti, yönü ve dalga durumu seyre uygun mu bak."
+    },
+    "crew": {
+     "t": "Mürettebat brifingi",
+     "d": "Herkes görevini, acil durum planını ve adam denize düştü komutunu bilsin."
+    },
+    "lifejackets": {
+     "t": "Can yelekleri",
+     "d": "Herkes can yeleğini giysin, tokalar ve fermuarlar kontrol edilsin."
+    },
+    "engine": {
+     "t": "Motor ve yakıt",
+     "d": "Yakıt seviyesi, soğutma suyu ve motor çalışması kontrol edilsin."
+    },
+    "halyard": {
+     "t": "Grandi ve flok drizyaları",
+     "d": "Yelken kılıfı çıkarılsın; drizyalar yelkene bağlanıp temiz çekilebilir olsun."
+    },
+    "sheets": {
+     "t": "Şotlar ve halatlar",
+     "d": "Şotlar makaralardan temiz geçsin, uçlarda düğüm (sekiz) olsun, dolaşık halat kalmasın."
+    },
+    "fenders": {
+     "t": "Usturmaçaları topla",
+     "d": "Usturmaçalar içeri alınıp güvenle bağlansın."
+    },
+    "radio": {
+     "t": "VHF telsiz",
+     "d": "Telsiz açık, kanal 16 dinlemede olsun."
+    },
+    "safety": {
+     "t": "Emniyet ekipmanı",
+     "d": "Can simidi, fişek, ilk yardım çantası ve çapa yerinde mi bak."
+    },
+    "lines": {
+     "t": "İskele bağlarını çöz",
+     "d": "Bağları sırayla çöz, tekneyi rüzgâr ve akıntıyı düşünerek iskeleden uzaklaştır."
+    }
+   }
+  },
+  "cantMove": {
+   "title": "Bu tekne hareket edemez",
+   "text": "Önce tekneyi neta et. Eksik maddeler:",
+   "go": "Kontrol listesine git"
+  },
+  "hud": {
+   "trueWind": "Gerçek rüzgâr",
+   "appWind": "Görünür rüzgâr",
+   "speed": "Hız",
+   "kt": "knot",
+   "heading": "Rota",
+   "heel": "Yatış",
+   "trim": "Ayar"
+  },
+  "pos": {
+   "nogo": "Rüzgâra dönük",
+   "closehauled": "Orsa",
+   "closereach": "Dar apaz",
+   "beam": "Apaz",
+   "broad": "Geniş apaz",
+   "run": "Pupa"
+  },
+  "tip": {
+   "ok": "Ayar iyi",
+   "nogo": "Rüzgâra dönüksün! Pruvayı rüzgârdan aç",
+   "luff": "Yelken çırpıyor: şotu sık",
+   "over": "Ayar verimsiz: şotu ayarla"
+  },
+  "ctl": {
+   "rudder": "Dümen",
+   "port": "İskele",
+   "stbd": "Sancak",
+   "main": "Grandi şotu",
+   "jib": "Flok şotu",
+   "throttle": "Gaz",
+   "motor": "Motor",
+   "easy": "Kolay mod",
+   "view": "Görünüm",
+   "chase": "Arkadan",
+   "helm": "Dümen başı",
+   "top": "Kuşbakışı"
+  }
  }
 }

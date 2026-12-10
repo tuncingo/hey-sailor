@@ -947,5 +947,108 @@
     "tip": "Il nome viene dalla forma: un «8»."
    }
   }
+ },
+ "l3": {
+  "loading": "Preparo il mare…",
+  "hub": {
+   "intro": "Governa uno sloop di 10 m con fisica realistica: prima prepara la barca, poi naviga libero per sentire il vento e la regolazione delle vele.",
+   "prepDesc": "Lista di controllo prima della partenza",
+   "free": "Navigazione libera",
+   "freeDesc": "Leggi il vento, regola le scotte, timona.",
+   "freeLocked": "Prima prepara la barca",
+   "academy": "Accademia di vela",
+   "academySoon": "Lezioni con istruttore e certificato – in arrivo"
+  },
+  "prep": {
+   "title": "Prepara la barca",
+   "intro": "La barca non può muoversi finché la lista non è completa. Tocca ogni voce dopo averla controllata.",
+   "remaining": "Restano {{n}} voci",
+   "allDone": "La barca è pronta, buon vento!",
+   "goSail": "Esci in mare",
+   "items": {
+    "weather": {
+     "t": "Meteo e previsione del vento",
+     "d": "Controlla che forza, direzione del vento e stato del mare siano adatti."
+    },
+    "crew": {
+     "t": "Briefing dell’equipaggio",
+     "d": "Tutti conoscono il proprio compito, il piano d’emergenza e la manovra uomo a mare."
+    },
+    "lifejackets": {
+     "t": "Giubbotti di salvataggio",
+     "d": "Tutti indossano il giubbotto; controlla fibbie e cerniere."
+    },
+    "engine": {
+     "t": "Motore e carburante",
+     "d": "Controlla il livello del carburante, l’acqua di raffreddamento e l’avviamento."
+    },
+    "halyard": {
+     "t": "Drizze di randa e fiocco",
+     "d": "Togli il copri-vela; drizze agganciate e pronte a issare."
+    },
+    "sheets": {
+     "t": "Scotte e manovre",
+     "d": "Scotte ben passate nei bozzelli, nodi d’arresto in fondo, nessun groviglio."
+    },
+    "fenders": {
+     "t": "Ritira i parabordi",
+     "d": "Parabordi rientrati e fissati bene."
+    },
+    "radio": {
+     "t": "Radio VHF",
+     "d": "Radio accesa, in ascolto sul canale 16."
+    },
+    "safety": {
+     "t": "Dotazioni di sicurezza",
+     "d": "Salvagente, razzi, cassetta di pronto soccorso e ancora al loro posto."
+    },
+    "lines": {
+     "t": "Molla gli ormeggi",
+     "d": "Sciogli le cime in ordine e allontanati dal pontile tenendo conto di vento e corrente."
+    }
+   }
+  },
+  "cantMove": {
+   "title": "Questa barca non può muoversi",
+   "text": "Prima prepara la barca. Voci mancanti:",
+   "go": "Vai alla lista"
+  },
+  "hud": {
+   "trueWind": "Vento reale",
+   "appWind": "Vento apparente",
+   "speed": "Velocità",
+   "kt": "nodi",
+   "heading": "Rotta",
+   "heel": "Sbandamento",
+   "trim": "Regolazione"
+  },
+  "pos": {
+   "nogo": "Prua al vento",
+   "closehauled": "Di bolina",
+   "closereach": "Bolina larga",
+   "beam": "Al traverso",
+   "broad": "Gran lasco",
+   "run": "In poppa"
+  },
+  "tip": {
+   "ok": "Buona regolazione",
+   "nogo": "Prua al vento! Poggia",
+   "luff": "La vela sbatte: cazza",
+   "over": "Regolazione poco efficace: sistema le scotte"
+  },
+  "ctl": {
+   "rudder": "Timone",
+   "port": "Sinistra",
+   "stbd": "Dritta",
+   "main": "Scotta randa",
+   "jib": "Scotta fiocco",
+   "throttle": "Gas",
+   "motor": "Motore",
+   "easy": "Modalità facile",
+   "view": "Vista",
+   "chase": "Dietro",
+   "helm": "Timone",
+   "top": "Dall’alto"
+  }
  }
 }

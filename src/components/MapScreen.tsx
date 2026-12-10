@@ -28,7 +28,7 @@ export default function MapScreen() {
         {[1, 2, 3, 4].map((n) => {
           const open = st.unlocked[n];
           const done = st.done[n];
-          const soon = open && n > 2; // levels built in later stages
+          const soon = open && n > 3; // levels built in later stages
           const click = () => { if (open) go(`l${n}`); };
           return (
             <div key={n} className={'card level rise' + (open ? '' : ' locked')} style={{ animationDelay: `${n * 70}ms`, cursor: open ? 'pointer' : 'default' }}
