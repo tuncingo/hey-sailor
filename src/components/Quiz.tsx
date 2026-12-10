@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useTest } from '../testMode';
 
 export interface QItem { key: string; answer: number } // key = i18n path of {q,o,e}
 
@@ -13,6 +14,7 @@ export default function Quiz({ items, passPct, onDone, passText, failText }: {
   items: QItem[]; passPct: number; onDone: (pct: number, passed: boolean) => void; passText: string; failText: string;
 }) {
   const { t } = useTranslation();
+  const testOn = useTest((s) => s.on);
   const [round, setRound] = useState(0);
   const order = useMemo(() => items.map((it) => ({ ...it, perm: shuffle([0, 1, 2, 3]) })), [items, round]); // eslint-disable-line react-hooks/exhaustive-deps
   const [i, setI] = useState(0);
@@ -47,7 +49,7 @@ export default function Quiz({ items, passPct, onDone, passText, failText }: {
       </div>
       <h3 style={{ margin: '12px 0' }}>{data.q}</h3>
       {shown.map(({ p, text }) => (
-        <button key={p} className={'opt' + (pick !== null ? (p === it.answer ? ' right' : p === pick ? ' wrong' : '') : '')} disabled={pick !== null} onClick={() => choose(p)}>{text}</button>
+        <button key={p} className={'opt' + (pick !== null ? (p === it.answer ? ' right' : p === pick ? ' wrong' : '') : '')} disabled={pick !== null} onClick={() => choose(p)}>{text}{testOn && pick === null && p === it.answer && <span aria-hidden style={{ float: 'right', color: '#1f9d6b', opacity: .45 }}>●</span>}</button>
       ))}
       {pick !== null && (
         <>
