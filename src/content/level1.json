@@ -1,0 +1,12 @@
+{
+  "lessons": [
+    { "id": "parts",   "diagram": "parts",   "icon": "boat",  "questions": [ {"id":"q1","a":0}, {"id":"q2","a":1}, {"id":"q3","a":0} ] },
+    { "id": "wind",    "diagram": "wind",    "icon": "wind",  "questions": [ {"id":"q1","a":1}, {"id":"q2","a":0}, {"id":"q3","a":1} ] },
+    { "id": "trim",    "diagram": "trim",    "icon": "sail",  "questions": [ {"id":"q1","a":0}, {"id":"q2","a":0}, {"id":"q3","a":1} ] },
+    { "id": "sides",   "diagram": "sides",   "icon": "light", "questions": [ {"id":"q1","a":0}, {"id":"q2","a":0}, {"id":"q3","a":0} ] },
+    { "id": "row",     "diagram": "row",     "icon": "rules", "questions": [ {"id":"q1","a":0}, {"id":"q2","a":0}, {"id":"q3","a":0} ] },
+    { "id": "safety",  "diagram": "safety",  "icon": "life",  "questions": [ {"id":"q1","a":0}, {"id":"q2","a":0}, {"id":"q3","a":0} ] },
+    { "id": "weather", "diagram": "weather", "icon": "cloud", "questions": [ {"id":"q1","a":0}, {"id":"q2","a":0}, {"id":"q3","a":0} ] }
+  ],
+  "examPerLesson": 2
+}
