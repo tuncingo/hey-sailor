@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Canvas, useFrame } from '@react-three/fiber';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { OrbitControls } from '@react-three/drei';
 import { TubeGeometry, type Mesh, type Vector3 } from 'three';
 import { ROPE_R, buildKnot, knotById, type BuiltRope } from './knots';
@@ -89,10 +89,14 @@ function Player({ id, target, playing, onStep, onEnd, tight }: {
   const pr = useRef(target.current);
   const last = useRef(-1);
   const ended = useRef(false);
+  const wasPlaying = useRef(false);
+  const gl = useThree((st) => st.gl);
   useFrame((_, dt) => {
     const d = Math.min(dt, 0.05);
     let np = pr.current;
     if (playing) {
+      // starting to play: begin at the step the page currently shows (restart sets it to 0 first)
+      if (!wasPlaying.current) { np = target.current; ended.current = false; }
       if (np >= 4) { if (!ended.current) { ended.current = true; onEnd(); } }
       else { np = Math.min(4, np + d / 2.4); ended.current = false; }
     } else {
@@ -100,9 +104,14 @@ function Player({ id, target, playing, onStep, onEnd, tight }: {
       const diff = target.current - np;
       np = Math.abs(diff) < 0.003 ? target.current : np + diff * Math.min(1, d * 5);
     }
+    wasPlaying.current = playing;
+    gl.domElement.dataset.p = np.toFixed(3); // current animation position (used by the automated UI test)
     if (np !== pr.current) { pr.current = np; setP(np); }
-    const n = Math.round(np);
-    if (n !== last.current) { last.current = n; onStep(n); }
+    // only a running animation reports its step; a manual jump goes straight to the clicked target
+    if (playing) {
+      const n = Math.round(np);
+      if (n !== last.current) { last.current = n; onStep(n); }
+    } else last.current = -1;
   });
   return <Knot id={id} p={p} tight={tight} />;
 }

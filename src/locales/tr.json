@@ -895,14 +895,14 @@
     "n": "Kazık bağı",
     "use": "Halatı bir direğe, babaya ya da korkuluğa çabucak bağlar; boyu kolayca ayarlanır. Usturmaçaları asmak için çok uygundur.",
     "s": [
-     "Halatı direğin önünden yukarı doğru çapraz geçir (ilk tur başlar).",
-     "Direğin arkasından dolaştırıp tekrar öne getir.",
-     "İkinci turu önde birincinin ÜSTÜNDEN çaprazla: ortada X oluşur.",
-     "Direğin etrafından geçirip ucu serbest bırak; iki uç ZIT yönlere bakar.",
-     "İki ucu zıt yönlere çekip sık; iki tur birbirini kilitler."
+     "Çalışan ucu direğin önünden arkasına geçir, arkadan dolaştırıp öne getir (birinci tam tur).",
+     "Ucu standing part’ın ÜSTÜNDEN çapraz geçir: önde çapraz bir kol (X) oluşur.",
+     "Direğin etrafında ikinci tam turu at; bu tur birinci turun yanına düşer.",
+     "Ucu çapraz kolun ALTINDAN, kol ile direk arasından sok.",
+     "İki ucu çekip sık: iki paralel tur ve üstlerinden geçen tek çapraz kol görünür; standing part ve uç kolun altından zıt yönlerde çıkar."
     ],
     "tip": "Önde ortada bir X, iki uç zıt yönde.",
-    "m": "İki tur sadece paralel dolanıp çaprazlanmazsa (X yoksa) ve uçlar aynı yöne çıkarsa bu kazık bağı değil, kayan bir sargıdır; yük altında çözülür."
+    "m": "İki tam tur atılmaz ya da uç çapraz kolun altına sokulmazsa bu kazık bağı değil, kilitlenmeyen bir sargıdır; yük altında kayar. Uç mutlaka çapraz kolun altından geçmeli."
    },
    "reefknot": {
     "n": "Camadan bağı",

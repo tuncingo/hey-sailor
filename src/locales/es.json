@@ -895,14 +895,14 @@
     "n": "Ballestrinque",
     "use": "Sujeta rápido un cabo a un poste, un noray o una barandilla y se ajusta fácil. Ideal para colgar las defensas.",
     "s": [
-     "Pasa el cabo por delante del poste hacia arriba (empieza la primera vuelta).",
-     "Llévalo por detrás del poste y tráelo otra vez al frente.",
-     "Cruza la segunda vuelta POR ENCIMA de la primera, delante: aparece una X en el centro.",
-     "Da la vuelta al poste y deja el chicote libre; los dos extremos salen en sentidos OPUESTOS.",
-     "Tira de los dos extremos en sentidos opuestos para apretar; las dos vueltas se bloquean."
+     "Pasa el chicote por delante del poste, por detrás y de nuevo al frente (primera vuelta completa).",
+     "Cruza el chicote POR ENCIMA del firme: delante se forma un brazo diagonal (X).",
+     "Da una segunda vuelta completa al poste; queda junto a la primera.",
+     "Mete el chicote POR DEBAJO del brazo diagonal, entre el brazo y el poste.",
+     "Aprieta los dos extremos: dos vueltas paralelas con un brazo diagonal encima; el firme y el chicote salen juntos, en sentidos opuestos, bajo el brazo."
     ],
     "tip": "Una X en el centro, los extremos en sentidos opuestos.",
-    "m": "Si las dos vueltas solo se enrollan en paralelo sin cruzarse (sin X) y los extremos salen del mismo lado, no es un ballestrinque sino una vuelta floja que se deshace con carga."
+    "m": "Sin dos vueltas completas o si el chicote no pasa bajo el brazo diagonal, no es un ballestrinque sino una vuelta que no se bloquea y se corre con carga."
    },
    "reefknot": {
     "n": "Nudo llano",

@@ -39,7 +39,7 @@ function Review({ def }: { def: KnotDef }) {
       <h2 style={{ marginTop: 0 }}>{t(`l2.k.${def.id}.n`)} {def.advanced && <span className="pill">ileri</span>}</h2>
       <div className="kstrip rev">
         {[0, 1, 2, 3, 4].map((n) => (
-          <figure key={n} className={'kfig' + (n === 4 ? ' fin' : '') + (n === step && !playing ? ' on' : '')} onClick={() => { setStep(n); setPlaying(false); }}>
+          <figure key={n} className={'kfig' + (n === 4 ? ' fin' : '') + (n === step ? ' on' : '')} onClick={() => { setStep(n); setPlaying(false); }}>
             <KnotSvg id={def.id} step={n} size={250} />
             <figcaption><b>{n === 4 ? '✓ Bitmiş' : `Adım ${n + 1}`}</b></figcaption>
           </figure>

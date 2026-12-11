@@ -34,7 +34,7 @@ export default function KnotPage({ id }: { id: string }) {
         <h3 style={{ marginTop: 0 }}>{t('l2.page.steps')}</h3>
         <div className="kstrip">
           {[0, 1, 2, 3].map((n) => (
-            <figure key={n} className={'kfig' + (cur === n && !playing ? ' on' : '')} onClick={() => { setPlaying(false); setStep(n); }}>
+            <figure key={n} className={'kfig' + (cur === n ? ' on' : '')} onClick={() => { setPlaying(false); setStep(n); }}>
               <KnotSvg id={id} step={n} size={110} />
               <figcaption><b>{n + 1}</b></figcaption>
             </figure>
