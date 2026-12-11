@@ -25,7 +25,7 @@ function TargetPill() {
 }
 
 /** Mooring quiz after a successful docking: pick the right knot for each line (ties Level 2 in). */
-const MOOR = [{ ans: 'bowline', opts: ['bowline', 'clovehitch', 'figure8'] }, { ans: 'clovehitch', opts: ['sheetbend', 'clovehitch', 'reefknot'] }, { ans: 'figure8', opts: ['figure8', 'reefknot', 'bowline'] }];
+const MOOR = [{ ans: 'bowline', opts: ['bowline', 'clovehitch', 'figure8'] }, { ans: 'cleathitch', opts: ['cleathitch', 'reefknot', 'figure8'] }, { ans: 'clovehitch', opts: ['sheetbend', 'clovehitch', 'reefknot'] }, { ans: 'figure8', opts: ['figure8', 'reefknot', 'bowline'] }];
 function Mooring({ onDone }: { onDone: (correct: number) => void }) {
   const { t } = useTranslation();
   const [i, setI] = useState(0);

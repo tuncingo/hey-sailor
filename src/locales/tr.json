@@ -36,7 +36,7 @@
   },
   "2": {
    "title": "Denizci Düğümleri",
-   "desc": "6 temel düğüm, 3B animasyonla"
+   "desc": "5 temel bağ + ileri seviye bağlar, 3B animasyonla"
   },
   "3": {
    "title": "3B Tekne Simülasyonu",
@@ -839,12 +839,12 @@
   }
  },
  "l2": {
-  "intro": "6 temel denizci düğümü. Her düğümü adım adım öğren, 3B’de döndür, sonra tanıma testinde bil.",
+  "intro": "5 temel denizci bağını (izbarço, kazık bağı, camadan, kropi, koç boynuzuna volta) adım adım öğren, 3B’de döndür, tanıma testinde bil. Seviye 3 için 5 temel bağ zorunlu; ileri seviye bağlar isteğe bağlı.",
   "knots": "Düğümler",
-  "progress": "{{n}}/6 düğüm tamam",
+  "progress": "{{n}}/5 temel bağ tamam",
   "testCard": {
    "title": "Tanıma testi",
-   "desc": "5 seçenekten doğru düğümü seç; bilince düğüm tamamlanır."
+   "desc": "5 seçenekten doğru bağı seç; bilince bağ tamamlanır."
   },
   "page": {
    "use": "Ne işe yarar?",
@@ -860,7 +860,10 @@
    "stepOf": "Adım {{n}}/{{total}}",
    "done": "Tamamlandı",
    "tryTest": "Tanıma testine geç",
-   "fin": "Bitti"
+   "fin": "Bitti",
+   "mistake": "Sık yapılan hata",
+   "loose": "Gevşek",
+   "tight": "Sıkılmış"
   },
   "test": {
    "q": "Bu hangi düğüm?",
@@ -868,50 +871,54 @@
    "wrong": "Yanlış. Doğrusu: {{name}}. Bu düğüm tekrar çıkacak.",
    "left": "Kalan: {{n}}",
    "next": "Sonraki",
-   "allDone": "6 düğümü de tamamladın!",
+   "allDone": "5 temel bağı tamamladın!",
    "unlocked": "Seviye 3 — 3B Tekne Simülasyonu açıldı.",
    "toMap": "Haritaya dön",
-   "empty": "Tüm düğümler tamam. Tekrar çalışmak için düğüm sayfalarına bakabilirsin."
+   "empty": "Tüm düğümler tamam. Tekrar çalışmak için düğüm sayfalarına bakabilirsin.",
+   "tryAdv": "İleri seviye bağları da dene (isteğe bağlı)"
   },
   "k": {
    "bowline": {
-    "n": "Bowline",
-    "use": "Kaymayan ve yük altında bile kolay çözülen bir ilmik yapar. Şotu ya da halatı bir halkaya, babaya veya direğe bağlamak için kullanılır.",
+    "n": "İzbarço",
+    "use": "Halatın ucunda kaymayan, sabit bir ilmik (göz) yapar; yük altında bile kolay çözülür. Halatı bir halkaya, babaya veya direğe bağlamak için kullanılır.",
     "s": [
-     "Uzun uca (standing part) küçük bir ilmik (delik) yapın; çalışan uç ilmiğin üstünde dursun.",
-     "Çalışan ucu ilmiğin içinden aşağıdan yukarı geçirin (tavşan çukurdan çıkar).",
-     "Ucu standing part’ın arkasından dolaştırın (tavşan ağacın etrafında döner).",
-     "Ucu aynı delikten geri aşağı sokun (tavşan çukura döner).",
-     "Ucu ve standing part’ı birlikte çekip sıkın. İlmik kaymaz, yük kalkınca kolay çözülür."
+     "Standing part (uzun uç) üzerinde küçük bir delik yap: ip, kendi uzun ucunun ÜSTÜNDEN geçerek kapansın. Halatın ucu, gözü (eye) oluşturacak uzunlukta yanda dursun.",
+     "Çalışan ucu deliğe ARKADAN (aşağıdan) yukarı geçir (tavşan çukurdan çıkar).",
+     "Ucu standing part’ın ARKASINDAN dolaştır, sonra ÖNÜNDEN geri getir (tavşan ağacın etrafında döner).",
+     "Ucu aynı delikten aşağı geri sok (tavşan çukura döner).",
+     "Ucu gözün İÇİNDE bırakıp standing part’ı çekerek sık. Göz kaymaz; yük kalkınca kolay çözülür."
     ],
-    "tip": "Tavşan çukurdan çıkar, ağacın etrafında döner, çukura geri girer."
+    "tip": "Tavşan çukurdan çıkar, ağacın etrafında döner, çukura geri girer.",
+    "m": "Uç gözün DIŞINDA kalırsa ya da deliğe yanlış taraftan girerse bu izbarço değil, kayan bir düğümdür. Bitmiş halde uç gözün İÇİNDE olmalı."
    },
    "clovehitch": {
-    "n": "Clove Hitch",
+    "n": "Kazık bağı",
     "use": "Halatı bir direğe, babaya ya da korkuluğa çabucak bağlar; boyu kolayca ayarlanır. Usturmaçaları asmak için çok uygundur.",
     "s": [
-     "Halatı direğin önünden yukarı doğru dolayın.",
-     "Direğin arkasından dolaştırıp tekrar öne getirin.",
-     "İkinci sargıyı birincinin üzerinden çaprazlayın (X oluşur).",
-     "Direğin arkasından bir kez daha geçirip ucu serbest bırakın.",
-     "İki ucu çekip sıkın; iki sargı birbirini kilitler."
+     "Halatı direğin önünden yukarı doğru çapraz geçir (ilk tur başlar).",
+     "Direğin arkasından dolaştırıp tekrar öne getir.",
+     "İkinci turu önde birincinin ÜSTÜNDEN çaprazla: ortada X oluşur.",
+     "Direğin etrafından geçirip ucu serbest bırak; iki uç ZIT yönlere bakar.",
+     "İki ucu zıt yönlere çekip sık; iki tur birbirini kilitler."
     ],
-    "tip": "Önde bir X görmelisin."
+    "tip": "Önde ortada bir X, iki uç zıt yönde.",
+    "m": "İki tur sadece paralel dolanıp çaprazlanmazsa (X yoksa) ve uçlar aynı yöne çıkarsa bu kazık bağı değil, kayan bir sargıdır; yük altında çözülür."
    },
    "reefknot": {
-    "n": "Camadan Düğümü (Reef Knot)",
-    "use": "İki halatı ya da bir halatın iki ucunu birbirine bağlar; camadan alırken yelkeni toplayan bağları düğümlemek için kullanılır. Ağır yükte güvenilmezdir.",
+    "n": "Camadan bağı",
+    "use": "Aynı kalınlıktaki iki halatın uçlarını birbirine bağlar; camadan vurmak (camadan almak) ve yelkeni toplamak için kullanılır. Ağır yükte güvenilmezdir.",
     "s": [
-     "İlk halatın ucuyla bir kanca (bight) yapın.",
-     "İkinci halatı birinci kancanın içinden geçirin.",
-     "İkinci halat birinci kancanın altından dönsün; kancalar birbirine geçsin.",
-     "İki kanca iç içe kilitlendi; uçlar iki tarafta çiftler halinde kalmalı.",
-     "Dört ucu çekip sıkın. Şeklin düz ve simetrik olmalı."
+     "Bir halatla kanca (U şeklinde bight) yap.",
+     "İkinci halatı birinci kancanın içine, kancanın altından sok (sağ sol üstüne).",
+     "İkinci halat kancanın içinde U dönüşü yapar; iki kanca iç içe geçer.",
+     "İkinci halat kancanın alt kolunun ÜSTÜNDEN dışarı çıkar (sol sağ üstüne).",
+     "Dört ucu çekip sık: her uç kendi halatıyla AYNI tarafta kalır, şekil düz ve simetriktir."
     ],
-    "tip": "Sağ-sol, sol-sağ: iki yarım düğüm ters yönde olmalı."
+    "tip": "Sağ sol üstüne, sol sağ üstüne.",
+    "m": "İki yarım düğümü aynı yönde atarsan “granny” (kadın düğümü) olur: uçlar çapraz taraflara çıkar, kayar ve çözülür. Camadanda her uç kendi halatıyla aynı tarafta kalır."
    },
    "sheetbend": {
-    "n": "Şot Bağı (Sheet Bend)",
+    "n": "Şot bağı",
     "use": "Farklı kalınlıktaki iki halatı birbirine bağlar; örneğin şotu flok yelkeninin kulağına.",
     "s": [
      "Kalın halatla bir kanca (bight) yapın.",
@@ -920,10 +927,11 @@
      "Ucu kancanın iki kolunun arkasından dolaştırın.",
      "Ucu kendi altından geçirip sıkın; iki uç aynı tarafta kalmalı."
     ],
-    "tip": "İnce halat kalın halatın kancasını sarar."
+    "tip": "İnce halat kalın halatın kancasını sarar.",
+    "m": "İnce halat kancaya yanlış taraftan dolanırsa (uçlar zıt taraflara çıkarsa) şot bağı kayar; iki uç aynı tarafta olmalı."
    },
    "doublebowline": {
-    "n": "Çift Bowline (Double Bowline)",
+    "n": "Çift izbarço",
     "use": "Bowline’ın iki turlu hali: ilmik daha sağlam durur ve yük halkaya daha dengeli dağılır.",
     "s": [
      "Uzun uca küçük bir ilmik yapın.",
@@ -932,21 +940,41 @@
      "Ucu aynı delikten geri aşağı sokun.",
      "Çekip sıkın: çift sarım ilmiği daha güçlü yapar."
     ],
-    "tip": "Bowline gibi yapılır; tek fark ilmiğin iki tur olması."
+    "tip": "Bowline gibi yapılır; tek fark ilmiğin iki tur olması.",
+    "m": "Gözü tek kat bırakırsan bu düz izbarço olur; çift izbarçoda göz iki sargıdır ve uç yine gözün içinde kalır."
    },
    "figure8": {
-    "n": "Sekiz Düğümü (Figure-Eight)",
-    "use": "Halatın ucuna konan durdurucu (stopper) düğüm; halatın makaradan ya da bloktan kaçmasını önler ve çözülmesi kolaydır.",
+    "n": "Kropi (Sekiz) bağı",
+    "use": "Halatın ucuna atılan durdurucu bağdır; ucun bloktan, makaradan ya da halkadan kaçmasını engeller, kolay çözülür.",
     "s": [
-     "Halatın ucuyla bir ilmik yapın.",
-     "Ucu uzun ucun (standing part) arkasından dolaştırın.",
-     "Öne getirin ve ilmiğin içinden geçirin.",
-     "Şekil 8 rakamına benzemeli; ucu ilmikten çekin.",
-     "Sıkın: sekiz biçimli, kolay çözülen durdurucu hazır."
+     "Standing part ile yukarı doğru büyük bir halka başlat.",
+     "Halkayı sağdan aşağı indir; altta bir kanca (göz) yap.",
+     "Ucu geri yukarı kıvırıp standing part’ın etrafına bir kez burgu yap (iki çapraz).",
+     "Ucu aşağıdan, ilk gözün (kancanın) içinden geçir.",
+     "Çekip sık: iki göz “8” biçimini verir; uç ve standing part zıt yönlere çıkar."
     ],
-    "tip": "Adı şeklinden gelir: bir ‘8’."
+    "tip": "Bir burgu + bir kenet = 4 çapraz, 8 biçimi.",
+    "m": "Ucu ilk gözden geçirmezsen düğüm oluşmaz, çözülür. Doğru kropide 4 çapraz kesin sırayla üst-alt-üst-alt gider."
+   },
+   "cleathitch": {
+    "n": "Koç boynuzuna volta",
+    "m": "Kilit volta atılmazsa ya da uç çaprazların ÜSTÜNDE bırakılırsa halat titreşimle gevşer. Tam tur ve kilit volta şarttır; gereğinden çok sekiz atmak gerekmez.",
+    "use": "Halatı bir koç boynuzuna (cleat) hızlı ve güvenli bağlar. Yanaşma-bağlamada baş ve kıç halatlarını iskeledeki koç boynuzuna volta etmek için kullanılır.",
+    "s": [
+     "Halatı UZAK boynuzun dibinden tam bir tur dolaştır.",
+     "Gövdenin üstünden çapraz geçip YAKIN boynuza götür, onun dibinden dolaştır.",
+     "Gövdenin üstünden çapraz geri dön; ilk çaprazın ÜSTÜNDEN geçerek X oluştur.",
+     "Uzak boynuza bir kez daha dolaştır (sekiz tamam).",
+     "Kilit volta: ucu son çaprazların ALTINA sıkıştır; uç çaprazlara paralel kalsın. Sonra çekip sık."
+    ],
+    "tip": "Tam tur, sekiz, kilit volta."
    }
-  }
+  },
+  "basicTitle": "Temel bağlar",
+  "basicDesc": "Zorunlu — Seviye 3’ü açmak için bu 5 bağı tamamla.",
+  "advTitle": "İleri seviye bağlar",
+  "advDesc": "İsteğe bağlı — Seviye 3 için gerekmez.",
+  "advBadge": "İleri seviye · isteğe bağlı"
  },
  "l3": {
   "loading": "Deniz hazırlanıyor…",
@@ -1230,9 +1258,10 @@
    "title": "Halatları bağla",
    "intro": "Tekne iskelede. Her halat için doğru düğümü seç.",
    "q": [
-    "Baş halatını iskele halkasına kaymayacak, ama kolay çözülecek şekilde bağlamak için hangi düğüm?",
-    "Usturmaçayı korkuluğa çabucak asmak için hangi düğüm?",
-    "Halatın ucu bloktan kaçmasın diye uca hangi durdurucu düğümü atarsın?"
+    "Baş halatını iskele halkasına kaymayacak, ama kolay çözülecek şekilde bağlamak için hangi bağ?",
+    "Halatı iskelenin koç boynuzuna (cleat) hızlı ve güvenli bağlamak için hangisi?",
+    "Usturmaçayı korkuluğa çabucak asmak için hangi bağ?",
+    "Halatın ucu bloktan kaçmasın diye uca hangi durdurucu bağı atarsın?"
    ]
   },
   "cert": {

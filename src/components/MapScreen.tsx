@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { levelStatus, useStore } from '../store';
+import { BASIC_KNOTS, levelStatus, useStore } from '../store';
 import TopBar from './TopBar';
 import Icon from './Icon';
 import { BoatArt, Waves } from './Logo';
@@ -13,7 +13,7 @@ export default function MapScreen() {
   const s = useStore();
   const st = levelStatus(s, l1.lessons.length);
   const pct1 = Math.round(((st.lessonsDone + (s.examPassed ? 1 : 0)) / (l1.lessons.length + 1)) * 100);
-  const progress: Record<number, number> = { 1: pct1, 2: Math.round((s.knots.length / 6) * 100), 3: s.certL3 ? 100 : 0, 4: 0 };
+  const progress: Record<number, number> = { 1: pct1, 2: Math.round((BASIC_KNOTS.filter((k) => s.knots.includes(k)).length / BASIC_KNOTS.length) * 100), 3: s.certL3 ? 100 : 0, 4: 0 };
   return (
     <div className="app">
       <TopBar />

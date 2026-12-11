@@ -36,7 +36,7 @@
   },
   "2": {
    "title": "Sailor’s Knots",
-   "desc": "6 essential knots with 3D animation"
+   "desc": "5 basic knots + advanced knots, with 3D animation"
   },
   "3": {
    "title": "3D Boat Simulator",
@@ -839,12 +839,12 @@
   }
  },
  "l2": {
-  "intro": "6 essential sailor’s knots. Learn each one step by step, rotate it in 3D, then recognise it in the test.",
+  "intro": "Learn the 5 basic sailor’s knots (bowline, clove hitch, reef knot, figure-eight, cleat hitch) step by step, spin them in 3D, then recognise them in the test. The 5 basic knots are required for Level 3; advanced knots are optional.",
   "knots": "Knots",
-  "progress": "{{n}}/6 knots done",
+  "progress": "{{n}}/5 basic knots done",
   "testCard": {
    "title": "Recognition test",
-   "desc": "Pick the right knot from 5 options; get it right to complete the knot."
+   "desc": "Pick the right knot out of 5 options; knowing it completes the knot."
   },
   "page": {
    "use": "What is it for?",
@@ -860,7 +860,10 @@
    "stepOf": "Step {{n}}/{{total}}",
    "done": "Done",
    "tryTest": "Go to the recognition test",
-   "fin": "Done"
+   "fin": "Done",
+   "mistake": "Common mistake",
+   "loose": "Loose",
+   "tight": "Tightened"
   },
   "test": {
    "q": "Which knot is this?",
@@ -868,50 +871,54 @@
    "wrong": "Not quite. It was: {{name}}. This knot will come up again.",
    "left": "Left: {{n}}",
    "next": "Next",
-   "allDone": "You completed all 6 knots!",
+   "allDone": "You finished the 5 basic knots!",
    "unlocked": "Level 3 — 3D Boat Simulator is unlocked.",
    "toMap": "Back to the map",
-   "empty": "All knots are done. Revisit the knot pages to practise again."
+   "empty": "All knots are done. Revisit the knot pages to practise again.",
+   "tryAdv": "Also try the advanced knots (optional)"
   },
   "k": {
    "bowline": {
     "n": "Bowline",
-    "use": "Makes a fixed loop that doesn’t slip and is easy to untie even after loading. Used to attach a sheet or line to a ring, cleat or post.",
+    "use": "Makes a fixed loop (eye) at the end of a rope that never slips and is easy to untie even after loading. Used to tie a line to a ring, bollard or post.",
     "s": [
-     "Make a small loop (the hole) in the standing part, with the working end on top.",
-     "Pass the working end up through the loop (the rabbit comes out of the hole).",
-     "Take the end behind the standing part (the rabbit goes round the tree).",
-     "Pass the end back down the same hole (the rabbit goes back into the hole).",
-     "Pull the end and the standing part together to tighten. It holds, yet unties easily."
+     "Make a small hole in the standing part: the rope closes so that it comes down OVER its own standing part. Leave the end lying to one side, long enough for the eye.",
+     "Pass the working end up through the hole from BEHIND (below) — the rabbit comes out of the hole.",
+     "Take the end round BEHIND the standing part, then bring it back in FRONT of it — the rabbit goes round the tree.",
+     "Pass the end back down the same hole — the rabbit goes back into the hole.",
+     "Leave the end INSIDE the eye and pull the standing part to tighten. The eye never slips and unties easily once unloaded."
     ],
-    "tip": "The rabbit comes out of the hole, round the tree, and back down the hole."
+    "tip": "The rabbit comes out of the hole, goes round the tree, and back down the hole.",
+    "m": "If the end is left OUTSIDE the eye, or enters the hole from the wrong side, it is not a bowline but a slipping knot. In the finished knot the end must be INSIDE the eye."
    },
    "clovehitch": {
-    "n": "Clove Hitch",
-    "use": "Quickly ties a line to a post, cleat or rail; easy to adjust. Great for hanging fenders.",
+    "n": "Clove hitch",
+    "use": "Ties a rope quickly to a post, bollard or rail and is easy to adjust. Ideal for hanging fenders.",
     "s": [
-     "Pass the line up in front of the post.",
-     "Take it round the back and bring it to the front again.",
-     "Cross the second turn over the first (an X appears).",
-     "Pass it round the back once more and leave the end free.",
-     "Pull both ends to tighten; the two turns lock each other."
+     "Pass the rope up across the front of the post (first turn begins).",
+     "Take it round behind the post and bring it to the front again.",
+     "Cross the second turn OVER the first in front: an X appears in the middle.",
+     "Take it round the post and leave the end free; the two ends point in OPPOSITE directions.",
+     "Pull the two ends in opposite directions to tighten; the two turns lock each other."
     ],
-    "tip": "You should see an X on the front."
+    "tip": "An X in the middle, the ends in opposite directions.",
+    "m": "If the two turns only wind in parallel without crossing (no X) and the ends leave in the same direction, it is not a clove hitch but a loose wrap that comes undone under load."
    },
    "reefknot": {
-    "n": "Reef Knot",
-    "use": "Joins two lines or the two ends of one line; used to tie the reef points when reefing. Not reliable under heavy load.",
+    "n": "Reef knot (square knot)",
+    "use": "Joins the two ends of ropes of the same thickness; used when reefing and for tying up a furled sail. Not reliable under heavy load.",
     "s": [
-     "Make a bight (hook) with the end of the first line.",
-     "Pass the second line through the first hook.",
-     "Bring the second line back under the first hook so the hooks interlock.",
-     "The two hooks are locked together; the ends should lie in pairs on each side.",
-     "Pull all four ends to tighten. It should look flat and symmetrical."
+     "Make a bight (a U) with one rope.",
+     "Put the second rope into the first bight, from underneath (right over left).",
+     "The second rope makes a U-turn inside the bight; the two bights interlock.",
+     "The second rope comes out OVER the lower arm of the first bight (left over right).",
+     "Pull all four ends tight: each end stays on the SAME side as its own rope; the knot is flat and symmetric."
     ],
-    "tip": "Right over left, left over right: two half knots in opposite directions."
+    "tip": "Right over left, left over right.",
+    "m": "Tying both half knots in the same direction makes a granny knot: the ends leave on opposite sides, it slips and unties. In a reef knot each end stays on the same side as its own rope."
    },
    "sheetbend": {
-    "n": "Sheet Bend",
+    "n": "Sheet bend",
     "use": "Joins two lines of different thickness, e.g. a sheet to the clew of a jib.",
     "s": [
      "Make a bight with the thicker line.",
@@ -920,10 +927,11 @@
      "Take it round behind both legs of the bight.",
      "Tuck it under itself and tighten; both ends should lie on the same side."
     ],
-    "tip": "The thin line wraps the thick line’s bight."
+    "tip": "The thin line wraps the thick line’s bight.",
+    "m": "If the thinner rope goes round the bight the wrong way (ends on opposite sides) the sheet bend slips; both ends must be on the same side."
    },
    "doublebowline": {
-    "n": "Double Bowline",
+    "n": "Double bowline",
     "use": "A bowline with a doubled eye: stronger, and the load is shared better round the ring.",
     "s": [
      "Make a small loop in the standing part.",
@@ -932,21 +940,41 @@
      "Pass the end back down the same hole.",
      "Pull tight: the double turn makes the eye stronger."
     ],
-    "tip": "Tied like a bowline; the only difference is the eye is wound twice."
+    "tip": "Tied like a bowline; the only difference is the eye is wound twice.",
+    "m": "With a single-layer eye it is just an ordinary bowline; in the double bowline the eye is two turns and the end still stays inside the eye."
    },
    "figure8": {
-    "n": "Figure-Eight Stopper",
-    "use": "A stopper tied in the end of a line so it can’t run out through a block or fairlead. Easy to untie.",
+    "n": "Figure-eight knot (stopper)",
+    "use": "A stopper knot tied at the end of a line so it cannot run out through a block, fairlead or ring; it is easy to untie.",
     "s": [
-     "Make a loop with the end of the line.",
-     "Take the end behind the standing part.",
-     "Bring it to the front and pass it through the loop.",
-     "It should look like a figure 8; pull the end through the loop.",
-     "Tighten: a figure-eight stopper that unties easily."
+     "Start a big loop going up with the standing part.",
+     "Bring the loop down on the right and form a hook (an eye) at the bottom.",
+     "Turn the end back up and twist once around the standing part (two crossings).",
+     "Pass the end up through the first eye (the hook) from below.",
+     "Pull tight: the two eyes form an “8”; the end and the standing part leave in opposite directions."
     ],
-    "tip": "It’s named after its shape: an ‘8’."
+    "tip": "One twist + one clasp = 4 crossings, shaped like an 8.",
+    "m": "If the end is not passed through the first eye the knot does not form and will come undone. A true figure-eight has 4 crossings in strict over-under order."
+   },
+   "cleathitch": {
+    "n": "Cleat hitch",
+    "m": "Without the locking hitch, or with the end left ON TOP of the diagonals, the line works loose with vibration. The full turn and the locking hitch are essential; extra figure-eights are not needed.",
+    "use": "Makes a line fast to a cleat quickly and securely. Used to make the bow and stern lines fast to the pontoon cleat when mooring.",
+    "s": [
+     "Take one full turn round the base of the FAR horn.",
+     "Cross diagonally over the cleat to the NEAR horn and go round its base.",
+     "Cross back over the cleat, passing OVER the first diagonal: an X forms.",
+     "Go round the far horn once more (the figure-eight is complete).",
+     "Locking hitch: tuck the end UNDER the last diagonals so it lies parallel to them. Then pull tight."
+    ],
+    "tip": "Full turn, figure-eight, locking hitch."
    }
-  }
+  },
+  "basicTitle": "Basic knots",
+  "basicDesc": "Required — finish these 5 to unlock Level 3.",
+  "advTitle": "Advanced knots",
+  "advDesc": "Optional — not needed for Level 3.",
+  "advBadge": "Advanced · optional"
  },
  "l3": {
   "loading": "Preparing the sea…",
@@ -1230,9 +1258,10 @@
    "title": "Tie up the lines",
    "intro": "The boat is at the pontoon. Choose the right knot for each line.",
    "q": [
-    "Which knot secures the bow line to the pontoon ring so it won’t slip but unties easily?",
-    "Which knot quickly hangs a fender on the rail?",
-    "Which stopper knot do you tie in the end of a line so it can’t run out through a block?"
+    "Which knot ties the bow line to the pontoon ring so that it will not slip but unties easily?",
+    "Which knot makes a line fast to the pontoon cleat quickly and securely?",
+    "Which knot hangs a fender on the rail quickly?",
+    "Which stopper knot do you tie in the end of a line so it cannot run out through a block?"
    ]
   },
   "cert": {
