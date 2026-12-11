@@ -36,7 +36,7 @@
   },
   "2": {
    "title": "Nodi marinari",
-   "desc": "6 nodi essenziali con animazione 3D"
+   "desc": "5 nodi base + nodi avanzati, con animazione 3D"
   },
   "3": {
    "title": "Simulatore 3D",
@@ -839,12 +839,12 @@
   }
  },
  "l2": {
-  "intro": "6 nodi marinari essenziali. Impara ognuno passo dopo passo, ruotalo in 3D e poi riconoscilo nel test.",
+  "intro": "Impara passo passo i 5 nodi base del marinaio (gassa d’amante, nodo parlato, nodo piano, nodo savoia, volta su galloccia), girali in 3D e riconoscili nel test. I 5 nodi base sono obbligatori per il livello 3; i nodi avanzati sono facoltativi.",
   "knots": "Nodi",
-  "progress": "{{n}}/6 nodi fatti",
+  "progress": "{{n}}/5 nodi base completati",
   "testCard": {
    "title": "Test di riconoscimento",
-   "desc": "Scegli il nodo giusto tra 5 opzioni; se indovini il nodo è completato."
+   "desc": "Scegli il nodo giusto tra 5 opzioni; riconoscerlo lo completa."
   },
   "page": {
    "use": "A cosa serve?",
@@ -860,7 +860,10 @@
    "stepOf": "Passo {{n}}/{{total}}",
    "done": "Fatto",
    "tryTest": "Vai al test di riconoscimento",
-   "fin": "Fine"
+   "fin": "Fine",
+   "mistake": "Errore frequente",
+   "loose": "Lento",
+   "tight": "Serrato"
   },
   "test": {
    "q": "Che nodo è questo?",
@@ -868,47 +871,51 @@
    "wrong": "Non proprio. Era: {{name}}. Questo nodo tornerà.",
    "left": "Restano: {{n}}",
    "next": "Avanti",
-   "allDone": "Hai completato tutti e 6 i nodi!",
+   "allDone": "Hai completato i 5 nodi base!",
    "unlocked": "Livello 3 — Simulatore 3D sbloccato.",
    "toMap": "Torna alla mappa",
-   "empty": "Tutti i nodi sono fatti. Rivedi le pagine dei nodi per esercitarti."
+   "empty": "Tutti i nodi sono fatti. Rivedi le pagine dei nodi per esercitarti.",
+   "tryAdv": "Prova anche i nodi avanzati (facoltativo)"
   },
   "k": {
    "bowline": {
     "n": "Gassa d’amante",
-    "use": "Fa un anello fisso che non scorre e si scioglie facilmente anche dopo essere stato in tensione. Serve a fissare una scotta o una cima a un anello, una galloccia o un palo.",
+    "use": "Fa un occhio fisso all’estremità di una cima: non scorre e si scioglie facilmente anche dopo il carico. Serve per fissare una cima a un anello, una bitta o un palo.",
     "s": [
-     "Fai un piccolo occhio (il buco) nella parte fissa, con il capo libero sopra.",
-     "Passa il capo libero attraverso l’occhio dal basso (il coniglio esce dalla tana).",
-     "Porta il capo dietro la parte fissa (il coniglio gira intorno all’albero).",
-     "Rimetti il capo nello stesso buco verso il basso (il coniglio rientra nella tana).",
-     "Tira il capo e la parte fissa insieme per stringere. Tiene, ma si scioglie facilmente."
+     "Fai un piccolo foro nel corrente: la cima si chiude passando SOPRA il proprio corrente. Lascia il capo da un lato, lungo quanto serve per l’occhio.",
+     "Infila il capo nel foro dal basso, da DIETRO: il coniglio esce dalla tana.",
+     "Porta il capo DIETRO il corrente, poi riportalo DAVANTI: il coniglio gira attorno all’albero.",
+     "Rientra nello stesso foro dall’alto verso il basso: il coniglio rientra nella tana.",
+     "Lascia il capo DENTRO l’occhio e serra tirando il corrente. L’occhio non scorre e si scioglie facilmente."
     ],
-    "tip": "Il coniglio esce dalla tana, gira intorno all’albero e rientra nella tana."
+    "tip": "Il coniglio esce dalla tana, gira attorno all’albero e rientra nella tana.",
+    "m": "Se il capo resta FUORI dall’occhio, o entra nel foro dal lato sbagliato, non è una gassa ma un nodo che scorre. A nodo finito il capo deve stare DENTRO l’occhio."
    },
    "clovehitch": {
     "n": "Nodo parlato",
-    "use": "Fissa rapidamente una cima a un palo, una galloccia o una battagliola; facile da regolare. Ottimo per appendere i parabordi.",
+    "use": "Fissa in fretta una cima a un palo, una bitta o una battagliola, ed è facile da regolare. Ideale per appendere i parabordi.",
     "s": [
-     "Passa la cima verso l’alto davanti al palo.",
-     "Giraci dietro e riportala davanti.",
-     "Incrocia il secondo giro sopra il primo (appare una X).",
-     "Passa ancora dietro e lascia il capo libero.",
-     "Tira i due capi per stringere; i due giri si bloccano a vicenda."
+     "Passa la cima davanti al palo salendo (inizia il primo giro).",
+     "Falla girare dietro il palo e riportala davanti.",
+     "Incrocia il secondo giro SOPRA il primo, davanti: compare una X al centro.",
+     "Fai il giro del palo e lascia libero il capo; i due capi escono in direzioni OPPOSTE.",
+     "Tira i due capi in direzioni opposte per serrare; i due giri si bloccano."
     ],
-    "tip": "Davanti devi vedere una X."
+    "tip": "Una X al centro, i capi in direzioni opposte.",
+    "m": "Se i due giri si avvolgono in parallelo senza incrociarsi (niente X) e i capi escono dallo stesso lato, non è un nodo parlato ma un avvolgimento che si scioglie sotto carico."
    },
    "reefknot": {
     "n": "Nodo piano",
-    "use": "Unisce due cime o i due capi della stessa cima; serve a legare le matafioni quando si prende un terzarolo. Non affidabile sotto carichi forti.",
+    "use": "Unisce i due capi di cime dello stesso spessore; si usa per prendere le mani di terzaroli e legare una vela raccolta. Poco affidabile con carichi forti.",
     "s": [
-     "Fai un gancio (seno) con il capo della prima cima.",
-     "Passa la seconda cima nel primo gancio.",
-     "Riporta la seconda cima sotto il primo gancio così i ganci si agganciano.",
-     "I due ganci sono bloccati; i capi restano a coppie su ciascun lato.",
-     "Tira i quattro capi per stringere. Deve risultare piatto e simmetrico."
+     "Fai un seno (una U) con una cima.",
+     "Infila la seconda cima nel seno, dal basso (destra sopra sinistra).",
+     "La seconda cima fa un’inversione a U dentro il seno; i due seni si agganciano.",
+     "La seconda cima esce SOPRA il ramo inferiore del primo seno (sinistra sopra destra).",
+     "Serra i quattro capi: ogni capo resta dallo STESSO lato della propria cima; il nodo è piatto e simmetrico."
     ],
-    "tip": "Destra su sinistra, sinistra su destra: due mezzi nodi opposti."
+    "tip": "Destra sopra sinistra, sinistra sopra destra.",
+    "m": "Due mezzi nodi fatti nello stesso verso danno un nodo vedovo: i capi escono da lati opposti, scorre e si scioglie. Nel nodo piano ogni capo resta dallo stesso lato della propria cima."
    },
    "sheetbend": {
     "n": "Nodo di bandiera",
@@ -920,7 +927,8 @@
      "Girala dietro entrambi i rami del seno.",
      "Infilala sotto se stessa e stringi; i due capi devono stare dallo stesso lato."
     ],
-    "tip": "La cima sottile avvolge il seno di quella grossa."
+    "tip": "La cima sottile avvolge il seno di quella grossa.",
+    "m": "Se la cima sottile gira attorno al seno dal lato sbagliato (capi da lati opposti), il nodo di bandiera scorre; i due capi devono stare dallo stesso lato."
    },
    "doublebowline": {
     "n": "Gassa d’amante doppia",
@@ -932,21 +940,41 @@
      "Rimetti il capo nello stesso buco verso il basso.",
      "Stringi: il doppio giro rende l’occhio più robusto."
     ],
-    "tip": "Si fa come una gassa; l’unica differenza è che l’occhio ha due giri."
+    "tip": "Si fa come una gassa; l’unica differenza è che l’occhio ha due giri.",
+    "m": "Con un occhio semplice è una gassa ordinaria; nella gassa doppia l’occhio è fatto di due giri e il capo resta comunque dentro."
    },
    "figure8": {
     "n": "Nodo savoia (a otto)",
-    "use": "Un nodo d’arresto fatto all’estremità di una cima perché non scappi da una puleggia o da un passacavi. Facile da sciogliere.",
+    "use": "Nodo d’arresto fatto in fondo a una cima perché non sfili da una puleggia, un passacavo o un anello; si scioglie facilmente.",
     "s": [
-     "Fai un occhio con il capo della cima.",
-     "Porta il capo dietro la parte fissa.",
-     "Portalo davanti e passalo nell’occhio.",
-     "Deve sembrare un 8; tira il capo nell’occhio.",
-     "Stringi: un nodo a otto che si scioglie facilmente."
+     "Inizia con il corrente un grande anello verso l’alto.",
+     "Riporta l’anello in basso a destra e fai un gancio (un occhio) in fondo.",
+     "Rialza il capo e fai un giro attorno al corrente (due incroci).",
+     "Infila il capo dal basso nel primo occhio (il gancio).",
+     "Serra: i due occhi formano un «8»; il capo e il corrente escono in direzioni opposte."
     ],
-    "tip": "Il nome viene dalla forma: un «8»."
+    "tip": "Una torsione + un gancio = 4 incroci, forma di 8.",
+    "m": "Se il capo non passa nel primo occhio il nodo non si forma e si scioglie. Un vero nodo savoia ha 4 incroci, rigorosamente sopra-sotto."
+   },
+   "cleathitch": {
+    "n": "Volta su galloccia",
+    "m": "Senza il mezzo collo di bloccaggio, o con il capo lasciato SOPRA le diagonali, la cima si allenta con le vibrazioni. Il giro completo e il bloccaggio sono essenziali.",
+    "use": "Fissa una cima a una galloccia in modo rapido e sicuro. Si usa per dare volta alle cime di prua e di poppa alla galloccia del pontile.",
+    "s": [
+     "Fai un giro completo alla base del corno LONTANO.",
+     "Attraversa in diagonale sopra la galloccia verso il corno VICINO e gira alla sua base.",
+     "Torna in diagonale sopra la galloccia, passando SOPRA la prima diagonale: si forma una X.",
+     "Fai ancora un giro sul corno lontano (l’otto è completo).",
+     "Mezzo collo di bloccaggio: infila il capo SOTTO le ultime diagonali, parallelo a esse. Poi serra."
+    ],
+    "tip": "Giro completo, otto, mezzo collo di bloccaggio."
    }
-  }
+  },
+  "basicTitle": "Nodi base",
+  "basicDesc": "Obbligatori — completa questi 5 per sbloccare il livello 3.",
+  "advTitle": "Nodi avanzati",
+  "advDesc": "Facoltativi — non servono per il livello 3.",
+  "advBadge": "Avanzato · facoltativo"
  },
  "l3": {
   "loading": "Preparo il mare…",
@@ -1231,8 +1259,9 @@
    "intro": "La barca è al pontile. Scegli il nodo giusto per ogni cima.",
    "q": [
     "Quale nodo fissa la cima di prua all’anello del pontile senza scorrere ma si scioglie facilmente?",
-    "Quale nodo appende rapidamente un parabordo alla battagliola?",
-    "Quale nodo d’arresto fai in fondo a una cima perché non scappi da un bozzello?"
+    "Quale nodo fissa una cima alla galloccia del pontile in modo rapido e sicuro?",
+    "Quale nodo appende in fretta un parabordo alla battagliola?",
+    "Quale nodo d’arresto fai in fondo a una cima perché non sfili da una puleggia?"
    ]
   },
   "cert": {

@@ -10,6 +10,7 @@ import Lesson from './levels/level1/Lesson';
 import Level2Hub from './levels/level2/Level2Hub';
 import KnotPage from './levels/level2/KnotPage';
 import KnotTest from './levels/level2/KnotTest';
+import KnotReview from './levels/level2/KnotReview';
 import Level3Hub from './levels/level3/Level3Hub';
 import Checklist from './levels/level3/Checklist';
 import SailPage from './levels/level3/SailPage';
@@ -42,6 +43,7 @@ function Screen() {
   if (a === 'l2' && st.unlocked[2]) {
     if (b === 'knot' && c) return <KnotPage key={c} id={c} />;
     if (b === 'test') return <KnotTest />;
+    if (b === 'review') return <KnotReview />;
     return <Level2Hub />;
   }
   if (a === 'l3' && st.unlocked[3]) {

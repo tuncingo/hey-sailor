@@ -68,13 +68,15 @@ export const useStore = create<Persisted & Actions>((set, get) => {
   };
 });
 
+/** the 5 basic knots — required for Level 3 (sheet bend & double bowline are optional) */
+export const BASIC_KNOTS = ['bowline', 'clovehitch', 'reefknot', 'figure8', 'cleathitch'];
 export const LESSON_PASS = 66; // % required to complete a lesson quiz
 export const EXAM_PASS = 70;
 
 export function levelStatus(s: Persisted, lessonCount: number) {
   const lessonsDone = Object.values(s.lessons).filter((v) => v >= LESSON_PASS).length;
   const l1 = s.examPassed;
-  const l2 = s.knots.length >= 6;
+  const l2 = BASIC_KNOTS.every((id) => s.knots.includes(id));
   return {
     lessonsDone, lessonCount,
     unlocked: { 1: true, 2: l1, 3: l1 && l2, 4: l1 && l2 && s.certL3 } as Record<number, boolean>,

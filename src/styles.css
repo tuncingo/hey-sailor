@@ -152,3 +152,13 @@ input[type=range] { width: 100%; accent-color: var(--coral); height: 36px; }
 .goallist { margin: 0 0 14px; padding-left: 20px; } .goallist li { margin-bottom: 4px; }
 @media print { .topbar, .btn, .stack { display: none !important; } .cert .card { box-shadow: none; } }
 .lesson .hudtip { display: none; }
+.pillbtn { border: 2px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.pillbtn.on { border-color: var(--coral); background: #fff1ef; }
+.kstrip.rev { display: flex; overflow-x: auto; gap: 10px; padding-bottom: 6px; scroll-snap-type: x proximity; }
+.kstrip.rev .kfig { flex: 0 0 min(78vw, 270px); scroll-snap-align: start; }
+.app.wide { max-width: 980px; }
+.pillbtn { border: 2px solid var(--line); background: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.pillbtn.on { border-color: var(--coral); background: #fff1ef; }
+.kstrip.rev { display: flex; overflow-x: auto; gap: 10px; padding-bottom: 6px; scroll-snap-type: x proximity; }
+.kstrip.rev .kfig { flex: 0 0 min(78vw, 270px); scroll-snap-align: start; }
+.app.wide { max-width: 980px; }

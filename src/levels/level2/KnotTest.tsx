@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import TopBar from '../../components/TopBar';
 import KnotSvg from './KnotSvg';
-import { KNOTS } from './knots';
+import { ADVANCED, BASIC, KNOTS } from './knots';
 import { go } from '../../router';
 import { useStore } from '../../store';
 import { useTest } from '../../testMode';
@@ -15,7 +15,10 @@ export default function KnotTest() {
   const testOn = useTest((s) => s.on);
   const [round, setRound] = useState(0);
   const [pick, setPick] = useState<string | null>(null);
-  const remaining = KNOTS.filter((k) => !knots.includes(k.id));
+  const [adv, setAdv] = useState(false); // optional advanced knots after the 5 basics
+  const remainingBasic = BASIC.filter((k) => !knots.includes(k.id));
+  const remainingAdv = ADVANCED.filter((k) => !knots.includes(k.id));
+  const remaining = remainingBasic.length ? remainingBasic : adv ? remainingAdv : [];
   // question: a random remaining knot; options: it + 4 others (5 total, shuffled)
   const q = useMemo(() => {
     if (!remaining.length) return null;
@@ -32,6 +35,7 @@ export default function KnotTest() {
         <div className="card" style={{ textAlign: 'center' }}>
           <h2>🎉 {t('l2.test.allDone')}</h2>
           <p>{t('l2.test.unlocked')}</p>
+          {remainingAdv.length > 0 && !adv && <button className="btn secondary block" style={{ marginBottom: 8 }} onClick={() => { setAdv(true); setRound((r) => r + 1); }}>{t('l2.test.tryAdv')}</button>}
           <button className="btn block" onClick={() => go('')}>{t('l2.test.toMap')}</button>
         </div>
       </div>

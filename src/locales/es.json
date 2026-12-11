@@ -36,7 +36,7 @@
   },
   "2": {
    "title": "Nudos marineros",
-   "desc": "6 nudos esenciales con animación 3D"
+   "desc": "5 nudos básicos + nudos avanzados, con animación 3D"
   },
   "3": {
    "title": "Simulador 3D",
@@ -839,12 +839,12 @@
   }
  },
  "l2": {
-  "intro": "6 nudos marineros esenciales. Aprende cada uno paso a paso, gíralo en 3D y reconócelo en el test.",
+  "intro": "Aprende paso a paso los 5 nudos básicos del marinero (as de guía, ballestrinque, nudo llano, nudo de ocho, vuelta a la cornamusa), míralos en 3D y reconócelos en el test. Los 5 nudos básicos son obligatorios para el nivel 3; los avanzados son opcionales.",
   "knots": "Nudos",
-  "progress": "{{n}}/6 nudos hechos",
+  "progress": "{{n}}/5 nudos básicos completados",
   "testCard": {
    "title": "Test de reconocimiento",
-   "desc": "Elige el nudo correcto entre 5 opciones; al acertar queda completado."
+   "desc": "Elige el nudo correcto entre 5 opciones; reconocerlo lo completa."
   },
   "page": {
    "use": "¿Para qué sirve?",
@@ -860,7 +860,10 @@
    "stepOf": "Paso {{n}}/{{total}}",
    "done": "Hecho",
    "tryTest": "Ir al test de reconocimiento",
-   "fin": "Fin"
+   "fin": "Fin",
+   "mistake": "Error frecuente",
+   "loose": "Flojo",
+   "tight": "Apretado"
   },
   "test": {
    "q": "¿Qué nudo es este?",
@@ -868,47 +871,51 @@
    "wrong": "No exactamente. Era: {{name}}. Este nudo volverá a salir.",
    "left": "Quedan: {{n}}",
    "next": "Siguiente",
-   "allDone": "¡Completaste los 6 nudos!",
+   "allDone": "¡Completaste los 5 nudos básicos!",
    "unlocked": "Nivel 3 — Simulador 3D desbloqueado.",
    "toMap": "Volver al mapa",
-   "empty": "Todos los nudos están hechos. Repasa las páginas de nudos para practicar."
+   "empty": "Todos los nudos están hechos. Repasa las páginas de nudos para practicar.",
+   "tryAdv": "Prueba también los nudos avanzados (opcional)"
   },
   "k": {
    "bowline": {
     "n": "As de guía",
-    "use": "Hace un seno fijo que no se corre y se deshace fácilmente aun después de cargarlo. Sirve para sujetar una escota o un cabo a una anilla, cornamusa o poste.",
+    "use": "Hace un seno fijo en el extremo de un cabo, que no se corre y se deshace fácil incluso después de cargarlo. Sirve para amarrar un cabo a una anilla, un noray o un poste.",
     "s": [
-     "Haz un pequeño ojo (el agujero) en el firme, con el chicote encima.",
-     "Pasa el chicote por el ojo de abajo arriba (el conejo sale del agujero).",
-     "Lleva el chicote por detrás del firme (el conejo rodea el árbol).",
-     "Vuelve a pasar el chicote por el mismo agujero hacia abajo (el conejo vuelve a entrar).",
-     "Tira del chicote y del firme a la vez para apretar. Aguanta y se deshace fácil."
+     "Haz un pequeño agujero en el firme: el cabo se cierra pasando POR ENCIMA de su propio firme. Deja el chicote a un lado, lo bastante largo para el seno.",
+     "Pasa el chicote por el agujero hacia arriba, desde ATRÁS (por abajo): el conejo sale de la madriguera.",
+     "Lleva el chicote por DETRÁS del firme y tráelo de vuelta por DELANTE: el conejo rodea el árbol.",
+     "Vuelve a pasar el chicote hacia abajo por el mismo agujero: el conejo vuelve a la madriguera.",
+     "Deja el chicote DENTRO del seno y aprieta tirando del firme. El seno no se corre y se deshace fácil."
     ],
-    "tip": "El conejo sale del agujero, rodea el árbol y vuelve a entrar."
+    "tip": "El conejo sale de la madriguera, rodea el árbol y vuelve a entrar.",
+    "m": "Si el chicote queda FUERA del seno, o entra por el agujero del lado equivocado, no es un as de guía sino un nudo corredizo. Terminado, el chicote debe quedar DENTRO del seno."
    },
    "clovehitch": {
     "n": "Ballestrinque",
-    "use": "Sujeta rápido un cabo a un poste, cornamusa o guardamancebo; fácil de ajustar. Ideal para colgar defensas.",
+    "use": "Sujeta rápido un cabo a un poste, un noray o una barandilla y se ajusta fácil. Ideal para colgar las defensas.",
     "s": [
-     "Pasa el cabo hacia arriba por delante del poste.",
-     "Rodéalo por detrás y tráelo otra vez al frente.",
-     "Cruza la segunda vuelta sobre la primera (aparece una X).",
-     "Pásalo otra vez por detrás y deja el chicote libre.",
-     "Tira de ambos extremos para apretar; las dos vueltas se bloquean."
+     "Pasa el cabo por delante del poste hacia arriba (empieza la primera vuelta).",
+     "Llévalo por detrás del poste y tráelo otra vez al frente.",
+     "Cruza la segunda vuelta POR ENCIMA de la primera, delante: aparece una X en el centro.",
+     "Da la vuelta al poste y deja el chicote libre; los dos extremos salen en sentidos OPUESTOS.",
+     "Tira de los dos extremos en sentidos opuestos para apretar; las dos vueltas se bloquean."
     ],
-    "tip": "Debes ver una X al frente."
+    "tip": "Una X en el centro, los extremos en sentidos opuestos.",
+    "m": "Si las dos vueltas solo se enrollan en paralelo sin cruzarse (sin X) y los extremos salen del mismo lado, no es un ballestrinque sino una vuelta floja que se deshace con carga."
    },
    "reefknot": {
     "n": "Nudo llano",
-    "use": "Une dos cabos o los dos extremos de uno; se usa para atar los rizos al tomar rizos. No es fiable con cargas fuertes.",
+    "use": "Une los dos extremos de cabos del mismo grosor; se usa para tomar rizos y atar una vela arrollada. Poco fiable con carga fuerte.",
     "s": [
-     "Haz un seno (gancho) con el chicote del primer cabo.",
-     "Pasa el segundo cabo por el primer gancho.",
-     "Devuelve el segundo cabo por debajo del primer gancho para que los ganchos se enlacen.",
-     "Los dos ganchos quedan bloqueados; los chicotes quedan en pares a cada lado.",
-     "Tira de los cuatro extremos para apretar. Debe quedar plano y simétrico."
+     "Haz una gaza (una U) con un cabo.",
+     "Mete el segundo cabo en la gaza, por debajo (derecha sobre izquierda).",
+     "El segundo cabo da media vuelta dentro de la gaza; las dos gazas se enlazan.",
+     "El segundo cabo sale POR ENCIMA del brazo inferior de la primera gaza (izquierda sobre derecha).",
+     "Aprieta los cuatro extremos: cada extremo queda del MISMO lado que su cabo; el nudo queda plano y simétrico."
     ],
-    "tip": "Derecha sobre izquierda, izquierda sobre derecha: dos medios nudos opuestos."
+    "tip": "Derecha sobre izquierda, izquierda sobre derecha.",
+    "m": "Dos medios nudos hechos en el mismo sentido dan un nudo de vaca: los extremos salen por lados opuestos, se corre y se deshace. En el nudo llano cada extremo queda del mismo lado que su cabo."
    },
    "sheetbend": {
     "n": "Nudo de escota",
@@ -920,7 +927,8 @@
      "Rodea por detrás los dos ramales del seno.",
      "Mételo bajo sí mismo y aprieta; los dos chicotes deben quedar del mismo lado."
     ],
-    "tip": "El cabo fino abraza el seno del grueso."
+    "tip": "El cabo fino abraza el seno del grueso.",
+    "m": "Si el cabo fino rodea la gaza del lado equivocado (extremos en lados opuestos), el nudo de escota se corre; los dos extremos deben quedar del mismo lado."
    },
    "doublebowline": {
     "n": "As de guía doble",
@@ -932,21 +940,41 @@
      "Vuelve a pasar el chicote por el mismo agujero hacia abajo.",
      "Aprieta: la doble vuelta hace el seno más resistente."
     ],
-    "tip": "Se hace como un as de guía; la única diferencia es que el seno lleva dos vueltas."
+    "tip": "Se hace como un as de guía; la única diferencia es que el seno lleva dos vueltas.",
+    "m": "Con un seno simple es un as de guía normal; en el as de guía doble el seno son dos vueltas y el chicote sigue quedando dentro."
    },
    "figure8": {
     "n": "Nudo de ocho",
-    "use": "Un nudo de tope hecho en el extremo del cabo para que no se escape por un motón o guía. Fácil de deshacer.",
+    "use": "Nudo de tope en el extremo de un cabo para que no se escape por un motón, una guía o una anilla; se deshace fácil.",
     "s": [
-     "Haz un lazo con el chicote del cabo.",
-     "Lleva el chicote por detrás del firme.",
-     "Tráelo al frente y pásalo por el lazo.",
-     "Debe parecer un 8; tira del chicote por el lazo.",
-     "Aprieta: un nudo de ocho que se deshace fácilmente."
+     "Empieza con el firme un gran seno hacia arriba.",
+     "Baja el seno por la derecha y haz un gancho (un ojo) abajo.",
+     "Sube el chicote y da una vuelta alrededor del firme (dos cruces).",
+     "Pasa el chicote por debajo por el primer ojo (el gancho).",
+     "Aprieta: los dos ojos forman un «8»; el chicote y el firme salen en sentidos opuestos."
     ],
-    "tip": "Su nombre viene de su forma: un «8»."
+    "tip": "Una torsión + un gancho = 4 cruces, forma de 8.",
+    "m": "Si el chicote no pasa por el primer ojo, el nudo no se forma y se deshace. Un nudo de ocho verdadero tiene 4 cruces, estrictamente encima-debajo."
+   },
+   "cleathitch": {
+    "n": "Vuelta a la cornamusa",
+    "m": "Sin la vuelta de seguridad, o con el chicote dejado ENCIMA de las diagonales, el cabo se afloja con las vibraciones. La vuelta completa y la de seguridad son imprescindibles.",
+    "use": "Amarra un cabo a una cornamusa de forma rápida y segura. Se usa para amarrar los cabos de proa y de popa a la cornamusa del pantalán.",
+    "s": [
+     "Da una vuelta completa a la base del cuerno LEJANO.",
+     "Cruza en diagonal sobre la cornamusa hasta el cuerno CERCANO y rodea su base.",
+     "Vuelve en diagonal sobre la cornamusa, pasando POR ENCIMA de la primera diagonal: se forma una X.",
+     "Rodea otra vez el cuerno lejano (el ocho está completo).",
+     "Vuelta de seguridad: mete el chicote POR DEBAJO de las últimas diagonales, paralelo a ellas. Luego aprieta."
+    ],
+    "tip": "Vuelta completa, ocho, vuelta de seguridad."
    }
-  }
+  },
+  "basicTitle": "Nudos básicos",
+  "basicDesc": "Obligatorios — completa estos 5 para desbloquear el nivel 3.",
+  "advTitle": "Nudos avanzados",
+  "advDesc": "Opcionales — no hacen falta para el nivel 3.",
+  "advBadge": "Avanzado · opcional"
  },
  "l3": {
   "loading": "Preparando el mar…",
@@ -1231,8 +1259,9 @@
    "intro": "El barco está en el pantalán. Elige el nudo correcto para cada cabo.",
    "q": [
     "¿Qué nudo sujeta el cabo de proa a la anilla del pantalán sin correrse pero se deshace fácil?",
-    "¿Qué nudo cuelga rápido una defensa del guardamancebo?",
-    "¿Qué nudo de tope haces en el chicote para que no se escape por un motón?"
+    "¿Qué nudo amarra un cabo a la cornamusa del pantalán de forma rápida y segura?",
+    "¿Qué nudo cuelga rápido una defensa de la barandilla?",
+    "¿Qué nudo de tope haces en el extremo de un cabo para que no se escape por un motón?"
    ]
   },
   "cert": {

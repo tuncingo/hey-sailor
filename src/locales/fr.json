@@ -36,7 +36,7 @@
   },
   "2": {
    "title": "Nœuds de marin",
-   "desc": "6 nœuds essentiels en animation 3D"
+   "desc": "5 nœuds de base + nœuds avancés, en animation 3D"
   },
   "3": {
    "title": "Simulateur 3D",
@@ -839,12 +839,12 @@
   }
  },
  "l2": {
-  "intro": "6 nœuds de marin essentiels. Apprends-les pas à pas, fais-les tourner en 3D, puis reconnais-les au test.",
+  "intro": "Apprends pas à pas les 5 nœuds de base du marin (nœud de chaise, cabestan, nœud plat, nœud de huit, amarrage sur taquet), tourne-les en 3D, puis reconnais-les au test. Les 5 nœuds de base sont obligatoires pour le niveau 3 ; les nœuds avancés sont facultatifs.",
   "knots": "Nœuds",
-  "progress": "{{n}}/6 nœuds faits",
+  "progress": "{{n}}/5 nœuds de base réussis",
   "testCard": {
    "title": "Test de reconnaissance",
-   "desc": "Choisis le bon nœud parmi 5 options ; une bonne réponse valide le nœud."
+   "desc": "Choisis le bon nœud parmi 5 propositions ; le reconnaître le valide."
   },
   "page": {
    "use": "À quoi ça sert ?",
@@ -860,7 +860,10 @@
    "stepOf": "Étape {{n}}/{{total}}",
    "done": "Fait",
    "tryTest": "Passer au test de reconnaissance",
-   "fin": "Fini"
+   "fin": "Fini",
+   "mistake": "Erreur fréquente",
+   "loose": "Lâche",
+   "tight": "Serré"
   },
   "test": {
    "q": "Quel est ce nœud ?",
@@ -868,47 +871,51 @@
    "wrong": "Pas tout à fait. C’était : {{name}}. Ce nœud reviendra.",
    "left": "Restants : {{n}}",
    "next": "Suivant",
-   "allDone": "Tu as validé les 6 nœuds !",
+   "allDone": "Tu as terminé les 5 nœuds de base !",
    "unlocked": "Niveau 3 — Simulateur 3D débloqué.",
    "toMap": "Retour à la carte",
-   "empty": "Tous les nœuds sont faits. Revois les pages de nœuds pour t’entraîner."
+   "empty": "Tous les nœuds sont faits. Revois les pages de nœuds pour t’entraîner.",
+   "tryAdv": "Essaie aussi les nœuds avancés (facultatif)"
   },
   "k": {
    "bowline": {
     "n": "Nœud de chaise",
-    "use": "Fait une boucle fixe qui ne glisse pas et se défait facilement même après avoir été sous charge. Sert à fixer une écoute ou un bout à un anneau, un taquet ou un poteau.",
+    "use": "Fait une boucle fixe au bout d’un cordage, qui ne glisse pas et se défait facilement même après une charge. Sert à fixer une amarre à un anneau, une bitte ou un poteau.",
     "s": [
-     "Fais une petite boucle (le trou) dans le brin dormant, le bout au-dessus.",
-     "Passe le bout dans la boucle par en dessous (le lapin sort du trou).",
-     "Passe le bout derrière le brin dormant (le lapin fait le tour de l’arbre).",
-     "Repasse le bout dans le même trou vers le bas (le lapin rentre dans le trou).",
-     "Tire le bout et le brin dormant ensemble pour serrer. Ça tient, mais ça se défait facilement."
+     "Fais un petit trou dans le dormant : le cordage se referme en passant PAR-DESSUS son propre dormant. Laisse le bout sur le côté, assez long pour la boucle.",
+     "Passe le bout dans le trou en montant, PAR-DERRIÈRE (par en dessous) : le lapin sort du terrier.",
+     "Fais passer le bout DERRIÈRE le dormant, puis ramène-le DEVANT : le lapin tourne autour de l’arbre.",
+     "Repasse le bout dans le même trou, vers le bas : le lapin rentre dans son terrier.",
+     "Laisse le bout À L’INTÉRIEUR de la boucle et serre en tirant le dormant. La boucle ne glisse pas et se défait facilement."
     ],
-    "tip": "Le lapin sort du trou, fait le tour de l’arbre et rentre dans le trou."
+    "tip": "Le lapin sort du terrier, tourne autour de l’arbre et rentre dans le terrier.",
+    "m": "Si le bout reste À L’EXTÉRIEUR de la boucle, ou entre dans le trou du mauvais côté, ce n’est pas un nœud de chaise mais un nœud coulant. Une fois fini, le bout doit être DANS la boucle."
    },
    "clovehitch": {
     "n": "Nœud de cabestan",
-    "use": "Fixe rapidement un bout à un poteau, un taquet ou une filière ; facile à régler. Idéal pour suspendre les défenses.",
+    "use": "Fixe vite un cordage à un poteau, une bitte ou un balcon, et se règle facilement. Idéal pour suspendre les pare-battage.",
     "s": [
-     "Passe le bout vers le haut devant le poteau.",
-     "Fais le tour par derrière et ramène-le devant.",
-     "Croise le second tour par-dessus le premier (un X apparaît).",
-     "Repasse derrière une fois de plus et laisse le bout libre.",
-     "Tire les deux bouts pour serrer ; les deux tours se bloquent."
+     "Passe le cordage devant le poteau en montant (début du premier tour).",
+     "Fais-le passer derrière le poteau et ramène-le devant.",
+     "Croise le second tour PAR-DESSUS le premier, devant : un X apparaît au milieu.",
+     "Fais le tour du poteau et laisse le bout libre ; les deux bouts partent en sens OPPOSÉS.",
+     "Tire les deux bouts en sens opposés pour serrer ; les deux tours se bloquent."
     ],
-    "tip": "Tu dois voir un X sur le devant."
+    "tip": "Un X au milieu, les bouts en sens opposés.",
+    "m": "Si les deux tours s’enroulent en parallèle sans se croiser (pas de X) et que les bouts partent du même côté, ce n’est pas un cabestan mais un enroulement qui se défait sous charge."
    },
    "reefknot": {
     "n": "Nœud plat",
-    "use": "Relie deux bouts ou les deux extrémités d’un même bout ; sert à nouer les garcettes de ris. Peu fiable sous forte charge.",
+    "use": "Joint les deux bouts de cordages de même grosseur ; sert pour prendre un ris et ficeler une voile ferlée. Peu fiable sous forte charge.",
     "s": [
-     "Fais un crochet (une boucle) avec le bout du premier cordage.",
-     "Passe le second cordage dans le premier crochet.",
-     "Ramène le second cordage sous le premier crochet pour que les crochets s’enlacent.",
-     "Les deux crochets sont verrouillés ; les bouts restent par paires de chaque côté.",
-     "Tire les quatre bouts pour serrer. Le nœud doit être plat et symétrique."
+     "Fais une boucle (un U) avec un cordage.",
+     "Passe le second cordage dans cette boucle, par en dessous (droite sur gauche).",
+     "Le second cordage fait demi-tour dans la boucle ; les deux boucles s’enlacent.",
+     "Le second cordage ressort PAR-DESSUS le bras inférieur de la première boucle (gauche sur droite).",
+     "Serre les quatre bouts : chaque bout reste du MÊME côté que son propre cordage ; le nœud est plat et symétrique."
     ],
-    "tip": "Droite sur gauche, gauche sur droite : deux demi-nœuds inversés."
+    "tip": "Droite sur gauche, gauche sur droite.",
+    "m": "Deux demi-nœuds faits dans le même sens donnent un nœud de vache : les bouts sortent de côtés opposés, il glisse et se défait. Dans le nœud plat chaque bout reste du même côté que son cordage."
    },
    "sheetbend": {
     "n": "Nœud d’écoute",
@@ -920,7 +927,8 @@
      "Fais-le passer derrière les deux brins du crochet.",
      "Glisse-le sous lui-même et serre ; les deux bouts doivent être du même côté."
     ],
-    "tip": "Le cordage fin enveloppe le crochet du gros."
+    "tip": "Le cordage fin enveloppe le crochet du gros.",
+    "m": "Si le cordage fin entoure la boucle du mauvais côté (bouts de côtés opposés), le nœud d’écoute glisse ; les deux bouts doivent être du même côté."
    },
    "doublebowline": {
     "n": "Nœud de chaise double",
@@ -932,21 +940,41 @@
      "Repasse le bout dans le même trou vers le bas.",
      "Serre : le double tour rend l’œil plus solide."
     ],
-    "tip": "Se fait comme un nœud de chaise ; seule différence : l’œil est enroulé deux fois."
+    "tip": "Se fait comme un nœud de chaise ; seule différence : l’œil est enroulé deux fois.",
+    "m": "Avec une boucle simple, c’est un nœud de chaise ordinaire ; dans le nœud de chaise double la boucle fait deux tours et le bout reste dedans."
    },
    "figure8": {
     "n": "Nœud de huit",
-    "use": "Un nœud d’arrêt fait au bout d’un cordage pour qu’il ne file pas dans une poulie ou un chaumard. Facile à défaire.",
+    "use": "Nœud d’arrêt fait au bout d’un cordage pour qu’il ne file pas à travers un réa, un chaumard ou un anneau ; il se défait facilement.",
     "s": [
-     "Fais une boucle avec le bout du cordage.",
-     "Passe le bout derrière le brin dormant.",
-     "Ramène-le devant et passe-le dans la boucle.",
-     "Il doit ressembler à un 8 ; tire le bout dans la boucle.",
-     "Serre : un nœud de huit qui se défait facilement."
+     "Commence une grande boucle vers le haut avec le dormant.",
+     "Ramène la boucle vers le bas, à droite, et fais un crochet (un œil) en bas.",
+     "Remonte le bout et fais un tour autour du dormant (deux croisements).",
+     "Passe le bout par en dessous dans le premier œil (le crochet).",
+     "Serre : les deux yeux forment un « 8 » ; le bout et le dormant sortent en sens opposés."
     ],
-    "tip": "Son nom vient de sa forme : un « 8 »."
+    "tip": "Une torsion + un crochet = 4 croisements, forme de 8.",
+    "m": "Si le bout ne passe pas dans le premier œil, le nœud ne se forme pas et se défait. Un vrai nœud de huit a 4 croisements, strictement dessus-dessous."
+   },
+   "cleathitch": {
+    "n": "Amarrage sur taquet",
+    "m": "Sans demi-clef d’arrêt, ou avec le bout laissé PAR-DESSUS les diagonales, le cordage se desserre avec les vibrations. Le tour complet et la demi-clef d’arrêt sont indispensables.",
+    "use": "Tient un cordage sur un taquet, vite et sûrement. Sert à amarrer les aussières d’avant et d’arrière sur le taquet du ponton.",
+    "s": [
+     "Fais un tour complet à la base de la corne ÉLOIGNÉE.",
+     "Traverse en diagonale par-dessus le taquet vers la corne PROCHE et passe à sa base.",
+     "Reviens en diagonale par-dessus le taquet, PAR-DESSUS la première diagonale : un X se forme.",
+     "Fais encore un tour autour de la corne éloignée (le huit est terminé).",
+     "Demi-clef d’arrêt : glisse le bout SOUS les dernières diagonales, parallèle à elles. Puis serre."
+    ],
+    "tip": "Tour complet, huit, demi-clef d’arrêt."
    }
-  }
+  },
+  "basicTitle": "Nœuds de base",
+  "basicDesc": "Obligatoire — termine ces 5 nœuds pour débloquer le niveau 3.",
+  "advTitle": "Nœuds avancés",
+  "advDesc": "Facultatif — pas nécessaire pour le niveau 3.",
+  "advBadge": "Avancé · facultatif"
  },
  "l3": {
   "loading": "Préparation de la mer…",
@@ -1231,8 +1259,9 @@
    "intro": "Le bateau est au ponton. Choisis le bon nœud pour chaque amarre.",
    "q": [
     "Quel nœud fixe l’amarre d’étrave à l’anneau du ponton sans glisser, mais se défait facilement ?",
-    "Quel nœud accroche rapidement une défense à la filière ?",
-    "Quel nœud d’arrêt fais-tu au bout d’un cordage pour qu’il ne file pas dans une poulie ?"
+    "Quel nœud tient une amarre sur le taquet du ponton, vite et sûrement ?",
+    "Quel nœud suspend vite un pare-battage au balcon ?",
+    "Quel nœud d’arrêt fais-tu au bout d’un cordage pour qu’il ne file pas à travers un réa ?"
    ]
   },
   "cert": {

@@ -33,9 +33,9 @@ function Rope({ rope, frac }: { rope: BuiltRope; frac: number }) {
 }
 
 /** p in 0..4: p=n shows the state after step n; in between it interpolates */
-function Knot({ id, p }: { id: string; p: number }) {
-  const k = useMemo(() => buildKnot(knotById(id)), [id]);
-  const post = k.def.post;
+function Knot({ id, p, tight }: { id: string; p: number; tight: boolean }) {
+  const k = useMemo(() => buildKnot(knotById(id), tight), [id, tight]);
+  const post = k.def.post, cleat = k.def.cleat;
   const sc = k.def.scale ?? 1;
   const i = Math.min(3, Math.floor(p)), t = ease(Math.min(1, p - i));
   const frac = (r: BuiltRope) => p >= 4 ? 1 : r.fracs[i] + (r.fracs[i + 1] - r.fracs[i]) * t;
@@ -47,13 +47,20 @@ function Knot({ id, p }: { id: string; p: number }) {
           <meshStandardMaterial color="#b88c5a" roughness={0.8} />
         </mesh>
       )}
-      {k.ropes.map((r, ri) => <Rope key={ri} rope={r} frac={frac(r)} />)}
+      {cleat && (
+        <group>
+          <mesh position={[0, 0, -0.1]}><boxGeometry args={[cleat.len * sc * 2, cleat.w * sc * 2, 0.5]} /><meshStandardMaterial color="#aab7c3" roughness={0.5} metalness={0.2} /></mesh>
+          {[-1, 1].map((d) => <mesh key={d} position={[d * cleat.len * sc, 0, 0.0]}><boxGeometry args={[cleat.w * sc * 2.6, cleat.w * sc * 3.8, 0.7]} /><meshStandardMaterial color="#98a7b5" roughness={0.5} metalness={0.2} /></mesh>)}
+          <mesh position={[0, 0, -0.62]}><boxGeometry args={[cleat.len * sc * 2 + 4, 4.4, 0.2]} /><meshStandardMaterial color="#8a6f4e" roughness={0.9} /></mesh>
+        </group>
+      )}
+      {k.ropes.map((r, ri) => <Rope key={ri + (tight ? 't' : 'l')} rope={r} frac={frac(r)} />)}
     </group>
   );
 }
 
-export default function Knot3D({ id, step, playing, onStep, onEnd }: {
-  id: string; step: number; playing: boolean; onStep: (n: number) => void; onEnd: () => void;
+export default function Knot3D({ id, step, playing, onStep, onEnd, tight = false }: {
+  id: string; step: number; playing: boolean; onStep: (n: number) => void; onEnd: () => void; tight?: boolean;
 }) {
   const k = useMemo(() => buildKnot(knotById(id)), [id]);
   const [x0, y0, x1, y1] = k.def.view;
@@ -68,15 +75,15 @@ export default function Knot3D({ id, step, playing, onStep, onEnd }: {
       <directionalLight position={[5, 8, 10]} intensity={1.4} />
       <directionalLight position={[-6, -4, -5]} intensity={0.5} />
       <group position={[-cx, -cy, 0]}>
-        <Player id={id} target={target} playing={playing} onStep={onStep} onEnd={onEnd} />
+        <Player id={id} target={target} playing={playing} onStep={onStep} onEnd={onEnd} tight={tight} />
       </group>
       <OrbitControls enablePan={false} minDistance={4} maxDistance={w * 2} makeDefault />
     </Canvas>
   );
 }
 
-function Player({ id, target, playing, onStep, onEnd }: {
-  id: string; target: React.MutableRefObject<number>; playing: boolean; onStep: (n: number) => void; onEnd: () => void;
+function Player({ id, target, playing, onStep, onEnd, tight }: {
+  id: string; target: React.MutableRefObject<number>; playing: boolean; onStep: (n: number) => void; onEnd: () => void; tight: boolean;
 }) {
   const [p, setP] = useState(target.current);
   const pr = useRef(target.current);
@@ -97,5 +104,5 @@ function Player({ id, target, playing, onStep, onEnd }: {
     const n = Math.round(np);
     if (n !== last.current) { last.current = n; onStep(n); }
   });
-  return <Knot id={id} p={p} />;
+  return <Knot id={id} p={p} tight={tight} />;
 }

@@ -1,36 +1,188 @@
 import { CatmullRomCurve3, Vector3 } from 'three';
 
-// One data source for BOTH the thin-line SVG step images and the 3D tube viewer.
-// Waypoints are [x, y, z]; z is in "levels" (1 level = LV units) unless `raw` is true.
+// ONE data source for the thin-line SVG step images, the 3D tube viewer AND the automatic checker
+// (scripts/check-knots.mjs). Waypoints are [x, y, z]; z is in "levels" (1 level = LV units) unless `raw`.
+// Over/under is nothing but z: a strand with the larger z passes OVER. The expected over/under order is written
+// down by hand in `spec.cross` and the checker proves the geometry really produces exactly that order.
 export type P3 = [number, number, number];
 export const LV = 0.36; // z distance per level
 export const ROPE_R = 0.15; // rope radius (3D) — SVG width is derived from it
 
 export interface RopeDef { pts: P3[]; fill: string; color: string }
+export interface KnotSpec {
+  /** per rope: O/U letters for every crossing met walking along the rope from its first point (O = this rope passes over) */
+  cross: string[];
+  /** plain-language structure (shown on the review page, checked by the script where marked ✔ in the script) */
+  rules: string[];
+}
 export interface KnotDef {
   id: string;
+  /** advanced knots are optional (Level 3 needs only the 5 basic ones) */
+  advanced?: boolean;
   ropes: RopeDef[];
   raw?: boolean;
   /** scales x/y of the whole knot (rope stays the same thickness) */
   scale?: number;
   post?: { r: number; y0: number; y1: number };
-  /** marks[s][r] = waypoint index where rope r ends after step s (s=0..4; last = whole rope). -1 = hidden. */
+  /** a cleat seen from above: bar along x from -len to +len, half width w; horns are the two ends */
+  cleat?: { len: number; w: number };
+  /** marks[s][r] = waypoint index where rope r ends after step s (s=0..4; last = whole rope). -1 = whole, -2 = hidden. */
   marks: number[][];
   view: [number, number, number, number]; // xmin, ymin, xmax, ymax
+  spec?: KnotSpec;
+  /** named sections of each rope → index of their last waypoint (used by the checker) */
+  sections?: Record<string, number>[];
+  /** "tight" state: x/y of every waypoint is multiplied by fx/fy (z unchanged) — crossings must not change */
+  tight?: { fx: number; fy: number };
 }
 
 const WHITE = '#ffffff', LBLUE = '#cfe3f5', CORAL = '#ff6b5b', NAVY = '#1b6ca8', SAND = '#f1e3cf', BROWN = '#c49a6c';
 
-// ───────────────────────── Bowline ─────────────────────────
-const bowlineEye: P3[] = [[1.2, -2.0, 1], [-0.5, -2.4, 1], [-2.5, -2.5, 1], [-4.4, -1.9, 1], [-5.2, -0.3, 1], [-4.5, 1.3, 1], [-3.0, 1.7, 1], [-1.8, 1.0, 1], [-1.1, 0.55, 0.6]];
+/** concatenates named sections; `idx[name]` = index of the last point of that section */
+function seq(parts: [string, P3[]][]) {
+  const pts: P3[] = [];
+  const idx: Record<string, number> = {};
+  for (const [name, p] of parts) { pts.push(...p); idx[name] = pts.length - 1; }
+  return { pts, idx };
+}
+/** steps[s][rope] = section name | '' (hidden) | '*' (whole rope) */
+function marksOf(idxs: Record<string, number>[], steps: string[][]): number[][] {
+  return steps.map((row) => row.map((nm, r) => (nm === '' ? -2 : nm === '*' ? -1 : idxs[r][nm])));
+}
+const deg = (a: number) => (a * Math.PI) / 180;
+
+// ───────────────────────── 1. Bowline (İzbarço) ─────────────────────────
+// Layout: standing part S comes from the right along y=0 (z 0). It curls into the "hole" (left edge, top edge, then
+// the right edge DESCENDS OVER S), continues as the big eye (below-left) and comes back as the working end:
+//   rises from BEHIND, under S, up through the hole · out over the hole's right edge · behind S · round and back in
+//   FRONT of S · over the right edge again · down through the hole (under S) · tail runs left INSIDE the eye.
+function bowlineDef(): KnotDef {
+  const s = seq([
+    ['S', [[7.0, 0, 0], [5.6, 0, 0], [4.8, 0, 0], [3.9, 0, 0], [3.3, 0, 0], [2.5, 0, 0], [1.5, 0, 0], [0.9, 0, 0], [0.2, 0, 0], [-0.5, 0, 0]]],
+    ['hole', [[-1.0, 0.5, 0], [-1.05, 1.1, 0], [-0.6, 1.5, 0], [0.4, 1.65, 0], [1.6, 1.65, 0], [2.3, 1.45, 0.3], [2.5, 1.2, 0.2], [2.5, 0.7, 0.3], [2.5, 0.0, 2.0], [2.45, -0.6, 1.4]]],
+    ['eye', [[2.2, -1.3, 0], [1.5, -2.3, 0], [0.0, -3.0, 0], [-1.7, -2.9, 0], [-3.0, -2.1, 0], [-3.5, -0.9, 0], [-3.0, 0.0, -0.6], [-2.2, -0.3, -1.6], [-1.4, -0.3, -1.6], [-0.5, -0.3, -1.6]]],
+    ['up', [[0.2, -0.3, -1.6], [0.2, 0.0, -1.6], [0.25, 0.4, -0.5], [0.5, 0.75, 0.9], [1.0, 1.15, 2.0]]],
+    ['round', [[1.9, 1.2, 2.0], [2.5, 1.2, 2.0], [3.1, 1.15, 2.0], [3.6, 0.95, 1.4], [3.9, 0.6, 0], [3.9, 0.0, -1.6], [3.85, -0.5, -1.6], [3.6, -0.85, -0.4], [3.35, -0.5, 1.4], [3.3, 0.0, 2.0], [3.25, 0.4, 2.0], [2.9, 0.7, 2.0], [2.5, 0.7, 2.0], [1.8, 0.7, 2.0]]],
+    ['down', [[1.1, 0.55, 1.4], [0.9, 0.3, 0], [0.9, 0.0, -1.6], [0.9, -0.35, -1.6]]],
+    ['end', [[0.6, -0.8, -1.6], [-0.5, -0.95, -1.6], [-1.4, -1.0, -1.6], [-2.2, -1.05, -1.6]]],
+  ]);
+  return {
+    id: 'bowline', scale: 1.4, view: [-6.8, -5.6, 10.6, 3.8],
+    ropes: [{ pts: s.pts, fill: WHITE, color: CORAL }],
+    sections: [s.idx], marks: marksOf([s.idx], [['eye'], ['up'], ['round'], ['down'], ['*']]),
+    tight: { fx: 0.7, fy: 0.7 },
+    spec: {
+      cross: ['OUUOOUUOUOUOOU'],
+      rules: ['Küçük delik (eye) kapanırken ip, uzun ucun (standing part) ÜSTÜNDEN iner.', 'Uç, delikten ARKADAN (aşağıdan) yukarı girer; standing part’ın ARKASINDAN dolaşır, ÖNÜNDEN geri gelir ve aynı delikten aşağı iner.', 'Bitmiş halde uç, ilmiğin (eye) İÇİNDE kalır ve ilmik ipine paralel durur.'],
+    },
+  };
+}
+
+// ───────────────────────── 2. Clove hitch (Kazık bağı) ─────────────────────────
+// Pole along y (radius .62). phi: 0 = towards the viewer, 90 = right, 180 = behind, 270 = left.
+// 1½ turns: F1 (front, climbing "/") · behind · F2 (front, descending "\\") crossing OVER F1 → X in the middle.
+// The standing part leaves to the LEFT, the working end to the RIGHT (opposite directions).
+function cloveDef(): KnotDef {
+  const w = (phi: number, y: number, r: number): P3 => [r * Math.sin(deg(phi)), y, r * Math.cos(deg(phi))];
+  const r1 = 0.84, r2 = 1.2;
+  const s = seq([
+    ['S', [[-5.2, -1.15, 0.2], [-3.2, -1.1, 0.2], [-1.7, -1.05, 0.35]]],
+    ['F1', [w(270, -1.0, r1), w(315, -0.55, r1), w(360, 0, r1), w(405, 0.55, r1), w(450, 1.0, r1)]],
+    ['back', [w(495, 1.2, 1.0), w(540, 1.3, 1.02), w(585, 1.2, 1.1), w(630, 1.0, r2)]],
+    ['F2a', [w(675, 0.55, r2), w(720, 0, r2)]],
+    ['F2', [w(765, -0.55, r2), w(810, -1.0, r2)]],
+    ['tail', [[1.8, -1.1, 0.35], [3.3, -1.15, 0.2], [5.2, -1.2, 0.2]]],
+  ]);
+  return {
+    id: 'clovehitch', raw: true, view: [-5.4, -3.2, 5.4, 3.2], post: { r: 0.62, y0: -3.2, y1: 3.2 },
+    ropes: [{ pts: s.pts, fill: SAND, color: BROWN }],
+    sections: [s.idx], marks: marksOf([s.idx], [['F1'], ['back'], ['F2a'], ['F2'], ['*']]),
+    tight: { fx: 1, fy: 0.62 },
+    spec: {
+      cross: ['UO'],
+      rules: ['Direğin etrafında iki tur; ikinci tur önde birincinin ÜSTÜNDEN çaprazlanır → ortada belirgin X.', 'Standing part bir yana, çalışan uç ZIT yana çıkar (iki uç ters yönde).'],
+    },
+  };
+}
+
+// ───────────────────────── 3. Reef / square knot (Camadan bağı) ─────────────────────────
+// Two interlocked bights. Rope A comes from the left, turns back on itself (U) and goes back left; B is its mirror image
+// (x → −x, z → 2−z). Top crossing: A OVER B · bottom crossing: B OVER A  ("right over left, then left over right").
+function reefDef(): KnotDef {
+  const A = seq([
+    ['legU', [[-5.6, 1.0, 1], [-3.4, 1.0, 1], [-1.4, 1.0, 1]]],
+    ['topX', [[-0.5, 0.82, 2], [0.2, 0.45, 2], [0.58, 0.13, 1]]],
+    ['tip', [[0.66, 0, 1]]],
+    ['botX', [[0.58, -0.13, 1], [0.2, -0.45, 0], [-0.5, -0.82, 0], [-1.4, -1.0, 1]]],
+    ['legL', [[-3.4, -1.0, 1], [-5.6, -1.0, 1]]],
+  ]);
+  const B: P3[] = A.pts.map(([x, y, z]) => [-x, y, 2 - z]);
+  return {
+    id: 'reefknot', scale: 1.3, view: [-7.6, -2.4, 7.6, 2.4],
+    ropes: [{ pts: A.pts, fill: WHITE, color: CORAL }, { pts: B, fill: LBLUE, color: NAVY }],
+    sections: [A.idx, A.idx], marks: marksOf([A.idx, A.idx], [['*', ''], ['*', 'topX'], ['*', 'tip'], ['*', 'botX'], ['*', '*']]),
+    tight: { fx: 0.7, fy: 0.7 },
+    spec: {
+      cross: ['OU', 'UO'],
+      rules: ['İç içe geçmiş iki kanca (U): her ip kendi tarafına geri döner.', 'Üst çaprazda kırmızı mavinin ÜSTÜNDE, alt çaprazda mavi kırmızının ÜSTÜNDE (sağ sol üstüne, sonra sol sağ üstüne).', 'Her uç kendi ipinin standing part’ı ile AYNI tarafa çıkar — simetrik (granny knot’ta uçlar çapraz taraflarda kalır, kayar).'],
+    },
+  };
+}
+
+// ───────────────────────── 4. Figure-eight stopper (Kropi / Sekiz bağı) ─────────────────────────
+// A 4-crossing ALTERNATING diagram (twist with 2 crossings + clasp with 2 crossings) of the figure-eight knot 4₁,
+// cut open: standing part S leaves at the bottom-left, working end E at the bottom-right.
+function figure8Def(): KnotDef {
+  const s = seq([
+    ['S', [[-2.1, -4.7, 1], [-2.1, -3.2, 1], [-2.1, -1.9, 1]]],
+    ['aUp', [[-2.1, -1.2, 1], [-1.5, -0.55, 0], [-0.9, 0, 1], [-1.5, 0.55, 2], [-2.1, 1.2, 1], [-2.1, 2.2, 1]]],
+    ['aArc', [[-1.6, 2.9, 1], [-0.4, 3.25, 1], [0.9, 3.2, 1], [1.9, 2.8, 1], [2.6, 2.1, 1], [2.6, 1.4, 1]]],
+    ['Tdown', [[2.6, 0.5, 1], [2.53, -0.12, 1], [2.1, -0.32, 0], [1.5, -0.4, 1], [0.9, -0.32, 2], [0.47, -0.12, 1], [0.4, 0.5, 1], [0.4, 1.4, 1]]],
+    ['bArc', [[0.3, 2.15, 1], [-0.15, 2.4, 1], [-0.7, 2.3, 1], [-0.9, 1.9, 1]]],
+    ['bDown', [[-0.9, 1.2, 1], [-1.5, 0.55, 0], [-2.1, 0, 1], [-1.5, -0.55, 2], [-0.9, -1.2, 1], [-0.9, -2.0, 1]]],
+    ['Bhook', [[-0.5, -2.45, 1], [0.3, -2.45, 1], [0.9, -2.0, 1], [0.9, -1.0, 1], [0.9, -0.3, 0], [0.95, 0.1, 1], [1.15, 0.33, 1], [1.5, 0.4, 1], [1.9, 0.33, 1], [2.1, 0.1, 1], [2.1, -0.3, 2], [2.1, -1.0, 1], [2.1, -2.6, 1]]],
+    ['E', [[2.1, -3.4, 1], [2.1, -4.7, 1]]],
+  ]);
+  return {
+    id: 'figure8', scale: 1.25, view: [-6.0, -6.4, 6.0, 4.7],
+    ropes: [{ pts: s.pts, fill: WHITE, color: CORAL }],
+    sections: [s.idx], marks: marksOf([s.idx], [['aArc'], ['Tdown'], ['bDown'], ['Bhook'], ['*']]),
+    tight: { fx: 0.74, fy: 0.78 },
+    spec: {
+      cross: ['UOUOUOUO'],
+      rules: ['4 çapraz, kesin sırayla üst-alt-üst-alt (sekiz düğümü 4₁; kontrol programı Alexander polinomunu t²−3t+1 olarak doğrular).', 'Bir burgu (2 çapraz) + bir kenet (2 çapraz) → iki göz “8” biçimini verir.', 'Standing part ve çalışan uç düğümün zıt taraflarından çıkar.'],
+    },
+  };
+}
+
+// ───────────────────────── 5. Cleat hitch (Koç boynuzuna volta) ─────────────────────────
+// Top view of a cleat: bar along x, far horn on the RIGHT, near horn on the LEFT. The load line arrives from lower-left.
+// W1 full turn round the far horn · D1 diagonal over the bar to the near horn · W2 round the near horn ·
+// D2 diagonal back (crosses D1 → X) · W3 round the far horn again · tail tucked UNDER both diagonals (locking hitch).
+function cleatDef(): KnotDef {
+  const s = seq([
+    ['L', [[-8, -3.0, 0], [-5, -2.0, 0], [-2.6, -1.5, 0], [0, -1.35, 0], [1.8, -1.15, 0]]],
+    ['W1', [[2.6, -0.95, -0.6], [3.3, -0.65, -0.6], [3.55, 0, -0.6], [3.3, 0.65, -0.6], [2.6, 1.0, -0.6]]],
+    ['D1', [[1.7, 0.85, 1.6], [0.9, 0.5, 2.2], [0, 0, 2.2], [-0.9, -0.5, 2.2], [-1.7, -0.85, 1.6]]],
+    ['W2', [[-2.6, -1.0, -0.6], [-3.3, -0.65, -0.6], [-3.55, 0, -0.6], [-3.3, 0.65, -0.6], [-2.6, 1.0, -0.6]]],
+    ['D2', [[-1.7, 0.85, 3.4], [-0.9, 0.5, 3.6], [0, 0, 3.6], [0.9, -0.5, 3.6], [1.7, -0.95, 2.4], [2.2, -1.2, 1.6]]],
+    ['W3', [[3.0, -1.4, 1], [3.9, -0.95, 1], [4.2, 0, 1], [3.9, 0.95, 1], [3.0, 1.4, 1]]],
+    ['tail', [[2.2, 1.5, 1], [1.3, 1.3, 0.8], [0.85, 0.95, 0.8], [0.65, 0.45, 0.8], [0.5, 0.0, 0.8], [0.4, -0.5, 0.8], [0.3, -0.8, 0.8]]],
+  ]);
+  return {
+    id: 'cleathitch', scale: 1.1, view: [-6.0, -4.6, 6.0, 3.4], cleat: { len: 3.0, w: 0.4 },
+    ropes: [{ pts: s.pts, fill: SAND, color: BROWN }],
+    sections: [s.idx], marks: marksOf([s.idx], [['W1'], ['W2'], ['D2'], ['W3'], ['*']]),
+    spec: {
+      cross: ['UOUOOOUU'],
+      rules: ['Önce UZAK boynuzun dibinde tam bir tur.', 'Sonra gövdenin üstünden sekiz: çapraz geç, yakın boynuza dolan, çapraz geri dön — iki çapraz X yapar.', 'Kilit volta: uç son çaprazların ALTINA sıkıştırılır ve onlara paralel kalır.'],
+    },
+  };
+}
+
+// ───────────── Advanced: pieces reused by the double bowline (unchanged from the first version) ─────────────
 const bowHead: P3[] = [[7, -0.6, 1], [5, -0.6, 1], [3.6, -0.6, 1], [1.0, -0.6, 1], [0.2, -0.4, 1], [-0.45, 0.2, 1], [-0.55, 0.8, 1], [-0.1, 1.55, 1], [0.9, 1.95, 1], [2.0, 1.8, 1], [2.8, 1.0, 1.3], [2.9, 0.1, 2], [2.5, -0.6, 2], [2.1, -1.4, 1.4]];
 const bowTail: P3[] = [[-0.5, 0.55, 0], [0.4, 0.5, 0], [1.2, 0.45, 0], [1.9, 0.2, 0], [1.8, -0.6, 0], [1.7, -0.95, 0], [1.4, -1.1, 0], [1.05, -0.95, 0.5], [1.0, -0.6, 2], [1.0, -0.15, 2], [0.6, 0.05, 1.2], [0.0, 0.0, 0.3], [-0.5, 0.0, 0], [-1.4, -0.05, 0], [-2.4, -0.3, 0]];
-const bowline: KnotDef = {
-  id: 'bowline', scale: 1.7, view: [-10.5, -5.6, 12.2, 4.6],
-  ropes: [{ pts: [...bowHead, ...bowlineEye, ...bowTail], fill: WHITE, color: CORAL }],
-  // loop closed(12) · end through the hole(25) · around the standing part(31) · back down the hole(36) · done
-  marks: [[12], [25], [31], [36], [-1]],
-};
 
 // ───────────────────────── Double bowline (doubled eye) ─────────────────────────
 function spiralEye(): P3[] {
@@ -45,14 +197,15 @@ function spiralEye(): P3[] {
 }
 const dbl: P3[] = [...bowHead, ...spiralEye(), [-1.6, 0.55, 0.2], [-0.5, 0.55, 0], ...bowTail.slice(1, 14), [-1.7, -0.2, 0]];
 const doubleBowline: KnotDef = {
-  id: 'doublebowline', scale: 1.6, view: [-11.4, -5.9, 11.6, 4.4],
+  id: 'doublebowline', advanced: true, scale: 1.6, view: [-11.4, -5.9, 11.6, 4.4],
   ropes: [{ pts: dbl, fill: WHITE, color: CORAL }],
   marks: [[12], [12 + 28 + 2], [12 + 28 + 2 + 7], [12 + 28 + 2 + 13], [-1]],
 };
 
+
 // ───────────────────────── Sheet bend ─────────────────────────
 const sheetBend: KnotDef = {
-  id: 'sheetbend', scale: 1.3, view: [-8, -5.2, 5, 2.8],
+  id: 'sheetbend', advanced: true, scale: 1.3, view: [-8, -5.2, 5, 2.8],
   ropes: [
     { pts: [[-1.2, -5, 1], [-1.2, -2, 1], [-1.2, 0.2, 1], [-0.9, 1.1, 1], [0, 1.5, 1], [0.9, 1.1, 1], [1.2, 0.2, 1], [1.2, -2, 1], [1.2, -5, 1]], fill: LBLUE, color: NAVY },
     { pts: [[-5.5, -0.8, 1], [-3.5, -0.8, 1], [-2.2, -0.8, 1], [-1.7, -0.8, 0.3], [-1.2, -0.8, 0], [-0.5, -0.7, 0], [0.0, -0.6, 0.6], [0.6, -0.7, 1.4], [1.2, -0.8, 2], [1.9, -0.9, 2], [2.5, -1.4, 1.5], [2.5, -2.2, 0], [1.2, -2.7, 0], [0, -2.8, 0], [-1.2, -2.7, 0], [-2.2, -2.4, 0.2], [-2.8, -1.8, 0.6], [-2.8, -1.2, 0.3], [-2.7, -0.8, 0], [-2.6, -0.2, 0], [-2.5, 0.5, 0]], fill: WHITE, color: CORAL },
@@ -61,62 +214,30 @@ const sheetBend: KnotDef = {
   marks: [[8, 2], [8, 6], [8, 10], [8, 16], [-1, -1]],
 };
 
-// ───────────────────────── Reef knot (two interlocked bights) ─────────────────────────
-const reef: KnotDef = {
-  id: 'reefknot', scale: 1.3, view: [-8.6, -3.1, 8.6, 3.1],
-  ropes: [
-    { pts: [[-6.5, 1.0, 1], [-3, 1.0, 1], [-0.5, 1.0, 1], [0.7, 0.8, 1], [1.3, 0.45, 2.5], [1.3, 0, 1], [1.3, -0.45, -0.5], [0.7, -0.8, 1], [-0.5, -1.0, 1], [-3, -1.0, 1], [-6.5, -1.0, 1]], fill: WHITE, color: CORAL },
-    { pts: [[6.5, 0.55, 1], [3, 0.55, 1], [1.3, 0.55, 1], [0.0, 0.55, 1], [-1.0, 0.45, 1], [-1.4, 0.0, 1], [-1.0, -0.45, 1], [0.0, -0.55, 1], [1.3, -0.55, 1], [3, -0.55, 1], [6.5, -0.55, 1]], fill: LBLUE, color: NAVY },
-  ],
-  marks: [[10, -2], [10, 3], [10, 6], [10, 8], [-1, -1]],
-};
 
-// ───────────────────────── Clove hitch (rope around a post, X in front) ─────────────────────────
-function cloveHitch(): KnotDef {
-  const d = (a: number) => (a * Math.PI) / 180;
-  const w = (deg: number, y: number, r: number): P3 => [r * Math.sin(d(deg)), y, r * Math.cos(d(deg))];
-  const r1 = 0.82, r2 = 1.22;
-  const pts: P3[] = [
-    [-5, -1.7, 0.3], [-3, -1.6, 0.3], [-1.7, -1.5, 0.3],
-    w(-90, -1.4, r1), w(-45, -1.1, r1), w(0, -0.6, r1), w(45, -0.05, r1), w(90, 0.3, r1), w(135, 0.6, r1), w(180, 0.8, r1), w(225, 1.0, r1), w(270, 1.2, r1),
-    w(315, 1.0, r2), w(360, 0.45, r2), w(405, -0.2, r2), w(450, -0.8, r2), w(495, -1.1, r2), w(540, -1.4, r2), w(585, -1.6, r2), w(630, -1.8, r2),
-    [-1.9, -2.0, 0.3], [-3.5, -2.4, 0.3], [-5, -2.6, 0.3],
-  ];
-  return {
-    id: 'clovehitch', raw: true, view: [-5.4, -3.4, 5.4, 3.4], post: { r: 0.62, y0: -3.4, y1: 3.4 },
-    ropes: [{ pts, fill: SAND, color: BROWN }],
-    marks: [[8], [11], [14], [19], [-1]],
-  };
-}
+// ───────────────────────── Advanced knots (optional): sheet bend & double bowline — unchanged geometry ─────────────────────────
+const BOWLINE = bowlineDef(), CLOVE = cloveDef(), REEF = reefDef(), FIG8 = figure8Def(), CLEAT = cleatDef();
 
-// ───────────────────────── Figure-eight stopper (parametric 4₁ knot, opened) ─────────────────────────
-function figureEight(): KnotDef {
-  const S = 0.85, e = 0.05, n = 110;
-  const knot: P3[] = [];
-  for (let i = 0; i <= n; i++) {
-    const t = e + ((2 * Math.PI - 2 * e) * i) / n;
-    const k = 2 + Math.cos(2 * t);
-    knot.push([S * k * Math.cos(3 * t), S * k * Math.sin(3 * t), S * Math.sin(4 * t)]);
-  }
-  const pts: P3[] = [[7, 1.15, 0], [5.2, 1.0, 0], [3.9, 0.85, 0], [3.2, 0.6, 0], ...knot, [3.2, -0.35, 0], [3.9, -0.65, 0], [5.0, -0.8, 0]];
-  const a = 4, m = (f: number) => a + Math.round(f * n);
-  return { id: 'figure8', raw: true, view: [-3.6, -3.4, 7.4, 3.4], ropes: [{ pts, fill: WHITE, color: CORAL }], marks: [[m(0.2)], [m(0.45)], [m(0.7)], [m(0.92)], [-1]] };
-}
-
-export const KNOTS: KnotDef[] = [bowline, cloveHitch(), reef, sheetBend, doubleBowline, figureEight()];
+/** the 5 basic knots (mandatory for Level 3), in teaching order */
+export const BASIC_IDS = ['bowline', 'clovehitch', 'reefknot', 'figure8', 'cleathitch'];
+export const KNOTS: KnotDef[] = [BOWLINE, CLOVE, REEF, FIG8, CLEAT, sheetBend, doubleBowline];
+export const BASIC = KNOTS.filter((k) => !k.advanced);
+export const ADVANCED = KNOTS.filter((k) => k.advanced);
 export const knotById = (id: string) => KNOTS.find((k) => k.id === id)!;
 
 // ───────────────────────── geometry builder ─────────────────────────
 export interface BuiltRope { curve: CatmullRomCurve3; fill: string; color: string; fracs: number[] /* per step 0..4 */ }
-export interface BuiltKnot { def: KnotDef; ropes: BuiltRope[] }
+export interface BuiltKnot { def: KnotDef; ropes: BuiltRope[]; tight: boolean }
 
 const cache = new Map<string, BuiltKnot>();
-export function buildKnot(def: KnotDef): BuiltKnot {
-  const hit = cache.get(def.id);
+export function buildKnot(def: KnotDef, tight = false): BuiltKnot {
+  const key = def.id + (tight ? ':t' : '');
+  const hit = cache.get(key);
   if (hit) return hit;
+  const t = tight && def.tight ? def.tight : { fx: 1, fy: 1 };
   const ropes = def.ropes.map((r, ri) => {
     const sc = def.scale ?? 1;
-    const v = r.pts.map(([x, y, z]) => new Vector3(x * sc, y * sc, def.raw ? z : z * LV));
+    const v = r.pts.map(([x, y, z]) => new Vector3(x * sc * t.fx, y * sc * t.fy, def.raw ? z : z * LV));
     const curve = new CatmullRomCurve3(v, false, 'centripetal');
     const L = curve.getLengths(2000);
     const total = L[L.length - 1];
@@ -129,7 +250,7 @@ export function buildKnot(def: KnotDef): BuiltKnot {
     });
     return { curve, fill: r.fill, color: r.color, fracs };
   });
-  const out = { def, ropes };
-  cache.set(def.id, out);
+  const out = { def, ropes, tight };
+  cache.set(key, out);
   return out;
 }
