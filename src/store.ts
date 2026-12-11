@@ -18,7 +18,10 @@ export interface Persisted {
   examBest: number;
   examPassed: boolean;
   knots: string[]; // Level 2 (stage 2)
-  certL3: boolean; // Level 3 (stage 4)
+  prep: string[]; // Level 3 "neta et" checklist items done
+  academy: Record<string, number>; // Level 3 lesson id -> best score %
+  certDate: string;
+  certL3: boolean; // Level 3 certificate
   easyMode: boolean;
   quality: 'auto' | 'low' | 'high';
 }
@@ -26,7 +29,7 @@ export interface Persisted {
 const KEY = 'heysailor.v2';
 const defaults: Persisted = {
   name: '', lang: 'tr', onboarded: false, lessons: {}, examBest: 0, examPassed: false,
-  knots: [], certL3: false, easyMode: false, quality: 'auto',
+  knots: [], prep: [], academy: {}, certDate: '', certL3: false, easyMode: false, quality: 'auto',
 };
 
 function load(): Persisted {

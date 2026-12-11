@@ -1,276 +1,1247 @@
 {
-  "ui": { "back": "Indietro", "glossary": "Glossario", "settings": "Impostazioni" },
-  "app": { "name": "Hey Sailor", "tagline": "Impara la vela passo dopo passo. Divertente, non noioso." },
-  "onb": {
-    "title": "Benvenuto a bordo!",
-    "sub": "Facciamo conoscenza e salpiamo.",
-    "nameLabel": "Come ti chiami?",
-    "namePh": "es. Marco",
-    "langLabel": "Lingua",
-    "start": "Si parte",
-    "local": "I tuoi dati restano solo su questo dispositivo."
+ "ui": {
+  "back": "Indietro",
+  "glossary": "Glossario",
+  "settings": "Impostazioni"
+ },
+ "app": {
+  "name": "Hey Sailor",
+  "tagline": "Impara la vela passo dopo passo. Divertente, non noioso."
+ },
+ "onb": {
+  "title": "Benvenuto a bordo!",
+  "sub": "Facciamo conoscenza e salpiamo.",
+  "nameLabel": "Come ti chiami?",
+  "namePh": "es. Marco",
+  "langLabel": "Lingua",
+  "start": "Si parte",
+  "local": "I tuoi dati restano solo su questo dispositivo."
+ },
+ "map": {
+  "hello": "Ciao {{name}}!",
+  "sub": "Il tuo viaggio in barca a vela inizia qui. Completa i livelli in ordine.",
+  "title": "La mappa del tuo viaggio",
+  "level": "LIVELLO",
+  "done": "Fatto",
+  "soon": "In arrivo",
+  "soonText": "Questo livello si aprirà in un prossimo aggiornamento. Resta sintonizzato!",
+  "lock2": "Supera l’esame finale del Livello 1",
+  "lock3": "Impara tutti i nodi",
+  "lock4": "Ottieni il certificato del Livello 3"
+ },
+ "levels": {
+  "1": {
+   "title": "Teoria",
+   "desc": "Barca, vento, regole e sicurezza"
   },
-  "map": {
-    "hello": "Ciao {{name}}!",
-    "sub": "Il tuo viaggio in barca a vela inizia qui. Completa i livelli in ordine.",
-    "title": "La mappa del tuo viaggio",
-    "level": "LIVELLO",
-    "done": "Fatto",
-    "soon": "In arrivo",
-    "soonText": "Questo livello si aprirà in un prossimo aggiornamento. Resta sintonizzato!",
-    "lock2": "Supera l’esame finale del Livello 1",
-    "lock3": "Impara tutti i nodi",
-    "lock4": "Ottieni il certificato del Livello 3"
+  "2": {
+   "title": "Nodi marinari",
+   "desc": "6 nodi essenziali con animazione 3D"
   },
-  "levels": {
-    "1": { "title": "Teoria", "desc": "Barca, vento, regole e sicurezza" },
-    "2": { "title": "Nodi marinari", "desc": "6 nodi essenziali con animazione 3D" },
-    "3": { "title": "Simulatore 3D", "desc": "Prendi il timone e naviga davvero" },
-    "4": { "title": "Rotte reali", "desc": "Pianifica e naviga rotte su coste vere" }
+  "3": {
+   "title": "Simulatore 3D",
+   "desc": "Prendi il timone e naviga davvero"
   },
-  "quiz": {
-    "progress": "Domanda {{n}}/{{total}}", "correct": "Giusto!", "wrong": "Non proprio.", "next": "Avanti", "finish": "Termina",
-    "pass": "Ottimo lavoro!", "fail": "Continua ad allenarti", "retry": "Riprova", "continue": "Continua"
-  },
-  "l1": {
-    "progress": "{{done}}/{{total}} lezioni completate", "lesson": "Lezione", "startQuiz": "Fai il mini quiz",
-    "lessonPass": "Lezione completata!", "lessonFail": "Servono almeno 2 risposte corrette. Rileggi la lezione e riprova.",
-    "examTitle": "Esame finale Livello 1", "examDesc": "Superalo per sbloccare il Livello 2 (70%).", "examLocked": "Completa prima tutte le lezioni.",
-    "examRules": "{{n}} domande. Serve il {{pass}}% per superarlo.", "examStart": "Inizia l’esame",
-    "examPass": "Superato! Il Livello 2 è aperto.", "examFail": "Serve il 70% per superarlo. Rivedi le lezioni e riprova.",
-    "examPassedTitle": "Complimenti, Livello 1 completato!", "examPassedText": "Il Livello 2 — Nodi marinari è sbloccato.", "toMap": "Torna alla mappa",
-    "glossDesc": "Termini nautici — in 6 lingue",
-    "lessons": {
-      "parts": {
-        "title": "Le parti della barca", "sub": "Dallo scafo alla vela: conosci la tua barca.",
-        "s": [
-          { "h": "Scafo e direzioni", "p": "Il corpo principale della barca è lo scafo. La parte anteriore è la prua e quella posteriore la poppa. Guardando verso prua, il lato sinistro è sinistra (babordo) e il lato destro è dritta (tribordo)." },
-          { "h": "Sott’acqua: chiglia e timone", "p": "La chiglia tiene la barca dritta e ne impedisce lo scarroccio. Il timone è la pala sommersa che cambia la direzione. Si comanda con una barra o con una ruota." },
-          { "h": "Albero, boma e vele", "p": "L’albero porta le vele. La randa sta dietro l’albero e il suo bordo inferiore è tenuto dal boma. Il fiocco è davanti all’albero, fissato allo strallo. Una drizza issa la vela; una scotta la regola." }
-        ],
-        "tip": "In barca non esistono ‘corde’! Ogni cima ha un nome e un compito: le drizze issano, le scotte regolano.",
-        "q": {
-          "q1": { "q": "Guardando verso prua, come si chiama il lato destro?", "o": ["Dritta (tribordo)", "Sinistra (babordo)", "Poppa", "Boma"], "e": "Guardando avanti, la destra è dritta (tribordo) e la sinistra è sinistra (babordo)." },
-          "q2": { "q": "Come si chiama la cima che issa una vela?", "o": ["Scotta", "Drizza", "Parabordo", "Barra"], "e": "La drizza issa la vela; la scotta la regola. Il parabordo è un paracolpi gonfiabile." },
-          "q3": { "q": "Quale parte stabilizza la barca e ne impedisce lo scarroccio?", "o": ["Chiglia", "Boma", "Fiocco", "Albero"], "e": "La chiglia sommersa bilancia la barca e contrasta lo scarroccio." }
-        }
-      },
-      "wind": {
-        "title": "Vento e andature", "sub": "La parola più importante della vela: vento.",
-        "s": [
-          { "h": "Da dove viene il vento?", "p": "In vela il vento si indica sempre da dove proviene. Il lato da cui arriva è sopravvento, il lato riparato è sottovento. Leggere l’angolo del vento è l’inizio di tutto." },
-          { "h": "Le andature", "p": "L’angolo tra la rotta e il vento determina l’andatura: bolina (~45°), lasco stretto, traverso (90°), lasco largo e poppa (180°). Traverso e lasco sono di solito le più veloci." },
-          { "h": "La zona vietata", "p": "Ai due lati della direzione del vento c’è una zona di circa 45°: la zona vietata. Qui le vele non si gonfiano e la barca si ferma. Per risalire il vento si procede a zigzag; ogni cambio di mura passando per il vento è una virata." }
-        ],
-        "tip": "Gioca con il cursore qui sotto: vedi la velocità scendere a zero quando la barca entra nella zona vietata.",
-        "q": {
-          "q1": { "q": "In quale andatura il vento arriva esattamente dal lato (circa 90°)?", "o": ["Bolina", "Traverso", "Poppa", "Lasco"], "e": "Vento esattamente al fianco significa andatura al traverso." },
-          "q2": { "q": "Entro quale angolo dal vento, circa, una barca a vela non può navigare (zona vietata)?", "o": ["Meno di circa 45°", "Meno di circa 90°", "Meno di circa 135°", "Meno di circa 180°"], "e": "Una barca a vela stringe il vento fino a circa 40–45°; più stretto le vele non si gonfiano." },
-          "q3": { "q": "Come si chiama il lato da cui arriva il vento?", "o": ["Sottovento", "Sopravvento", "Dritta", "Prua"], "e": "Il lato del vento è sopravvento; il lato riparato è sottovento." }
-        }
-      },
-      "trim": {
-        "title": "Regolazione delle vele", "sub": "Regola bene le scotte e la barca vola.",
-        "s": [
-          { "h": "Perché una vela funziona", "p": "Il vento scorre sui due lati della vela come su un’ala d’aereo. La differenza di pressione tira la barca in avanti. L’angolo della vela rispetto al vento si regola con la scotta." },
-          { "h": "Regolare: lascare e cazzare", "p": "Regola: lasca la scotta finché la vela inizia a sfasciare (luff), poi cazza quanto basta per farla smettere. In bolina le scotte sono cazzate, con il vento in poppa sono lasche." },
-          { "h": "Filetti e sbandamento", "p": "I piccoli nastri sulla vela (filetti) mostrano il flusso dell’aria: se scorrono dritti da entrambi i lati, la regolazione è giusta. Se la barca sbanda troppo, lasca la scotta o prendi una mano di terzaroli." }
-        ],
-        "tip": "Cambia l’angolo del vento e la scotta qui sotto: il colore della vela ti dice se la regolazione è giusta.",
-        "q": {
-          "q1": { "q": "La rotta è giusta ma il bordo d’attacco della vela sfascia (luff). Cosa fai?", "o": ["Cazzo un po’ la scotta", "Lascio la scotta", "Ammaino la vela", "Punto verso il vento"], "e": "Lo sfasciamento indica vela troppo lasca; cazza finché smette." },
-          "q2": { "q": "La barca sbanda troppo. Primo intervento?", "o": ["Lascare la scotta", "Cazzare la scotta", "Accelerare", "Accendere il motore"], "e": "Lascare la scotta scarica il vento e la barca si raddrizza." },
-          "q3": { "q": "Navigando con il vento in poppa, come devono essere le scotte?", "o": ["Cazzate al massimo", "Lasche", "Non importa", "Bloccate"], "e": "Con il vento alle spalle le vele si aprono al massimo." }
-        }
-      },
-      "sides": {
-        "title": "Dritta, sinistra e luci", "sub": "Un metodo infallibile per non confondere destra e sinistra.",
-        "s": [
-          { "h": "Dritta e sinistra", "p": "Guardando verso prua, il lato sinistro (babordo) è rosso e il lato destro (tribordo, detto ‘dritta’) è verde. Trucco: sinistra = rosso = babordo." },
-          { "h": "Luci di navigazione", "p": "Di notte le luci colorate di una barca indicano la sua direzione: verde a dritta, rosso a sinistra e luce bianca a poppa. Se vedi sia il rosso sia il verde, la barca ti viene incontro." },
-          { "h": "Perché è importante", "p": "Ordini e regole usano sempre dritta e sinistra della barca, perché ‘destra’ e ‘sinistra’ dipendono da dove si guarda; i lati della barca invece sono fissi." }
-        ],
-        "tip": "Nel diagramma fai girare l’osservatore intorno alla barca e guarda quali luci sono visibili.",
-        "q": {
-          "q1": { "q": "Di che colore è la luce del lato sinistro (babordo)?", "o": ["Rosso", "Verde", "Bianco", "Blu"], "e": "Babordo è rosso, tribordo è verde." },
-          "q2": { "q": "Di notte vedi solo la luce verde di una barca davanti a te. Quale lato ti mostra?", "o": ["Il suo lato destro (dritta)", "Il suo lato sinistro (babordo)", "La poppa", "La prua"], "e": "La luce verde è a dritta, quindi vedi il suo lato destro." },
-          "q3": { "q": "Vedi sia la luce rossa sia quella verde di un’altra barca. Cosa significa?", "o": ["Ti viene dritta incontro", "Si sta allontanando", "È all’ancora", "Sta girando di lato"], "e": "Vedere insieme le due luci laterali significa che la barca arriva di prua." }
-        }
-      },
-      "row": {
-        "title": "Regole di precedenza", "sub": "Chi dà la precedenza e chi mantiene la rotta?",
-        "s": [
-          { "h": "Perché le regole?", "p": "In mare non ci sono semafori; le collisioni si evitano perché tutti conoscono le stesse regole (COLREG). Una barca dà la precedenza, l’altra mantiene rotta e velocità." },
-          { "h": "Regole per le barche a vela", "p": "1) Mure opposte: la barca con mure a sinistra dà precedenza a quella con mure a dritta. 2) Stesse mure: la barca sopravvento dà precedenza a quella sottovento. 3) La barca che raggiunge da dietro dà precedenza. Le tue mure sono il lato da cui arriva il vento." },
-          { "h": "Motore, vela e navi grandi", "p": "In generale una barca a motore dà la precedenza a una a vela, ma le grandi navi in canali stretti e le barche con manovrabilità limitata hanno priorità. Anche con il diritto di precedenza, manovra presto e in modo chiaro per evitare la collisione." }
-        ],
-        "tip": "Apri ogni scenario. L’anello rosso tratteggiato dà precedenza; l’anello verde mantiene la rotta.",
-        "q": {
-          "q1": { "q": "Due barche a vela si incrociano: una ha mure a sinistra, l’altra mure a dritta. Chi dà la precedenza?", "o": ["Quella con mure a sinistra", "Quella con mure a dritta", "La più grande", "La più veloce"], "e": "La barca con mure a sinistra lascia strada a quella con mure a dritta." },
-          "q2": { "q": "Due barche a vela hanno le stesse mure. Quale dà la precedenza?", "o": ["Quella sopravvento", "Quella sottovento", "Quella a sinistra", "La più piccola"], "e": "Con le stesse mure, la barca sopravvento dà precedenza a quella sottovento." },
-          "q3": { "q": "Una barca ne sta raggiungendo un’altra da dietro. Chi deve dare precedenza?", "o": ["Quella che raggiunge", "Quella raggiunta", "Si fermano entrambe", "Quella sottovento"], "e": "La barca che raggiunge lascia sempre strada a quella che precede." }
-        }
-      },
-      "safety": {
-        "title": "Sicurezza e soccorso", "sub": "Giubbotto, radio e uomo a mare.",
-        "s": [
-          { "h": "Giubbotto e dotazioni", "p": "Ognuno ha bisogno di un giubbotto della taglia giusta; si indossa con cattivo tempo e di notte, e se serve ci si aggancia con l’imbracatura. A bordo vale: ‘una mano per sé, una per la barca’." },
-          { "h": "Radio e chiamate di emergenza", "p": "In VHF il canale 16 è il canale di soccorso e chiamata. MAYDAY: pericolo di vita. PAN-PAN: urgenza senza pericolo immediato per la vita. SÉCURITÉ: avviso di sicurezza. Comunica nome della barca, posizione e numero di persone." },
-          { "h": "Uomo a mare (MOB)", "p": "Grida ‘Uomo a mare!’, continua a indicare la persona, lancia una ciambella e segna la posizione. La manovra si fa con calma; la proverai nel Livello 3." }
-        ],
-        "tip": "Tocca le carte delle chiamate per imparare quale usare in ogni situazione.",
-        "q": {
-          "q1": { "q": "Qual è il canale VHF di soccorso e chiamata?", "o": ["Canale 16", "Canale 1", "Canale 72", "Canale 9"], "e": "Il canale 16 è il canale internazionale di soccorso, sicurezza e chiamata." },
-          "q2": { "q": "Quale chiamata si fa quando c’è pericolo di vita?", "o": ["MAYDAY", "PAN-PAN", "SÉCURITÉ", "Nessuna"], "e": "MAYDAY è per un pericolo grave e imminente. PAN-PAN è un’urgenza senza pericolo di vita." },
-          "q3": { "q": "Qualcuno cade in acqua. Cosa fai per prima cosa?", "o": ["Gridare, lanciare la ciambella, non perderlo di vista", "Calare l’ancora", "Ammainare subito tutte le vele", "Dirigersi verso riva"], "e": "Dai l’allarme, lancia la ciambella e non perdere mai di vista la persona; la manovra viene dopo." }
-        }
-      },
-      "weather": {
-        "title": "Basi di meteorologia", "sub": "Leggi il mare prima di partire.",
-        "s": [
-          { "h": "Controlla prima di uscire", "p": "Prima di ogni uscita controlla le previsioni: direzione e velocità del vento (nodi), raffiche, onde e visibilità. Se le previsioni sono brutte, restare in porto è la miglior manovra." },
-          { "h": "La scala Beaufort", "p": "La forza del vento è classificata da 0 a 12 sulla scala Beaufort. Forza 1–3 è ideale per i principianti, 4 è piacevole ma richiede attenzione, da 5 in su servono i terzaroli e da 6 si resta in porto." },
-          { "h": "I segni della natura", "p": "Un barometro che scende in fretta, un cielo che si scurisce all’improvviso o raffiche sempre più frequenti indicano che il tempo sta peggiorando. Nei pomeriggi estivi la brezza di mare soffia dal mare verso terra e si rafforza." }
-        ],
-        "tip": "Gioca con il cursore: guarda come cambiano onde e bandiera al crescere della forza Beaufort.",
-        "q": {
-          "q1": { "q": "Il vento è forza 6 Beaufort (forte). Cosa deve fare un principiante?", "o": ["Restare in porto", "Uscire a vele spiegate", "Uscire solo con la randa", "Fare una regata con gli amici"], "e": "Da forza 6 in su è troppo per un principiante; restare in porto è la scelta più sicura." },
-          "q2": { "q": "Il barometro scende rapidamente. Cosa significa?", "o": ["Il tempo peggiora", "Il tempo migliora", "Il vento calerà", "Niente"], "e": "Un rapido calo di pressione di solito preannuncia maltempo e vento forte." },
-          "q3": { "q": "In una previsione, cos’è una ‘raffica’?", "o": ["Un aumento improvviso e breve del vento", "L’altezza delle onde", "La corrente", "La nebbia"], "e": "La raffica è un’improvvisa folata che passa in fretta; tieni pronta la regolazione." }
-        }
-      }
+  "4": {
+   "title": "Rotte reali",
+   "desc": "Pianifica e naviga rotte su coste vere"
+  }
+ },
+ "quiz": {
+  "progress": "Domanda {{n}}/{{total}}",
+  "correct": "Giusto!",
+  "wrong": "Non proprio.",
+  "next": "Avanti",
+  "finish": "Termina",
+  "pass": "Ottimo lavoro!",
+  "fail": "Continua ad allenarti",
+  "retry": "Riprova",
+  "continue": "Continua"
+ },
+ "l1": {
+  "progress": "{{done}}/{{total}} lezioni completate",
+  "lesson": "Lezione",
+  "startQuiz": "Fai il mini quiz",
+  "lessonPass": "Lezione completata!",
+  "lessonFail": "Servono almeno 2 risposte corrette. Rileggi la lezione e riprova.",
+  "examTitle": "Esame finale Livello 1",
+  "examDesc": "Superalo per sbloccare il Livello 2 (70%).",
+  "examLocked": "Completa prima tutte le lezioni.",
+  "examRules": "{{n}} domande. Serve il {{pass}}% per superarlo.",
+  "examStart": "Inizia l’esame",
+  "examPass": "Superato! Il Livello 2 è aperto.",
+  "examFail": "Serve il 70% per superarlo. Rivedi le lezioni e riprova.",
+  "examPassedTitle": "Complimenti, Livello 1 completato!",
+  "examPassedText": "Il Livello 2 — Nodi marinari è sbloccato.",
+  "toMap": "Torna alla mappa",
+  "glossDesc": "Termini nautici — in 6 lingue",
+  "lessons": {
+   "parts": {
+    "title": "Le parti della barca",
+    "sub": "Dallo scafo alla vela: conosci la tua barca.",
+    "s": [
+     {
+      "h": "Scafo e direzioni",
+      "p": "Il corpo principale della barca è lo scafo. La parte anteriore è la prua e quella posteriore la poppa. Guardando verso prua, il lato sinistro è sinistra (babordo) e il lato destro è dritta (tribordo)."
+     },
+     {
+      "h": "Sott’acqua: chiglia e timone",
+      "p": "La chiglia tiene la barca dritta e ne impedisce lo scarroccio. Il timone è la pala sommersa che cambia la direzione. Si comanda con una barra o con una ruota."
+     },
+     {
+      "h": "Albero, boma e vele",
+      "p": "L’albero porta le vele. La randa sta dietro l’albero e il suo bordo inferiore è tenuto dal boma. Il fiocco è davanti all’albero, fissato allo strallo. Una drizza issa la vela; una scotta la regola."
+     }
+    ],
+    "tip": "In barca non esistono ‘corde’! Ogni cima ha un nome e un compito: le drizze issano, le scotte regolano.",
+    "q": {
+     "q1": {
+      "q": "Guardando verso prua, come si chiama il lato destro?",
+      "o": [
+       "Dritta (tribordo)",
+       "Sinistra (babordo)",
+       "Poppa",
+       "Boma"
+      ],
+      "e": "Guardando avanti, la destra è dritta (tribordo) e la sinistra è sinistra (babordo)."
+     },
+     "q2": {
+      "q": "Come si chiama la cima che issa una vela?",
+      "o": [
+       "Scotta",
+       "Drizza",
+       "Parabordo",
+       "Barra"
+      ],
+      "e": "La drizza issa la vela; la scotta la regola. Il parabordo è un paracolpi gonfiabile."
+     },
+     "q3": {
+      "q": "Quale parte stabilizza la barca e ne impedisce lo scarroccio?",
+      "o": [
+       "Chiglia",
+       "Boma",
+       "Fiocco",
+       "Albero"
+      ],
+      "e": "La chiglia sommersa bilancia la barca e contrasta lo scarroccio."
+     }
     }
+   },
+   "wind": {
+    "title": "Vento e andature",
+    "sub": "La parola più importante della vela: vento.",
+    "s": [
+     {
+      "h": "Da dove viene il vento?",
+      "p": "In vela il vento si indica sempre da dove proviene. Il lato da cui arriva è sopravvento, il lato riparato è sottovento. Leggere l’angolo del vento è l’inizio di tutto."
+     },
+     {
+      "h": "Le andature",
+      "p": "L’angolo tra la rotta e il vento determina l’andatura: bolina (~45°), lasco stretto, traverso (90°), lasco largo e poppa (180°). Traverso e lasco sono di solito le più veloci."
+     },
+     {
+      "h": "La zona vietata",
+      "p": "Ai due lati della direzione del vento c’è una zona di circa 45°: la zona vietata. Qui le vele non si gonfiano e la barca si ferma. Per risalire il vento si procede a zigzag; ogni cambio di mura passando per il vento è una virata."
+     }
+    ],
+    "tip": "Gioca con il cursore qui sotto: vedi la velocità scendere a zero quando la barca entra nella zona vietata.",
+    "q": {
+     "q1": {
+      "q": "In quale andatura il vento arriva esattamente dal lato (circa 90°)?",
+      "o": [
+       "Bolina",
+       "Traverso",
+       "Poppa",
+       "Lasco"
+      ],
+      "e": "Vento esattamente al fianco significa andatura al traverso."
+     },
+     "q2": {
+      "q": "Entro quale angolo dal vento, circa, una barca a vela non può navigare (zona vietata)?",
+      "o": [
+       "Meno di circa 45°",
+       "Meno di circa 90°",
+       "Meno di circa 135°",
+       "Meno di circa 180°"
+      ],
+      "e": "Una barca a vela stringe il vento fino a circa 40–45°; più stretto le vele non si gonfiano."
+     },
+     "q3": {
+      "q": "Come si chiama il lato da cui arriva il vento?",
+      "o": [
+       "Sottovento",
+       "Sopravvento",
+       "Dritta",
+       "Prua"
+      ],
+      "e": "Il lato del vento è sopravvento; il lato riparato è sottovento."
+     }
+    }
+   },
+   "trim": {
+    "title": "Regolazione delle vele",
+    "sub": "Regola bene le scotte e la barca vola.",
+    "s": [
+     {
+      "h": "Perché una vela funziona",
+      "p": "Il vento scorre sui due lati della vela come su un’ala d’aereo. La differenza di pressione tira la barca in avanti. L’angolo della vela rispetto al vento si regola con la scotta."
+     },
+     {
+      "h": "Regolare: lascare e cazzare",
+      "p": "Regola: lasca la scotta finché la vela inizia a sfasciare (luff), poi cazza quanto basta per farla smettere. In bolina le scotte sono cazzate, con il vento in poppa sono lasche."
+     },
+     {
+      "h": "Filetti e sbandamento",
+      "p": "I piccoli nastri sulla vela (filetti) mostrano il flusso dell’aria: se scorrono dritti da entrambi i lati, la regolazione è giusta. Se la barca sbanda troppo, lasca la scotta o prendi una mano di terzaroli."
+     }
+    ],
+    "tip": "Cambia l’angolo del vento e la scotta qui sotto: il colore della vela ti dice se la regolazione è giusta.",
+    "q": {
+     "q1": {
+      "q": "La rotta è giusta ma il bordo d’attacco della vela sfascia (luff). Cosa fai?",
+      "o": [
+       "Cazzo un po’ la scotta",
+       "Lascio la scotta",
+       "Ammaino la vela",
+       "Punto verso il vento"
+      ],
+      "e": "Lo sfasciamento indica vela troppo lasca; cazza finché smette."
+     },
+     "q2": {
+      "q": "La barca sbanda troppo. Primo intervento?",
+      "o": [
+       "Lascare la scotta",
+       "Cazzare la scotta",
+       "Accelerare",
+       "Accendere il motore"
+      ],
+      "e": "Lascare la scotta scarica il vento e la barca si raddrizza."
+     },
+     "q3": {
+      "q": "Navigando con il vento in poppa, come devono essere le scotte?",
+      "o": [
+       "Cazzate al massimo",
+       "Lasche",
+       "Non importa",
+       "Bloccate"
+      ],
+      "e": "Con il vento alle spalle le vele si aprono al massimo."
+     }
+    }
+   },
+   "sides": {
+    "title": "Dritta, sinistra e luci",
+    "sub": "Un metodo infallibile per non confondere destra e sinistra.",
+    "s": [
+     {
+      "h": "Dritta e sinistra",
+      "p": "Guardando verso prua, il lato sinistro (babordo) è rosso e il lato destro (tribordo, detto ‘dritta’) è verde. Trucco: sinistra = rosso = babordo."
+     },
+     {
+      "h": "Luci di navigazione",
+      "p": "Di notte le luci colorate di una barca indicano la sua direzione: verde a dritta, rosso a sinistra e luce bianca a poppa. Se vedi sia il rosso sia il verde, la barca ti viene incontro."
+     },
+     {
+      "h": "Perché è importante",
+      "p": "Ordini e regole usano sempre dritta e sinistra della barca, perché ‘destra’ e ‘sinistra’ dipendono da dove si guarda; i lati della barca invece sono fissi."
+     }
+    ],
+    "tip": "Nel diagramma fai girare l’osservatore intorno alla barca e guarda quali luci sono visibili.",
+    "q": {
+     "q1": {
+      "q": "Di che colore è la luce del lato sinistro (babordo)?",
+      "o": [
+       "Rosso",
+       "Verde",
+       "Bianco",
+       "Blu"
+      ],
+      "e": "Babordo è rosso, tribordo è verde."
+     },
+     "q2": {
+      "q": "Di notte vedi solo la luce verde di una barca davanti a te. Quale lato ti mostra?",
+      "o": [
+       "Il suo lato destro (dritta)",
+       "Il suo lato sinistro (babordo)",
+       "La poppa",
+       "La prua"
+      ],
+      "e": "La luce verde è a dritta, quindi vedi il suo lato destro."
+     },
+     "q3": {
+      "q": "Vedi sia la luce rossa sia quella verde di un’altra barca. Cosa significa?",
+      "o": [
+       "Ti viene dritta incontro",
+       "Si sta allontanando",
+       "È all’ancora",
+       "Sta girando di lato"
+      ],
+      "e": "Vedere insieme le due luci laterali significa che la barca arriva di prua."
+     }
+    }
+   },
+   "row": {
+    "title": "Regole di precedenza",
+    "sub": "Chi dà la precedenza e chi mantiene la rotta?",
+    "s": [
+     {
+      "h": "Perché le regole?",
+      "p": "In mare non ci sono semafori; le collisioni si evitano perché tutti conoscono le stesse regole (COLREG). Una barca dà la precedenza, l’altra mantiene rotta e velocità."
+     },
+     {
+      "h": "Regole per le barche a vela",
+      "p": "1) Mure opposte: la barca con mure a sinistra dà precedenza a quella con mure a dritta. 2) Stesse mure: la barca sopravvento dà precedenza a quella sottovento. 3) La barca che raggiunge da dietro dà precedenza. Le tue mure sono il lato da cui arriva il vento."
+     },
+     {
+      "h": "Motore, vela e navi grandi",
+      "p": "In generale una barca a motore dà la precedenza a una a vela, ma le grandi navi in canali stretti e le barche con manovrabilità limitata hanno priorità. Anche con il diritto di precedenza, manovra presto e in modo chiaro per evitare la collisione."
+     }
+    ],
+    "tip": "Apri ogni scenario. L’anello rosso tratteggiato dà precedenza; l’anello verde mantiene la rotta.",
+    "q": {
+     "q1": {
+      "q": "Due barche a vela si incrociano: una ha mure a sinistra, l’altra mure a dritta. Chi dà la precedenza?",
+      "o": [
+       "Quella con mure a sinistra",
+       "Quella con mure a dritta",
+       "La più grande",
+       "La più veloce"
+      ],
+      "e": "La barca con mure a sinistra lascia strada a quella con mure a dritta."
+     },
+     "q2": {
+      "q": "Due barche a vela hanno le stesse mure. Quale dà la precedenza?",
+      "o": [
+       "Quella sopravvento",
+       "Quella sottovento",
+       "Quella a sinistra",
+       "La più piccola"
+      ],
+      "e": "Con le stesse mure, la barca sopravvento dà precedenza a quella sottovento."
+     },
+     "q3": {
+      "q": "Una barca ne sta raggiungendo un’altra da dietro. Chi deve dare precedenza?",
+      "o": [
+       "Quella che raggiunge",
+       "Quella raggiunta",
+       "Si fermano entrambe",
+       "Quella sottovento"
+      ],
+      "e": "La barca che raggiunge lascia sempre strada a quella che precede."
+     }
+    }
+   },
+   "safety": {
+    "title": "Sicurezza e soccorso",
+    "sub": "Giubbotto, radio e uomo a mare.",
+    "s": [
+     {
+      "h": "Giubbotto e dotazioni",
+      "p": "Ognuno ha bisogno di un giubbotto della taglia giusta; si indossa con cattivo tempo e di notte, e se serve ci si aggancia con l’imbracatura. A bordo vale: ‘una mano per sé, una per la barca’."
+     },
+     {
+      "h": "Radio e chiamate di emergenza",
+      "p": "In VHF il canale 16 è il canale di soccorso e chiamata. MAYDAY: pericolo di vita. PAN-PAN: urgenza senza pericolo immediato per la vita. SÉCURITÉ: avviso di sicurezza. Comunica nome della barca, posizione e numero di persone."
+     },
+     {
+      "h": "Uomo a mare (MOB)",
+      "p": "Grida ‘Uomo a mare!’, continua a indicare la persona, lancia una ciambella e segna la posizione. La manovra si fa con calma; la proverai nel Livello 3."
+     }
+    ],
+    "tip": "Tocca le carte delle chiamate per imparare quale usare in ogni situazione.",
+    "q": {
+     "q1": {
+      "q": "Qual è il canale VHF di soccorso e chiamata?",
+      "o": [
+       "Canale 16",
+       "Canale 1",
+       "Canale 72",
+       "Canale 9"
+      ],
+      "e": "Il canale 16 è il canale internazionale di soccorso, sicurezza e chiamata."
+     },
+     "q2": {
+      "q": "Quale chiamata si fa quando c’è pericolo di vita?",
+      "o": [
+       "MAYDAY",
+       "PAN-PAN",
+       "SÉCURITÉ",
+       "Nessuna"
+      ],
+      "e": "MAYDAY è per un pericolo grave e imminente. PAN-PAN è un’urgenza senza pericolo di vita."
+     },
+     "q3": {
+      "q": "Qualcuno cade in acqua. Cosa fai per prima cosa?",
+      "o": [
+       "Gridare, lanciare la ciambella, non perderlo di vista",
+       "Calare l’ancora",
+       "Ammainare subito tutte le vele",
+       "Dirigersi verso riva"
+      ],
+      "e": "Dai l’allarme, lancia la ciambella e non perdere mai di vista la persona; la manovra viene dopo."
+     }
+    }
+   },
+   "weather": {
+    "title": "Basi di meteorologia",
+    "sub": "Leggi il mare prima di partire.",
+    "s": [
+     {
+      "h": "Controlla prima di uscire",
+      "p": "Prima di ogni uscita controlla le previsioni: direzione e velocità del vento (nodi), raffiche, onde e visibilità. Se le previsioni sono brutte, restare in porto è la miglior manovra."
+     },
+     {
+      "h": "La scala Beaufort",
+      "p": "La forza del vento è classificata da 0 a 12 sulla scala Beaufort. Forza 1–3 è ideale per i principianti, 4 è piacevole ma richiede attenzione, da 5 in su servono i terzaroli e da 6 si resta in porto."
+     },
+     {
+      "h": "I segni della natura",
+      "p": "Un barometro che scende in fretta, un cielo che si scurisce all’improvviso o raffiche sempre più frequenti indicano che il tempo sta peggiorando. Nei pomeriggi estivi la brezza di mare soffia dal mare verso terra e si rafforza."
+     }
+    ],
+    "tip": "Gioca con il cursore: guarda come cambiano onde e bandiera al crescere della forza Beaufort.",
+    "q": {
+     "q1": {
+      "q": "Il vento è forza 6 Beaufort (forte). Cosa deve fare un principiante?",
+      "o": [
+       "Restare in porto",
+       "Uscire a vele spiegate",
+       "Uscire solo con la randa",
+       "Fare una regata con gli amici"
+      ],
+      "e": "Da forza 6 in su è troppo per un principiante; restare in porto è la scelta più sicura."
+     },
+     "q2": {
+      "q": "Il barometro scende rapidamente. Cosa significa?",
+      "o": [
+       "Il tempo peggiora",
+       "Il tempo migliora",
+       "Il vento calerà",
+       "Niente"
+      ],
+      "e": "Un rapido calo di pressione di solito preannuncia maltempo e vento forte."
+     },
+     "q3": {
+      "q": "In una previsione, cos’è una ‘raffica’?",
+      "o": [
+       "Un aumento improvviso e breve del vento",
+       "L’altezza delle onde",
+       "La corrente",
+       "La nebbia"
+      ],
+      "e": "La raffica è un’improvvisa folata che passa in fretta; tieni pronta la regolazione."
+     }
+    }
+   }
+  }
+ },
+ "gloss": {
+  "title": "Glossario nautico",
+  "search": "Cerca un termine…",
+  "none": "Nessun risultato.",
+  "count": "{{n}} termini",
+  "cat": {
+   "all": "Tutti",
+   "boat": "Barca",
+   "sailing": "Navigazione",
+   "weather": "Meteo",
+   "safety": "Sicurezza"
+  }
+ },
+ "set": {
+  "about": "Info",
+  "aboutText": "Hey Sailor è pensato per insegnarti la vela passo dopo passo. I tuoi dati sono salvati solo su questo dispositivo.",
+  "install": "Su telefono usa ‘Aggiungi a schermata Home’ dal menu del browser per installarla come app e usarla offline.",
+  "reset": "Azzera i progressi",
+  "resetConfirm": "Tutti i progressi e il profilo verranno eliminati. Sei sicuro?"
+ },
+ "d": {
+  "parts": {
+   "cap": "Esplora la barca",
+   "hint": "Tocca i punti.",
+   "items": {
+    "bow": {
+     "n": "Prua",
+     "d": "La parte anteriore della barca, la prima a incontrare l’acqua."
+    },
+    "stern": {
+     "n": "Poppa",
+     "d": "La parte posteriore della barca."
+    },
+    "hull": {
+     "n": "Scafo",
+     "d": "Il corpo principale della barca, con la cabina all’interno. Il bordo superiore è il capodibanda."
+    },
+    "keel": {
+     "n": "Chiglia",
+     "d": "L’aletta pesante sommersa: tiene la barca dritta e contrasta lo scarroccio."
+    },
+    "rudder": {
+     "n": "Timone",
+     "d": "La pala sommersa che cambia la direzione della barca."
+    },
+    "tiller": {
+     "n": "Barra",
+     "d": "La leva che comanda il timone. Spingila a sinistra e la barca gira a destra!"
+    },
+    "mast": {
+     "n": "Albero",
+     "d": "L’asta verticale che porta le vele, sostenuta da stralli e sartie."
+    },
+    "boom": {
+     "n": "Boma",
+     "d": "L’asta orizzontale che tiene il bordo inferiore della randa. Attenzione alla testa!"
+    },
+    "mainsail": {
+     "n": "Randa",
+     "d": "La grande vela dietro l’albero; il motore principale della barca."
+    },
+    "jib": {
+     "n": "Fiocco",
+     "d": "La vela triangolare davanti all’albero, fissata allo strallo."
+    },
+    "cockpit": {
+     "n": "Pozzetto",
+     "d": "La zona incassata dove si siede, vicino a timone e scotte."
+    }
+   }
   },
-  "gloss": {
-    "title": "Glossario nautico", "search": "Cerca un termine…", "none": "Nessun risultato.", "count": "{{n}} termini",
-    "cat": { "all": "Tutti", "boat": "Barca", "sailing": "Navigazione", "weather": "Meteo", "safety": "Sicurezza" }
+  "wind": {
+   "cap": "Vento e andature",
+   "nogo": "ZONA VIETATA",
+   "wind": "Vento",
+   "slider": "Angolo della barca rispetto al vento",
+   "port": "Mure a sinistra",
+   "stbd": "Mure a dritta",
+   "speed": "Velocità relativa",
+   "pos": {
+    "nogo": {
+     "n": "Zona vietata",
+     "d": "Sei troppo vicino al vento; le vele sbattono e la barca si ferma. Poggia."
+    },
+    "closehauled": {
+     "n": "Bolina",
+     "d": "Il più vicino possibile al vento. Scotte cazzate, la barca sbanda, velocità media."
+    },
+    "closereach": {
+     "n": "Lasco stretto",
+     "d": "Vicino al vento ma comodo. Scotte ancora piuttosto cazzate; la velocità sale."
+    },
+    "beam": {
+     "n": "Traverso",
+     "d": "Vento esattamente dal lato. Veloce e facile; vele a metà."
+    },
+    "broad": {
+     "n": "Lasco largo",
+     "d": "Vento da dietro al traverso. Una delle andature più veloci e comode."
+    },
+    "run": {
+     "n": "Poppa",
+     "d": "Vento esattamente da dietro. Vele tutte aperte; attenzione all’abbattuta involontaria."
+    }
+   }
   },
-  "set": {
-    "about": "Info", "aboutText": "Hey Sailor è pensato per insegnarti la vela passo dopo passo. I tuoi dati sono salvati solo su questo dispositivo.",
-    "install": "Su telefono usa ‘Aggiungi a schermata Home’ dal menu del browser per installarla come app e usarla offline.",
-    "reset": "Azzera i progressi", "resetConfirm": "Tutti i progressi e il profilo verranno eliminati. Sei sicuro?"
+  "trim": {
+   "cap": "Regolazione della vela",
+   "wind": "Angolo del vento",
+   "sheet": "Scotta (angolo del boma)",
+   "state": {
+    "luff": {
+     "n": "Sfasciamento",
+     "d": "La scotta è troppo lasca: la vela non si gonfia e sbatte. Cazzala."
+    },
+    "good": {
+     "n": "Regolazione perfetta",
+     "d": "La vela è piena e i filetti scorrono dritti. Velocità massima."
+    },
+    "over": {
+     "n": "Troppo cazzata",
+     "d": "La scotta è troppo tesa: il flusso si stacca, la barca sbanda e rallenta. Lasca."
+    }
+   }
   },
-  "d": {
-    "parts": {
-      "cap": "Esplora la barca", "hint": "Tocca i punti.",
-      "items": {
-        "bow": { "n": "Prua", "d": "La parte anteriore della barca, la prima a incontrare l’acqua." },
-        "stern": { "n": "Poppa", "d": "La parte posteriore della barca." },
-        "hull": { "n": "Scafo", "d": "Il corpo principale della barca, con la cabina all’interno. Il bordo superiore è il capodibanda." },
-        "keel": { "n": "Chiglia", "d": "L’aletta pesante sommersa: tiene la barca dritta e contrasta lo scarroccio." },
-        "rudder": { "n": "Timone", "d": "La pala sommersa che cambia la direzione della barca." },
-        "tiller": { "n": "Barra", "d": "La leva che comanda il timone. Spingila a sinistra e la barca gira a destra!" },
-        "mast": { "n": "Albero", "d": "L’asta verticale che porta le vele, sostenuta da stralli e sartie." },
-        "boom": { "n": "Boma", "d": "L’asta orizzontale che tiene il bordo inferiore della randa. Attenzione alla testa!" },
-        "mainsail": { "n": "Randa", "d": "La grande vela dietro l’albero; il motore principale della barca." },
-        "jib": { "n": "Fiocco", "d": "La vela triangolare davanti all’albero, fissata allo strallo." },
-        "cockpit": { "n": "Pozzetto", "d": "La zona incassata dove si siede, vicino a timone e scotte." }
-      }
+  "sides": {
+   "cap": "Luci di navigazione",
+   "port": "SINISTRA",
+   "stbd": "DRITTA",
+   "slider": "Posizione dell’osservatore (rispetto alla barca)",
+   "lRed": "Rosso",
+   "lGreen": "Verde",
+   "lMast": "Testa d’albero (bianca)",
+   "lStern": "Poppa (bianca)",
+   "msg": {
+    "both": "Rosso e verde insieme: la barca ti viene dritta incontro!",
+    "red": "Solo rosso: la barca ti mostra il suo lato sinistro.",
+    "green": "Solo verde: la barca ti mostra il suo lato destro.",
+    "stern": "Solo la luce bianca di poppa: la barca si sta allontanando."
+   }
+  },
+  "row": {
+   "cap": "Precedenza",
+   "give": "Dai precedenza",
+   "stand": "Mantieni la rotta",
+   "sc": {
+    "tack": {
+     "n": "Mure opposte",
+     "d": "La barca con mure a sinistra (A) dà precedenza a quella con mure a dritta (B). Chi riceve il vento da dritta mantiene la rotta."
     },
     "wind": {
-      "cap": "Vento e andature", "nogo": "ZONA VIETATA", "wind": "Vento", "slider": "Angolo della barca rispetto al vento", "port": "Mure a sinistra", "stbd": "Mure a dritta", "speed": "Velocità relativa",
-      "pos": {
-        "nogo": { "n": "Zona vietata", "d": "Sei troppo vicino al vento; le vele sbattono e la barca si ferma. Poggia." },
-        "closehauled": { "n": "Bolina", "d": "Il più vicino possibile al vento. Scotte cazzate, la barca sbanda, velocità media." },
-        "closereach": { "n": "Lasco stretto", "d": "Vicino al vento ma comodo. Scotte ancora piuttosto cazzate; la velocità sale." },
-        "beam": { "n": "Traverso", "d": "Vento esattamente dal lato. Veloce e facile; vele a metà." },
-        "broad": { "n": "Lasco largo", "d": "Vento da dietro al traverso. Una delle andature più veloci e comode." },
-        "run": { "n": "Poppa", "d": "Vento esattamente da dietro. Vele tutte aperte; attenzione all’abbattuta involontaria." }
-      }
+     "n": "Stesse mure",
+     "d": "Con le stesse mure, la barca sopravvento (A) dà precedenza a quella sottovento (B)."
     },
-    "trim": {
-      "cap": "Regolazione della vela", "wind": "Angolo del vento", "sheet": "Scotta (angolo del boma)",
-      "state": {
-        "luff": { "n": "Sfasciamento", "d": "La scotta è troppo lasca: la vela non si gonfia e sbatte. Cazzala." },
-        "good": { "n": "Regolazione perfetta", "d": "La vela è piena e i filetti scorrono dritti. Velocità massima." },
-        "over": { "n": "Troppo cazzata", "d": "La scotta è troppo tesa: il flusso si stacca, la barca sbanda e rallenta. Lasca." }
-      }
+    "over": {
+     "n": "Sorpasso",
+     "d": "La barca che arriva da dietro (A) dà precedenza a quella davanti (B)."
     },
-    "sides": {
-      "cap": "Luci di navigazione", "port": "SINISTRA", "stbd": "DRITTA", "slider": "Posizione dell’osservatore (rispetto alla barca)",
-      "lRed": "Rosso", "lGreen": "Verde", "lMast": "Testa d’albero (bianca)", "lStern": "Poppa (bianca)",
-      "msg": {
-        "both": "Rosso e verde insieme: la barca ti viene dritta incontro!",
-        "red": "Solo rosso: la barca ti mostra il suo lato sinistro.",
-        "green": "Solo verde: la barca ti mostra il suo lato destro.",
-        "stern": "Solo la luce bianca di poppa: la barca si sta allontanando."
-      }
+    "power": {
+     "n": "Motore contro vela",
+     "d": "La barca a motore (B) dà precedenza alla barca a vela (A)."
+    }
+   }
+  },
+  "safety": {
+   "cap": "Chiamate radio",
+   "hint": "Tocca le carte per leggere.",
+   "items": {
+    "mayday": {
+     "n": "MAYDAY — pericolo di vita",
+     "when": "Affondamento, incendio, uomo a mare: la vita è in pericolo.",
+     "say": "Mayday, Mayday, Mayday. Qui Hey Sailor, Hey Sailor, Hey Sailor. La mia posizione è… Uomo a mare, quattro persone a bordo."
     },
-    "row": {
-      "cap": "Precedenza", "give": "Dai precedenza", "stand": "Mantieni la rotta",
-      "sc": {
-        "tack": { "n": "Mure opposte", "d": "La barca con mure a sinistra (A) dà precedenza a quella con mure a dritta (B). Chi riceve il vento da dritta mantiene la rotta." },
-        "wind": { "n": "Stesse mure", "d": "Con le stesse mure, la barca sopravvento (A) dà precedenza a quella sottovento (B)." },
-        "over": { "n": "Sorpasso", "d": "La barca che arriva da dietro (A) dà precedenza a quella davanti (B)." },
-        "power": { "n": "Motore contro vela", "d": "La barca a motore (B) dà precedenza alla barca a vela (A)." }
-      }
+    "panpan": {
+     "n": "PAN-PAN — urgenza",
+     "when": "Urgente ma senza pericolo di vita: avaria al motore, deriva.",
+     "say": "Pan-pan, pan-pan, pan-pan. Qui Hey Sailor. Motore in avaria, sto andando alla deriva. Richiedo assistenza."
+    },
+    "securite": {
+     "n": "SÉCURITÉ — avviso di sicurezza",
+     "when": "Informazioni per la sicurezza della navigazione: oggetto galleggiante, avviso meteo.",
+     "say": "Sécurité, sécurité, sécurité. Qui Hey Sailor. Tronco galleggiante sulla mia rotta."
+    }
+   }
+  },
+  "weather": {
+   "cap": "Scala Beaufort",
+   "slider": "Beaufort",
+   "kn": "nodi",
+   "a1": "Ottimo per imparare!",
+   "a2": "Piacevole, ma con attenzione.",
+   "a3": "Prendi i terzaroli; serve esperienza.",
+   "a4": "Principianti: restate in porto.",
+   "bf": {
+    "0": {
+     "n": "Calma",
+     "s": "Il mare è liscio come uno specchio."
+    },
+    "1": {
+     "n": "Bava di vento",
+     "s": "Piccole increspature a scaglie."
+    },
+    "2": {
+     "n": "Brezza leggera",
+     "s": "Piccole onde, le creste non frangono."
+    },
+    "3": {
+     "n": "Brezza tesa",
+     "s": "Qualche cavallone bianco."
+    },
+    "4": {
+     "n": "Vento moderato",
+     "s": "Frequenti creste bianche."
+    },
+    "5": {
+     "n": "Vento teso",
+     "s": "Onde moderate e lunghe, molta schiuma."
+    },
+    "6": {
+     "n": "Vento fresco",
+     "s": "Onde grandi, schiuma ovunque."
+    },
+    "7": {
+     "n": "Vento forte",
+     "s": "Il mare si ingrossa, la schiuma corre a strisce."
+    },
+    "8": {
+     "n": "Burrasca",
+     "s": "Onde alte, spruzzi trasportati dal vento."
+    }
+   }
+  }
+ },
+ "g": {
+  "hull": {
+   "t": "Scafo",
+   "d": "Il corpo principale della barca, che sta in acqua e ospita gli spazi di vita."
+  },
+  "bow": {
+   "t": "Prua",
+   "d": "L’estremità anteriore della barca."
+  },
+  "stern": {
+   "t": "Poppa",
+   "d": "L’estremità posteriore della barca."
+  },
+  "port": {
+   "t": "Babordo (sinistra)",
+   "d": "Il lato sinistro guardando verso prua; luce rossa."
+  },
+  "starboard": {
+   "t": "Tribordo (dritta)",
+   "d": "Il lato destro guardando verso prua; luce verde."
+  },
+  "keel": {
+   "t": "Chiglia",
+   "d": "L’aletta pesante sotto la barca; evita il ribaltamento e lo scarroccio."
+  },
+  "rudder": {
+   "t": "Timone",
+   "d": "La pala mobile sommersa che cambia la direzione della barca."
+  },
+  "tiller": {
+   "t": "Barra",
+   "d": "La lunga leva che comanda il timone."
+  },
+  "mast": {
+   "t": "Albero",
+   "d": "L’asta verticale che porta le vele."
+  },
+  "boom": {
+   "t": "Boma",
+   "d": "L’asta orizzontale che tiene il bordo inferiore della randa."
+  },
+  "mainsail": {
+   "t": "Randa",
+   "d": "La grande vela dietro l’albero."
+  },
+  "jib": {
+   "t": "Fiocco",
+   "d": "La vela triangolare davanti all’albero, fissata allo strallo."
+  },
+  "halyard": {
+   "t": "Drizza",
+   "d": "Una cima usata per issare una vela."
+  },
+  "sheet": {
+   "t": "Scotta",
+   "d": "Una cima usata per regolare una vela."
+  },
+  "winch": {
+   "t": "Winch",
+   "d": "Un tamburo usato per tirare una cima con grande forza."
+  },
+  "cleat": {
+   "t": "Galloccia",
+   "d": "Un accessorio su cui si fissa una cima."
+  },
+  "fender": {
+   "t": "Parabordo",
+   "d": "Un paracolpi gonfiabile che protegge la barca dalla banchina o da altre barche."
+  },
+  "windward": {
+   "t": "Sopravvento",
+   "d": "Il lato da cui arriva il vento."
+  },
+  "leeward": {
+   "t": "Sottovento",
+   "d": "Il lato riparato, opposto al vento."
+  },
+  "tack": {
+   "t": "Virata",
+   "d": "Cambiare direzione facendo passare la prua nel vento. Le mure sono il lato da cui arriva il vento."
+  },
+  "jibe": {
+   "t": "Abbattuta",
+   "d": "Cambiare direzione facendo passare la poppa nel vento; il boma passa dall’altra parte."
+  },
+  "closehauled": {
+   "t": "Bolina",
+   "d": "Navigare il più vicino possibile al vento (circa 45°)."
+  },
+  "beamreach": {
+   "t": "Traverso",
+   "d": "Navigare con il vento esattamente di lato (circa 90°)."
+  },
+  "broadreach": {
+   "t": "Lasco",
+   "d": "Navigare con il vento da dietro al traverso."
+  },
+  "run": {
+   "t": "Poppa (andatura)",
+   "d": "Navigare con il vento esattamente da dietro."
+  },
+  "nogo": {
+   "t": "Zona vietata",
+   "d": "Angoli più stretti di circa 45° rispetto al vento, dove le vele non si gonfiano."
+  },
+  "apparent": {
+   "t": "Vento apparente",
+   "d": "Il vento percepito a bordo: vento reale combinato con il vento generato dalla velocità della barca."
+  },
+  "trueWind": {
+   "t": "Vento reale",
+   "d": "Il vento percepito in un punto fisso."
+  },
+  "heel": {
+   "t": "Sbandamento",
+   "d": "L’inclinazione laterale della barca causata dal vento."
+  },
+  "luff": {
+   "t": "Sfasciamento",
+   "d": "Una vela che sbatte invece di gonfiarsi; scotta troppo lasca o rotta troppo vicina al vento."
+  },
+  "reef": {
+   "t": "Terzaroli",
+   "d": "Ridurre la superficie velica, con vento forte."
+  },
+  "telltale": {
+   "t": "Filetto",
+   "d": "Un piccolo nastro sulla vela che mostra il flusso dell’aria."
+  },
+  "knot": {
+   "t": "Nodo (velocità)",
+   "d": "Unità di velocità: un miglio nautico all’ora (circa 1,85 km/h)."
+  },
+  "beaufort": {
+   "t": "Scala Beaufort",
+   "d": "Una scala da 0 a 12 della forza del vento."
+  },
+  "helm": {
+   "t": "Timoneria",
+   "d": "La postazione di guida e la persona che governa."
+  },
+  "mooring": {
+   "t": "Ormeggio",
+   "d": "Fissare la barca a una banchina o a una boa con cime."
+  },
+  "anchor": {
+   "t": "Ancora",
+   "d": "Un attrezzo pesante che trattiene la barca sul fondo."
+  },
+  "lifejacket": {
+   "t": "Giubbotto di salvataggio",
+   "d": "Un giubbotto che ti tiene a galla in acqua."
+  },
+  "mob": {
+   "t": "Uomo a mare (MOB)",
+   "d": "Qualcuno è caduto in acqua; richiede una manovra urgente."
+  },
+  "mayday": {
+   "t": "Mayday",
+   "d": "La chiamata radio di soccorso per pericolo di vita."
+  },
+  "bearing": {
+   "t": "Rilevamento",
+   "d": "La direzione verso un punto, in gradi."
+  },
+  "gust": {
+   "t": "Raffica",
+   "d": "Un aumento improvviso e breve della velocità del vento."
+  }
+ },
+ "l2": {
+  "intro": "6 nodi marinari essenziali. Impara ognuno passo dopo passo, ruotalo in 3D e poi riconoscilo nel test.",
+  "knots": "Nodi",
+  "progress": "{{n}}/6 nodi fatti",
+  "testCard": {
+   "title": "Test di riconoscimento",
+   "desc": "Scegli il nodo giusto tra 5 opzioni; se indovini il nodo è completato."
+  },
+  "page": {
+   "use": "A cosa serve?",
+   "steps": "Passaggi",
+   "finished": "Finito",
+   "viewer": "Vista 3D",
+   "drag": "Trascina per ruotare, pizzica o scorri per ingrandire.",
+   "play": "Riproduci",
+   "pause": "Pausa",
+   "back": "Passo precedente",
+   "next": "Passo successivo",
+   "restart": "Ricomincia",
+   "stepOf": "Passo {{n}}/{{total}}",
+   "done": "Fatto",
+   "tryTest": "Vai al test di riconoscimento",
+   "fin": "Fine"
+  },
+  "test": {
+   "q": "Che nodo è questo?",
+   "right": "Giusto! Nodo completato.",
+   "wrong": "Non proprio. Era: {{name}}. Questo nodo tornerà.",
+   "left": "Restano: {{n}}",
+   "next": "Avanti",
+   "allDone": "Hai completato tutti e 6 i nodi!",
+   "unlocked": "Livello 3 — Simulatore 3D sbloccato.",
+   "toMap": "Torna alla mappa",
+   "empty": "Tutti i nodi sono fatti. Rivedi le pagine dei nodi per esercitarti."
+  },
+  "k": {
+   "bowline": {
+    "n": "Gassa d’amante",
+    "use": "Fa un anello fisso che non scorre e si scioglie facilmente anche dopo essere stato in tensione. Serve a fissare una scotta o una cima a un anello, una galloccia o un palo.",
+    "s": [
+     "Fai un piccolo occhio (il buco) nella parte fissa, con il capo libero sopra.",
+     "Passa il capo libero attraverso l’occhio dal basso (il coniglio esce dalla tana).",
+     "Porta il capo dietro la parte fissa (il coniglio gira intorno all’albero).",
+     "Rimetti il capo nello stesso buco verso il basso (il coniglio rientra nella tana).",
+     "Tira il capo e la parte fissa insieme per stringere. Tiene, ma si scioglie facilmente."
+    ],
+    "tip": "Il coniglio esce dalla tana, gira intorno all’albero e rientra nella tana."
+   },
+   "clovehitch": {
+    "n": "Nodo parlato",
+    "use": "Fissa rapidamente una cima a un palo, una galloccia o una battagliola; facile da regolare. Ottimo per appendere i parabordi.",
+    "s": [
+     "Passa la cima verso l’alto davanti al palo.",
+     "Giraci dietro e riportala davanti.",
+     "Incrocia il secondo giro sopra il primo (appare una X).",
+     "Passa ancora dietro e lascia il capo libero.",
+     "Tira i due capi per stringere; i due giri si bloccano a vicenda."
+    ],
+    "tip": "Davanti devi vedere una X."
+   },
+   "reefknot": {
+    "n": "Nodo piano",
+    "use": "Unisce due cime o i due capi della stessa cima; serve a legare le matafioni quando si prende un terzarolo. Non affidabile sotto carichi forti.",
+    "s": [
+     "Fai un gancio (seno) con il capo della prima cima.",
+     "Passa la seconda cima nel primo gancio.",
+     "Riporta la seconda cima sotto il primo gancio così i ganci si agganciano.",
+     "I due ganci sono bloccati; i capi restano a coppie su ciascun lato.",
+     "Tira i quattro capi per stringere. Deve risultare piatto e simmetrico."
+    ],
+    "tip": "Destra su sinistra, sinistra su destra: due mezzi nodi opposti."
+   },
+   "sheetbend": {
+    "n": "Nodo di bandiera",
+    "use": "Unisce due cime di diverso spessore, per esempio una scotta all’angolo di mura di un fiocco.",
+    "s": [
+     "Fai un seno con la cima più grossa.",
+     "Porta il capo della cima sottile accanto al seno.",
+     "Passa la cima sottile attraverso il seno dal basso.",
+     "Girala dietro entrambi i rami del seno.",
+     "Infilala sotto se stessa e stringi; i due capi devono stare dallo stesso lato."
+    ],
+    "tip": "La cima sottile avvolge il seno di quella grossa."
+   },
+   "doublebowline": {
+    "n": "Gassa d’amante doppia",
+    "use": "Una gassa con l’occhio raddoppiato: più robusta, e il carico si distribuisce meglio sull’anello.",
+    "s": [
+     "Fai un piccolo occhio nella parte fissa.",
+     "Fai due giri per raddoppiare l’occhio, poi passa il capo attraverso l’occhio.",
+     "Porta il capo dietro la parte fissa.",
+     "Rimetti il capo nello stesso buco verso il basso.",
+     "Stringi: il doppio giro rende l’occhio più robusto."
+    ],
+    "tip": "Si fa come una gassa; l’unica differenza è che l’occhio ha due giri."
+   },
+   "figure8": {
+    "n": "Nodo savoia (a otto)",
+    "use": "Un nodo d’arresto fatto all’estremità di una cima perché non scappi da una puleggia o da un passacavi. Facile da sciogliere.",
+    "s": [
+     "Fai un occhio con il capo della cima.",
+     "Porta il capo dietro la parte fissa.",
+     "Portalo davanti e passalo nell’occhio.",
+     "Deve sembrare un 8; tira il capo nell’occhio.",
+     "Stringi: un nodo a otto che si scioglie facilmente."
+    ],
+    "tip": "Il nome viene dalla forma: un «8»."
+   }
+  }
+ },
+ "l3": {
+  "loading": "Preparo il mare…",
+  "hub": {
+   "intro": "Governa uno sloop di 10 m con fisica realistica: prima prepara la barca, poi naviga libero per sentire il vento e la regolazione delle vele.",
+   "prepDesc": "Lista di controllo prima della partenza",
+   "free": "Navigazione libera",
+   "freeDesc": "Leggi il vento, regola le scotte, timona.",
+   "freeLocked": "Prima prepara la barca",
+   "academy": "Accademia di vela",
+   "academySoon": "Lezioni con istruttore e certificato – in arrivo",
+   "academyDesc": "6 lezioni con istruttore, un esame di ormeggio e un certificato"
+  },
+  "prep": {
+   "title": "Prepara la barca",
+   "intro": "La barca non può muoversi finché la lista non è completa. Tocca ogni voce dopo averla controllata.",
+   "remaining": "Restano {{n}} voci",
+   "allDone": "La barca è pronta, buon vento!",
+   "goSail": "Esci in mare",
+   "items": {
+    "weather": {
+     "t": "Meteo e previsione del vento",
+     "d": "Controlla che forza, direzione del vento e stato del mare siano adatti."
+    },
+    "crew": {
+     "t": "Briefing dell’equipaggio",
+     "d": "Tutti conoscono il proprio compito, il piano d’emergenza e la manovra uomo a mare."
+    },
+    "lifejackets": {
+     "t": "Giubbotti di salvataggio",
+     "d": "Tutti indossano il giubbotto; controlla fibbie e cerniere."
+    },
+    "engine": {
+     "t": "Motore e carburante",
+     "d": "Controlla il livello del carburante, l’acqua di raffreddamento e l’avviamento."
+    },
+    "halyard": {
+     "t": "Drizze di randa e fiocco",
+     "d": "Togli il copri-vela; drizze agganciate e pronte a issare."
+    },
+    "sheets": {
+     "t": "Scotte e manovre",
+     "d": "Scotte ben passate nei bozzelli, nodi d’arresto in fondo, nessun groviglio."
+    },
+    "fenders": {
+     "t": "Ritira i parabordi",
+     "d": "Parabordi rientrati e fissati bene."
+    },
+    "radio": {
+     "t": "Radio VHF",
+     "d": "Radio accesa, in ascolto sul canale 16."
     },
     "safety": {
-      "cap": "Chiamate radio", "hint": "Tocca le carte per leggere.",
-      "items": {
-        "mayday": { "n": "MAYDAY — pericolo di vita", "when": "Affondamento, incendio, uomo a mare: la vita è in pericolo.", "say": "Mayday, Mayday, Mayday. Qui Hey Sailor, Hey Sailor, Hey Sailor. La mia posizione è… Uomo a mare, quattro persone a bordo." },
-        "panpan": { "n": "PAN-PAN — urgenza", "when": "Urgente ma senza pericolo di vita: avaria al motore, deriva.", "say": "Pan-pan, pan-pan, pan-pan. Qui Hey Sailor. Motore in avaria, sto andando alla deriva. Richiedo assistenza." },
-        "securite": { "n": "SÉCURITÉ — avviso di sicurezza", "when": "Informazioni per la sicurezza della navigazione: oggetto galleggiante, avviso meteo.", "say": "Sécurité, sécurité, sécurité. Qui Hey Sailor. Tronco galleggiante sulla mia rotta." }
-      }
+     "t": "Dotazioni di sicurezza",
+     "d": "Salvagente, razzi, cassetta di pronto soccorso e ancora al loro posto."
     },
-    "weather": {
-      "cap": "Scala Beaufort", "slider": "Beaufort", "kn": "nodi",
-      "a1": "Ottimo per imparare!", "a2": "Piacevole, ma con attenzione.", "a3": "Prendi i terzaroli; serve esperienza.", "a4": "Principianti: restate in porto.",
-      "bf": {
-        "0": { "n": "Calma", "s": "Il mare è liscio come uno specchio." },
-        "1": { "n": "Bava di vento", "s": "Piccole increspature a scaglie." },
-        "2": { "n": "Brezza leggera", "s": "Piccole onde, le creste non frangono." },
-        "3": { "n": "Brezza tesa", "s": "Qualche cavallone bianco." },
-        "4": { "n": "Vento moderato", "s": "Frequenti creste bianche." },
-        "5": { "n": "Vento teso", "s": "Onde moderate e lunghe, molta schiuma." },
-        "6": { "n": "Vento fresco", "s": "Onde grandi, schiuma ovunque." },
-        "7": { "n": "Vento forte", "s": "Il mare si ingrossa, la schiuma corre a strisce." },
-        "8": { "n": "Burrasca", "s": "Onde alte, spruzzi trasportati dal vento." }
-      }
+    "lines": {
+     "t": "Molla gli ormeggi",
+     "d": "Sciogli le cime in ordine e allontanati dal pontile tenendo conto di vento e corrente."
     }
+   }
   },
-  "g": {
-    "hull": { "t": "Scafo", "d": "Il corpo principale della barca, che sta in acqua e ospita gli spazi di vita." },
-    "bow": { "t": "Prua", "d": "L’estremità anteriore della barca." },
-    "stern": { "t": "Poppa", "d": "L’estremità posteriore della barca." },
-    "port": { "t": "Babordo (sinistra)", "d": "Il lato sinistro guardando verso prua; luce rossa." },
-    "starboard": { "t": "Tribordo (dritta)", "d": "Il lato destro guardando verso prua; luce verde." },
-    "keel": { "t": "Chiglia", "d": "L’aletta pesante sotto la barca; evita il ribaltamento e lo scarroccio." },
-    "rudder": { "t": "Timone", "d": "La pala mobile sommersa che cambia la direzione della barca." },
-    "tiller": { "t": "Barra", "d": "La lunga leva che comanda il timone." },
-    "mast": { "t": "Albero", "d": "L’asta verticale che porta le vele." },
-    "boom": { "t": "Boma", "d": "L’asta orizzontale che tiene il bordo inferiore della randa." },
-    "mainsail": { "t": "Randa", "d": "La grande vela dietro l’albero." },
-    "jib": { "t": "Fiocco", "d": "La vela triangolare davanti all’albero, fissata allo strallo." },
-    "halyard": { "t": "Drizza", "d": "Una cima usata per issare una vela." },
-    "sheet": { "t": "Scotta", "d": "Una cima usata per regolare una vela." },
-    "winch": { "t": "Winch", "d": "Un tamburo usato per tirare una cima con grande forza." },
-    "cleat": { "t": "Galloccia", "d": "Un accessorio su cui si fissa una cima." },
-    "fender": { "t": "Parabordo", "d": "Un paracolpi gonfiabile che protegge la barca dalla banchina o da altre barche." },
-    "windward": { "t": "Sopravvento", "d": "Il lato da cui arriva il vento." },
-    "leeward": { "t": "Sottovento", "d": "Il lato riparato, opposto al vento." },
-    "tack": { "t": "Virata", "d": "Cambiare direzione facendo passare la prua nel vento. Le mure sono il lato da cui arriva il vento." },
-    "jibe": { "t": "Abbattuta", "d": "Cambiare direzione facendo passare la poppa nel vento; il boma passa dall’altra parte." },
-    "closehauled": { "t": "Bolina", "d": "Navigare il più vicino possibile al vento (circa 45°)." },
-    "beamreach": { "t": "Traverso", "d": "Navigare con il vento esattamente di lato (circa 90°)." },
-    "broadreach": { "t": "Lasco", "d": "Navigare con il vento da dietro al traverso." },
-    "run": { "t": "Poppa (andatura)", "d": "Navigare con il vento esattamente da dietro." },
-    "nogo": { "t": "Zona vietata", "d": "Angoli più stretti di circa 45° rispetto al vento, dove le vele non si gonfiano." },
-    "apparent": { "t": "Vento apparente", "d": "Il vento percepito a bordo: vento reale combinato con il vento generato dalla velocità della barca." },
-    "trueWind": { "t": "Vento reale", "d": "Il vento percepito in un punto fisso." },
-    "heel": { "t": "Sbandamento", "d": "L’inclinazione laterale della barca causata dal vento." },
-    "luff": { "t": "Sfasciamento", "d": "Una vela che sbatte invece di gonfiarsi; scotta troppo lasca o rotta troppo vicina al vento." },
-    "reef": { "t": "Terzaroli", "d": "Ridurre la superficie velica, con vento forte." },
-    "telltale": { "t": "Filetto", "d": "Un piccolo nastro sulla vela che mostra il flusso dell’aria." },
-    "knot": { "t": "Nodo (velocità)", "d": "Unità di velocità: un miglio nautico all’ora (circa 1,85 km/h)." },
-    "beaufort": { "t": "Scala Beaufort", "d": "Una scala da 0 a 12 della forza del vento." },
-    "helm": { "t": "Timoneria", "d": "La postazione di guida e la persona che governa." },
-    "mooring": { "t": "Ormeggio", "d": "Fissare la barca a una banchina o a una boa con cime." },
-    "anchor": { "t": "Ancora", "d": "Un attrezzo pesante che trattiene la barca sul fondo." },
-    "lifejacket": { "t": "Giubbotto di salvataggio", "d": "Un giubbotto che ti tiene a galla in acqua." },
-    "mob": { "t": "Uomo a mare (MOB)", "d": "Qualcuno è caduto in acqua; richiede una manovra urgente." },
-    "mayday": { "t": "Mayday", "d": "La chiamata radio di soccorso per pericolo di vita." },
-    "bearing": { "t": "Rilevamento", "d": "La direzione verso un punto, in gradi." },
-    "gust": { "t": "Raffica", "d": "Un aumento improvviso e breve della velocità del vento." }
+  "cantMove": {
+   "title": "Questa barca non può muoversi",
+   "text": "Prima prepara la barca. Voci mancanti:",
+   "go": "Vai alla lista"
+  },
+  "hud": {
+   "trueWind": "Vento reale",
+   "appWind": "Vento apparente",
+   "speed": "Velocità",
+   "kt": "nodi",
+   "heading": "Rotta",
+   "heel": "Sbandamento",
+   "trim": "Regolazione"
+  },
+  "pos": {
+   "nogo": "Prua al vento",
+   "closehauled": "Di bolina",
+   "closereach": "Bolina larga",
+   "beam": "Al traverso",
+   "broad": "Gran lasco",
+   "run": "In poppa"
+  },
+  "tip": {
+   "ok": "Buona regolazione",
+   "nogo": "Prua al vento! Poggia",
+   "luff": "La vela sbatte: cazza",
+   "over": "Regolazione poco efficace: sistema le scotte"
+  },
+  "ctl": {
+   "rudder": "Timone",
+   "port": "Sinistra",
+   "stbd": "Dritta",
+   "main": "Scotta randa",
+   "jib": "Scotta fiocco",
+   "throttle": "Gas",
+   "motor": "Motore",
+   "easy": "Modalità facile",
+   "view": "Vista",
+   "chase": "Dietro",
+   "helm": "Timone",
+   "top": "Dall’alto"
+  },
+  "academy": {
+   "intro": "In ogni lezione prima mostra l’istruttore, poi provi tu. Supera tutte e 6 le lezioni per sbloccare l’esame di ormeggio.",
+   "progress": "{{n}}/{{total}} lezioni fatte",
+   "final": "Esame",
+   "dockLocked": "Completa prima le 6 lezioni",
+   "helm": {
+    "title": "Timone",
+    "sub": "Girare e tenere la rotta",
+    "goal": "Timone a dritta: la prua gira a destra; a sinistra: gira a sinistra. Cambia rotta e mantieni la nuova.",
+    "demo": [
+     "Il timone governa la barca. Prima tengo la rotta ferma.",
+     "Giro a dritta (destra): la prua va a destra. Rotta obiettivo 130°.",
+     "Ora a sinistra: rotta obiettivo 60°.",
+     "Quando lascio il timone la barca tiene la rotta. Bastano piccole correzioni."
+    ],
+    "goals": [
+     "Vai a rotta 130° e tienila 3 s",
+     "Vai a rotta 60° e tienila 3 s",
+     "Vai a rotta 90° e tienila 3 s"
+    ],
+    "hints": {
+     "stbd": "Gira il timone a dritta (destra).",
+     "port": "Gira il timone a sinistra.",
+     "hold": "Bene, mantieni la rotta!"
+    }
+   },
+   "trim": {
+    "title": "Regolazione delle vele",
+    "sub": "Regolare le vele con le scotte",
+    "goal": "La rotta è fissa; regoli la scotta della randa e del fiocco. Cazza una vela che sbatte, ma senza esagerare.",
+    "demo": [
+     "Le vele sono lasche: sbattono e la barca è lenta.",
+     "Cazzo: lo sbattimento si ferma.",
+     "Con la regolazione giusta la barra diventa verde e la velocità sale. Troppo cazzate, la vela perde portanza."
+    ],
+    "goals": [
+     "Fai smettere di sbattere le vele",
+     "Tieni la regolazione sopra il 90% per 5 s"
+    ],
+    "hints": {
+     "luff": "La vela sbatte: cazza.",
+     "tight": "Troppo cazzata: lasca un po’.",
+     "tune": "Punta al segno verde; affina.",
+     "hold": "Perfetto, tienila!"
+    }
+   },
+   "tack": {
+    "title": "Virata",
+    "sub": "Passare la prua nel vento per cambiare mura",
+    "goal": "Di bolina, porta il timone verso il vento, passa la prua nel vento e riprendi velocità sulla nuova mura.",
+    "demo": [
+     "Sono di bolina. Pronti a virare? Viriamo!",
+     "Giro verso il vento; le vele sbattono mentre la prua passa.",
+     "Sulla nuova mura regolo le scotte e la velocità risale."
+    ],
+    "goals": [
+     "Naviga di bolina (45–70°)",
+     "Passa la prua nel vento (vira)",
+     "Supera 3 nodi sulla nuova mura"
+    ],
+    "hints": {
+     "hold": "Preparati; gira il timone verso il vento.",
+     "close": "Naviga a 45–70° dal vento: di bolina.",
+     "turn": "Continua a girare verso il vento.",
+     "irons": "Sei bloccato col vento in prua: continua a girare verso la nuova mura.",
+     "trim": "Regola le scotte per riprendere velocità."
+    }
+   },
+   "jibe": {
+    "title": "Strambata",
+    "sub": "Passare la poppa nel vento per cambiare mura",
+    "goal": "In poppa il boma passa di colpo dall’altra parte. Prima cazza, poi gira, poi lasca sulla nuova mura.",
+    "demo": [
+     "Prima della strambata cazzo: il boma viene al centro e il passaggio è più dolce.",
+     "Giro; quando la poppa passa nel vento il boma attraversa.",
+     "Sulla nuova mura lasco di nuovo la scotta."
+    ],
+    "goals": [
+     "Cazza (boma al centro)",
+     "Stramba",
+     "Mantieni dolce il passaggio del boma"
+    ],
+    "hints": {
+     "sheet": "Prima cazza la scotta della randa!",
+     "turn": "Ora gira per strambare.",
+     "hard": "Passaggio brusco; la prossima volta cazza prima.",
+     "ok": "Una strambata morbida!"
+    }
+   },
+   "upwind": {
+    "title": "Sopravvento / sottovento",
+    "sub": "Bordeggiare di bolina, ampie andature sottovento",
+    "goal": "Raggiungi la boa sopravvento virando, poi torna alla boa sottovento.",
+    "demo": [
+     "Non posso andare dritto nel vento: navigo di bolina, appena fuori dalla zona vietata.",
+     "Per avanzare bordeggio virando.",
+     "Sulla nuova mura continuo di bolina.",
+     "Sottovento poggio al gran lasco: scotte lasche, velocità alta."
+    ],
+    "goals": [
+     "Raggiungi la boa sopravvento (rossa)",
+     "Raggiungi la boa sottovento (gialla)"
+    ],
+    "hints": {
+     "beat": "La boa è sopravvento: bordeggia di bolina e vira.",
+     "run": "Poggia ampiamente; lasca le scotte.",
+     "reach": "Vai dritto alla boa; regola le scotte."
+    }
+   },
+   "mob": {
+    "title": "Uomo a mare",
+    "sub": "Inversione rapida e avvicinamento sicuro",
+    "goal": "Qualcuno è caduto in acqua. Torna indietro, avvicinati, lasca le scotte per togliere velocità e fermati accanto.",
+    "demo": [
+     "Uomo a mare! Grido «Uomo a mare!» e non lo perdo d’occhio.",
+     "Giro la barca e scelgo un angolo d’avvicinamento in base al vento.",
+     "Nell’ultimo tratto lasco le scotte: la velocità cala e mi fermo accanto."
+    ],
+    "goals": [
+     "Uomo a mare: inverti la rotta",
+     "Avvicinati entro 30 m",
+     "Fermati entro 6 m, sotto 1,5 nodi"
+    ],
+    "hints": {
+     "wait": "Continua a navigare… (ti avviseremo quando qualcuno cade)",
+     "beat": "La rotta verso di lui è controvento: bordeggia.",
+     "turn": "Porta la prua verso di lui.",
+     "ease": "Troppo veloce! Lasca le scotte e rallenta.",
+     "approach": "Avvicinati, lasca le scotte e fermati accanto."
+    }
+   },
+   "dock": {
+    "title": "Attracco e ormeggio",
+    "sub": "Esame: accosta e ormeggia",
+    "goal": "A motore, accosta parallelo all’area verde e fermati. Poi scegli il nodo giusto per ogni cima.",
+    "demo": [
+     "Mi avvicino al pontile a motore; vele ammainate, gas leggero.",
+     "Arrivo parallelo e riduco la velocità col gas; mi fermerò nell’area verde.",
+     "Fermo. Ora si legano le cime."
+    ],
+    "goals": [
+     "Avvicinati entro 25 m all’area verde",
+     "Arriva parallelo (entro 20°)",
+     "Resta sotto 0,8 nodi per 3 s"
+    ],
+    "hints": {
+     "approach": "Dai gas e punta all’area verde.",
+     "slow": "Rallenta: taglia il gas, usa la retromarcia se serve.",
+     "align": "Mettiti parallelo al pontile (90° o 270°).",
+     "brake": "Ancora troppo veloce: retromarcia.",
+     "hold": "Ottimo, tienila!"
+    }
+   }
+  },
+  "les": {
+   "lesson": "Lezione",
+   "watch": "Guarda l’istruttore",
+   "skipTry": "Salta la demo, provo io",
+   "skip": "Salta",
+   "yourTurn": "Tocca a te!",
+   "yourTurnText": "Prova quello che hai visto. Gli obiettivi sono in alto.",
+   "try": "Provo io",
+   "again": "Rivedi la demo",
+   "passed": "Lezione completata!",
+   "failed": "Serve ancora un po’ di pratica",
+   "passText": "Servivano almeno il {{n}}%: superata.",
+   "failText": "Servono almeno il {{n}}% per superarla. Riprova!",
+   "retry": "Riprova",
+   "next": "Lezione successiva",
+   "backList": "Torna alle lezioni",
+   "cert": "Vedi il certificato",
+   "instructor": "Istruttore",
+   "target": "Obiettivo",
+   "dockBreak": "Attracco {{dock}}% · Nodi {{knots}}/3"
+  },
+  "moor": {
+   "title": "Lega le cime",
+   "intro": "La barca è al pontile. Scegli il nodo giusto per ogni cima.",
+   "q": [
+    "Quale nodo fissa la cima di prua all’anello del pontile senza scorrere ma si scioglie facilmente?",
+    "Quale nodo appende rapidamente un parabordo alla battagliola?",
+    "Quale nodo d’arresto fai in fondo a una cima perché non scappi da un bozzello?"
+   ]
+  },
+  "cert": {
+   "title": "Certificato Livello 3",
+   "givenTo": "Questo certificato è conferito a",
+   "text": "per aver completato con successo tutte le lezioni e l’esame di attracco nel simulatore di vela 3D.",
+   "score": "Punteggio medio: {{n}}%",
+   "save": "Salva come immagine",
+   "print": "Stampa"
   }
+ }
 }
