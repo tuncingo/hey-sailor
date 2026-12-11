@@ -958,16 +958,16 @@
    },
    "cleathitch": {
     "n": "Amarrage sur taquet",
-    "m": "Sans demi-clef d’arrêt, ou avec le bout laissé PAR-DESSUS les diagonales, le cordage se desserre avec les vibrations. Le tour complet et la demi-clef d’arrêt sont indispensables.",
+    "m": "Trop de 8 et de demi-clés (difficile à défaire), ou une boucle de blocage inversée (le bout coupe la diagonale au lieu de lui être parallèle), fait se desserrer le cordage. Un tour complet, un ou deux 8 et un blocage parallèle suffisent.",
     "use": "Tient un cordage sur un taquet, vite et sûrement. Sert à amarrer les aussières d’avant et d’arrière sur le taquet du ponton.",
     "s": [
-     "Fais un tour complet à la base de la corne ÉLOIGNÉE.",
-     "Traverse en diagonale par-dessus le taquet vers la corne PROCHE et passe à sa base.",
-     "Reviens en diagonale par-dessus le taquet, PAR-DESSUS la première diagonale : un X se forme.",
-     "Fais encore un tour autour de la corne éloignée (le huit est terminé).",
-     "Demi-clef d’arrêt : glisse le bout SOUS les dernières diagonales, parallèle à elles. Puis serre."
+     "Amène le cordage à la corne ÉLOIGNÉE et fais UN TOUR COMPLET autour de la base : le cordage passe SOUS les deux cornes (pas un demi-tour).",
+     "Traverse en diagonale par-dessus le taquet (de la corne proche à la corne éloignée) et contourne la corne éloignée.",
+     "Reviens en diagonale en passant PAR-DESSUS la première diagonale : un « 8 » (X) se forme. Tu peux faire un second 8, mais un seul suffit.",
+     "Demi-clé de blocage : replie le bout sur lui-même pour faire une boucle par en dessous et passe la boucle sur la corne.",
+     "Serre : le bout reste sous la dernière diagonale et lui est PARALLÈLE."
     ],
-    "tip": "Tour complet, huit, demi-clef d’arrêt."
+    "tip": "Tour complet, 8, blocage."
    }
   },
   "basicTitle": "Nœuds de base",

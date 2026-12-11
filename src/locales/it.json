@@ -958,16 +958,16 @@
    },
    "cleathitch": {
     "n": "Volta su galloccia",
-    "m": "Senza il mezzo collo di bloccaggio, o con il capo lasciato SOPRA le diagonali, la cima si allenta con le vibrazioni. Il giro completo e il bloccaggio sono essenziali.",
+    "m": "Troppi 8 e mezzi colli (difficili da sciogliere), oppure l'occhio di bloccaggio al contrario (il capo taglia la diagonale invece di essere parallelo), fanno allentare il cavo. Bastano un giro completo, uno o due 8 e un bloccaggio parallelo.",
     "use": "Fissa una cima a una galloccia in modo rapido e sicuro. Si usa per dare volta alle cime di prua e di poppa alla galloccia del pontile.",
     "s": [
-     "Fai un giro completo alla base del corno LONTANO.",
-     "Attraversa in diagonale sopra la galloccia verso il corno VICINO e gira alla sua base.",
-     "Torna in diagonale sopra la galloccia, passando SOPRA la prima diagonale: si forma una X.",
-     "Fai ancora un giro sul corno lontano (l’otto è completo).",
-     "Mezzo collo di bloccaggio: infila il capo SOTTO le ultime diagonali, parallelo a esse. Poi serra."
+     "Porta il cavo alla castagna LONTANA e fai UN GIRO COMPLETO attorno alla base: il cavo passa SOTTO entrambe le corna (non mezzo giro).",
+     "Attraversa in diagonale sopra la galloccia (dal corno vicino a quello lontano) e gira attorno al corno lontano.",
+     "Torna in diagonale passando SOPRA la prima diagonale: si forma un «8» (X). Puoi farne un secondo, ma uno basta.",
+     "Mezzo colle di bloccaggio: ripiega il capo su se stesso formando un occhio dal basso e infila l'occhio sul corno.",
+     "Stringi: il capo resta sotto l'ultima diagonale e le è PARALLELO."
     ],
-    "tip": "Giro completo, otto, mezzo collo di bloccaggio."
+    "tip": "Giro completo, 8, bloccaggio."
    }
   },
   "basicTitle": "Nodi base",

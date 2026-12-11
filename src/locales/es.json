@@ -958,16 +958,16 @@
    },
    "cleathitch": {
     "n": "Vuelta a la cornamusa",
-    "m": "Sin la vuelta de seguridad, o con el chicote dejado ENCIMA de las diagonales, el cabo se afloja con las vibraciones. La vuelta completa y la de seguridad son imprescindibles.",
+    "m": "Demasiados 8 y vueltas (cuesta deshacerlas), o un seno de seguridad al revés (el chicote cruza la diagonal en vez de quedar paralelo), hacen que el cabo se afloje. Basta una vuelta completa, uno o dos 8 y una vuelta de seguridad paralela.",
     "use": "Amarra un cabo a una cornamusa de forma rápida y segura. Se usa para amarrar los cabos de proa y de popa a la cornamusa del pantalán.",
     "s": [
-     "Da una vuelta completa a la base del cuerno LEJANO.",
-     "Cruza en diagonal sobre la cornamusa hasta el cuerno CERCANO y rodea su base.",
-     "Vuelve en diagonal sobre la cornamusa, pasando POR ENCIMA de la primera diagonal: se forma una X.",
-     "Rodea otra vez el cuerno lejano (el ocho está completo).",
-     "Vuelta de seguridad: mete el chicote POR DEBAJO de las últimas diagonales, paralelo a ellas. Luego aprieta."
+     "Lleva el cabo al cuerno LEJANO y da UNA VUELTA COMPLETA a la base: el cabo pasa por DEBAJO de ambos cuernos (no media vuelta).",
+     "Cruza en diagonal por encima de la cornamusa (del cuerno cercano al lejano) y rodea el cuerno lejano.",
+     "Vuelve en diagonal pasando POR ENCIMA de la primera diagonal: se forma un «8» (X). Puedes hacer un segundo 8, pero con uno basta.",
+     "Vuelta de seguridad: dobla el chicote sobre sí mismo formando un seno por debajo y pasa el seno por encima del cuerno.",
+     "Tensa: el chicote queda bajo la última diagonal y PARALELO a ella."
     ],
-    "tip": "Vuelta completa, ocho, vuelta de seguridad."
+    "tip": "Vuelta completa, 8, seguridad."
    }
   },
   "basicTitle": "Nudos básicos",

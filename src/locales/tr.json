@@ -958,16 +958,16 @@
    },
    "cleathitch": {
     "n": "Koç boynuzuna volta",
-    "m": "Kilit volta atılmazsa ya da uç çaprazların ÜSTÜNDE bırakılırsa halat titreşimle gevşer. Tam tur ve kilit volta şarttır; gereğinden çok sekiz atmak gerekmez.",
+    "m": "Gereğinden çok 8 ve volta atmak (çözmesi zorlaşır) ya da kilit ilmiğini ters yapmak (uç çaprazı keser, paralel durmaz) halatın gevşemesine yol açar. Tam tur, bir iki 8 ve paralel kilit volta yeterlidir.",
     "use": "Halatı bir koç boynuzuna (cleat) hızlı ve güvenli bağlar. Yanaşma-bağlamada baş ve kıç halatlarını iskeledeki koç boynuzuna volta etmek için kullanılır.",
     "s": [
-     "Halatı UZAK boynuzun dibinden tam bir tur dolaştır.",
-     "Gövdenin üstünden çapraz geçip YAKIN boynuza götür, onun dibinden dolaştır.",
-     "Gövdenin üstünden çapraz geri dön; ilk çaprazın ÜSTÜNDEN geçerek X oluştur.",
-     "Uzak boynuza bir kez daha dolaştır (sekiz tamam).",
-     "Kilit volta: ucu son çaprazların ALTINA sıkıştır; uç çaprazlara paralel kalsın. Sonra çekip sık."
+     "Halatı UZAK boynuza getir ve kaidenin dibinden TAM BİR TUR dolaştır: ip iki boynuzun da ALTINDAN geçer (yarım tur değil).",
+     "Halatı gövdenin üstünden çapraz geçir (yakın boynuzdan uzak boynuza), uzak boynuzun dibinden dolaştır.",
+     "Çapraz geri dön, ilk çaprazın ÜSTÜNDEN geçerek “8” (X) oluştur. İstersen ikinci bir 8 daha yap; ama bir tanesi yeter.",
+     "Kilit volta: ucu kendi üstüne katlayıp aşağıdan bir ilmik yap ve ilmiği boynuzun üstüne geçir.",
+     "Çekip sık: uç son çaprazın altında kalır ve ona PARALEL durur."
     ],
-    "tip": "Tam tur, sekiz, kilit volta."
+    "tip": "Tam tur, 8, kilit volta."
    }
   },
   "basicTitle": "Temel bağlar",
