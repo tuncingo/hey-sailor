@@ -895,14 +895,14 @@
     "n": "Nœud de cabestan",
     "use": "Fixe vite un cordage à un poteau, une bitte ou un balcon, et se règle facilement. Idéal pour suspendre les pare-battage.",
     "s": [
-     "Passe le cordage devant le poteau en montant (début du premier tour).",
-     "Fais-le passer derrière le poteau et ramène-le devant.",
-     "Croise le second tour PAR-DESSUS le premier, devant : un X apparaît au milieu.",
-     "Fais le tour du poteau et laisse le bout libre ; les deux bouts partent en sens OPPOSÉS.",
-     "Tire les deux bouts en sens opposés pour serrer ; les deux tours se bloquent."
+     "Passe le bout devant le poteau, derrière, puis ramène-le devant (premier tour complet).",
+     "Croise le bout PAR-DESSUS le dormant : un bras diagonal (X) se forme devant.",
+     "Fais un second tour complet autour du poteau ; il se place à côté du premier.",
+     "Glisse le bout SOUS le bras diagonal, entre le bras et le poteau.",
+     "Serre les deux bouts : deux tours parallèles et un bras diagonal par-dessus ; le dormant et le bout sortent côte à côte, en sens opposés, sous le bras."
     ],
     "tip": "Un X au milieu, les bouts en sens opposés.",
-    "m": "Si les deux tours s’enroulent en parallèle sans se croiser (pas de X) et que les bouts partent du même côté, ce n’est pas un cabestan mais un enroulement qui se défait sous charge."
+    "m": "Sans deux tours complets ou si le bout n’est pas glissé sous le bras diagonal, ce n’est pas un nœud de cabestan mais un enroulement qui ne se bloque pas et glisse sous charge."
    },
    "reefknot": {
     "n": "Nœud plat",

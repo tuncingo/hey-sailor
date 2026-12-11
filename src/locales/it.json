@@ -895,14 +895,14 @@
     "n": "Nodo parlato",
     "use": "Fissa in fretta una cima a un palo, una bitta o una battagliola, ed è facile da regolare. Ideale per appendere i parabordi.",
     "s": [
-     "Passa la cima davanti al palo salendo (inizia il primo giro).",
-     "Falla girare dietro il palo e riportala davanti.",
-     "Incrocia il secondo giro SOPRA il primo, davanti: compare una X al centro.",
-     "Fai il giro del palo e lascia libero il capo; i due capi escono in direzioni OPPOSTE.",
-     "Tira i due capi in direzioni opposte per serrare; i due giri si bloccano."
+     "Passa il capo davanti al palo, dietro e di nuovo davanti (primo giro completo).",
+     "Incrocia il capo SOPRA il corrente: davanti si forma un braccio diagonale (X).",
+     "Fai un secondo giro completo attorno al palo; si posa accanto al primo.",
+     "Infila il capo SOTTO il braccio diagonale, tra il braccio e il palo.",
+     "Serra i due capi: due giri paralleli con un braccio diagonale sopra; corrente e capo escono affiancati, in direzioni opposte, sotto il braccio."
     ],
     "tip": "Una X al centro, i capi in direzioni opposte.",
-    "m": "Se i due giri si avvolgono in parallelo senza incrociarsi (niente X) e i capi escono dallo stesso lato, non è un nodo parlato ma un avvolgimento che si scioglie sotto carico."
+    "m": "Senza due giri completi o se il capo non passa sotto il braccio diagonale, non è un nodo parlato ma un avvolgimento che non si blocca e scorre sotto carico."
    },
    "reefknot": {
     "n": "Nodo piano",

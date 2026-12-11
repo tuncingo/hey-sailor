@@ -28,11 +28,27 @@ function rules(def: KnotDef, a: Analysis): R[] {
     ok(!!u && inPoly(u[0], u[1], holePoly), 'end goes UP through the hole (from behind)');
     ok(!!d && inPoly(d[0], d[1], holePoly), 'end goes back DOWN through the same hole');
     ok(P.slice(S.up + 1, S.round + 1).some((p) => p[0] > 3.5), 'end goes round the standing part (to its far side)');
+    // the end encircles the standing part exactly once: winding of the 'round' stretch about the point on S (3.6, 0)
+    const rd = P.slice(S.up + 2, S.round);
+    let wd = 0, pv = Math.atan2(rd[0][1], rd[0][0] - 3.6);
+    for (let i = 1; i < rd.length; i++) { const an = Math.atan2(rd[i][1], rd[i][0] - 3.6); let dd = an - pv; while (dd > Math.PI) dd -= 2 * Math.PI; while (dd < -Math.PI) dd += 2 * Math.PI; wd += dd; pv = an; }
+    ok(Math.abs(wd * 180 / Math.PI) > 300 && Math.abs(wd * 180 / Math.PI) < 420, `end makes ONE turn round the standing part (${Math.abs(wd * 180 / Math.PI).toFixed(0)}°)`);
   }
   if (def.id === 'clovehitch') {
-    ok(P[0][0] < -3 && P[P.length - 1][0] > 3, 'ends leave in OPPOSITE directions (left / right)');
-    ok(a.crossings.length === 1 && Math.abs(a.crossings[0].x) < 0.1, 'exactly one crossing, in the middle (the X)');
-    ok(a.crossings[0]?.over === 'B', 'second turn crosses OVER the first');
+    // total winding around the pole axis (y), unwrapped from the first wrap point to the end of the tuck
+    const i0 = S.S + 1, i1 = S.tuck;
+    let tot = 0, prev = Math.atan2(P[i0][0], P[i0][2]);
+    for (let i = i0 + 1; i <= i1; i++) { const a2 = Math.atan2(P[i][0], P[i][2]); let d = a2 - prev; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; tot += d; prev = a2; }
+    const deg2 = (tot * 180) / Math.PI;
+    ok(deg2 >= 720, `total winding ${deg2.toFixed(0)}° ≥ 720° (two full turns)`);
+    ok(P[0][0] < -3 && P[P.length - 1][0] > 3, 'standing part leaves LEFT, working end leaves RIGHT (opposite directions)');
+    ok(a.crossings.length === 3, 'three front crossings: arm × first turn (the X), end × first turn, end × arm');
+    const xc = a.crossings.find((c) => Math.abs(c.x) < 0.1 && Math.abs(c.y) < 0.1);
+    ok(!!xc && ((xc.sA < xc.sB ? xc.zB > xc.zA : xc.zA > xc.zB)), 'the arm crosses OVER the first turn in the middle (X)');
+    const tail = a.crossings.filter((c) => Math.max(c.sA, c.sB) > 0.65);
+    ok(tail.length === 2 && tail.every((c) => (c.sA > c.sB ? c.over === 'B' : c.over === 'A')), 'the working end passes UNDER the arm and under the first turn (tucked between arm and pole)');
+    const exitY = P[P.length - 1][1];
+    ok(Math.abs(exitY - P[S.S][1]) < 1.2 && exitY > -1.3 && exitY < 0.3, 'both ends come out low, beside each other, under the arm');
   }
   if (def.id === 'reefknot') {
     const A = def.ropes[0].pts, B = def.ropes[1].pts;
@@ -41,6 +57,9 @@ function rules(def: KnotDef, a: Analysis): R[] {
     const lk = a.crossings.filter((c) => c.ropeA !== c.ropeB).reduce((s, c) => s + c.sign, 0) / 2;
     ok(Math.abs(lk) === 1, `the two bights are linked (linking number ${lk}), not two loose rings`);
     ok(a.crossings.length === 2 && a.crossings.some((c) => c.over === 'A') && a.crossings.some((c) => c.over === 'B'), 'one crossing red-over-blue, the other blue-over-red');
+    // reef (not granny): each hook goes OVER one leg of the other rope and UNDER the other leg, ends on their own side
+    ok(a.cross.every((c) => c.includes('O') && c.includes('U')), 'each hook passes over one leg of the other rope and under the other leg');
+    ok(Math.abs(lk) === 1 && A[0][0] < 0 && B[0][0] > 0 && A[A.length - 1][0] < 0 && B[B.length - 1][0] > 0, 'REEF, not granny: linked hooks AND every end on its own rope’s side (a granny leaves its ends on opposite sides)');
   }
   if (def.id === 'figure8') {
     ok(a.crossings.length === 4, '4 crossings');
@@ -53,6 +72,8 @@ function rules(def: KnotDef, a: Analysis): R[] {
   }
   if (def.id === 'cleathitch') {
     ok(P.slice(S.L + 1, S.W1 + 1).every((p) => p[0] > 2), 'first turn is round the FAR horn (right)');
+    const wraps = [S.W1, S.W2, S.W3].map((e, i) => P.slice([S.L, S.D1, S.D2][i] + 1, e + 1));
+    ok(wraps[0].every((p) => p[0] > 2) && wraps[1].every((p) => p[0] < -2) && wraps[2].every((p) => p[0] > 2), 'horn passes in order: far, near, far (one figure-eight after the first turn)');
     ok(P.slice(S.D1 + 1, S.W2 + 1).every((p) => p[0] < -2), 'figure-eight goes round the NEAR horn (left)');
     const x12 = a.crossings.find((c) => Math.abs(c.x) < 0.3 && Math.abs(c.y) < 0.3);
     ok(!!x12 && (x12.sA < x12.sB ? x12.zB > x12.zA : x12.zA > x12.zB), 'the two diagonals cross in an X, the later one over the earlier');

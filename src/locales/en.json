@@ -895,14 +895,14 @@
     "n": "Clove hitch",
     "use": "Ties a rope quickly to a post, bollard or rail and is easy to adjust. Ideal for hanging fenders.",
     "s": [
-     "Pass the rope up across the front of the post (first turn begins).",
-     "Take it round behind the post and bring it to the front again.",
-     "Cross the second turn OVER the first in front: an X appears in the middle.",
-     "Take it round the post and leave the end free; the two ends point in OPPOSITE directions.",
-     "Pull the two ends in opposite directions to tighten; the two turns lock each other."
+     "Pass the working end in front of the pole, behind it and back to the front (first full turn).",
+     "Cross the end OVER the standing part: a diagonal arm (X) forms in front.",
+     "Take a second full turn round the pole; it lands next to the first turn.",
+     "Tuck the end UNDER the diagonal arm, between the arm and the pole.",
+     "Pull both ends tight: two parallel turns with one diagonal arm over them; the standing part and the end leave side by side in opposite directions under the arm."
     ],
     "tip": "An X in the middle, the ends in opposite directions.",
-    "m": "If the two turns only wind in parallel without crossing (no X) and the ends leave in the same direction, it is not a clove hitch but a loose wrap that comes undone under load."
+    "m": "If you do not make two full turns or the end is not tucked under the diagonal arm, it is not a clove hitch but a wrap that does not lock and slips under load. The end must pass under the arm."
    },
    "reefknot": {
     "n": "Reef knot (square knot)",

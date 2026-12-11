@@ -79,28 +79,32 @@ function bowlineDef(): KnotDef {
 }
 
 // ───────────────────────── 2. Clove hitch (Kazık bağı) ─────────────────────────
-// Pole along y (radius .62). phi: 0 = towards the viewer, 90 = right, 180 = behind, 270 = left.
-// 1½ turns: F1 (front, climbing "/") · behind · F2 (front, descending "\\") crossing OVER F1 → X in the middle.
-// The standing part leaves to the LEFT, the working end to the RIGHT (opposite directions).
+// Pole along y. phi: 0 = towards the viewer, 90 = right, 180 = behind, 270 = left. Three radius layers (z = r·cosφ):
+//   tail layer (innermost, next to the pole) < first turn < arm (outermost).
+// 1. first full turn: front "/" (F1) → behind → back to the front-left
+// 2. the end crosses OVER the first turn / standing part: the diagonal arm "\" → X in front
+// 3. second full turn: arm → behind → back to the left, landing next to the first turn
+// 4. the end is tucked UNDER the arm (between arm and pole) and leaves to the RIGHT; the standing part leaves LEFT.
 function cloveDef(): KnotDef {
   const w = (phi: number, y: number, r: number): P3 => [r * Math.sin(deg(phi)), y, r * Math.cos(deg(phi))];
-  const r1 = 0.84, r2 = 1.2;
+  const r1 = 1.04, rA = 1.36, rT = 0.72;
   const s = seq([
     ['S', [[-5.2, -1.15, 0.2], [-3.2, -1.1, 0.2], [-1.7, -1.05, 0.35]]],
     ['F1', [w(270, -1.0, r1), w(315, -0.55, r1), w(360, 0, r1), w(405, 0.55, r1), w(450, 1.0, r1)]],
-    ['back', [w(495, 1.2, 1.0), w(540, 1.3, 1.02), w(585, 1.2, 1.1), w(630, 1.0, r2)]],
-    ['F2a', [w(675, 0.55, r2), w(720, 0, r2)]],
-    ['F2', [w(765, -0.55, r2), w(810, -1.0, r2)]],
-    ['tail', [[1.8, -1.1, 0.35], [3.3, -1.15, 0.2], [5.2, -1.2, 0.2]]],
+    ['back', [w(495, 1.2, 1.1), w(540, 1.3, 1.2), w(585, 1.2, 1.3), w(630, 1.0, rA)]],
+    ['arm', [w(675, 0.55, rA), w(720, 0, rA), w(765, -0.55, rA), w(810, -1.0, rA)]],
+    ['back2', [w(855, -1.0, 1.1), w(900, -0.9, 0.9), w(945, -0.65, 0.78), w(990, -0.4, rT)]],
+    ['tuck', [w(1035, -0.33, rT), w(1080, -0.3, rT), w(1125, -0.3, rT), w(1170, -0.3, rT)]],
+    ['tail', [[1.8, -0.3, 0.3], [3.3, -0.3, 0.2], [5.2, -0.3, 0.2]]],
   ]);
   return {
-    id: 'clovehitch', raw: true, view: [-5.4, -3.2, 5.4, 3.2], post: { r: 0.62, y0: -3.2, y1: 3.2 },
+    id: 'clovehitch', raw: true, view: [-5.4, -3.2, 5.4, 3.2], post: { r: 0.55, y0: -3.2, y1: 3.2 },
     ropes: [{ pts: s.pts, fill: SAND, color: BROWN }],
-    sections: [s.idx], marks: marksOf([s.idx], [['F1'], ['back'], ['F2a'], ['F2'], ['*']]),
+    sections: [s.idx], marks: marksOf([s.idx], [['back'], ['arm'], ['back2'], ['tuck'], ['*']]),
     tight: { fx: 1, fy: 0.62 },
     spec: {
-      cross: ['UO'],
-      rules: ['Direğin etrafında iki tur; ikinci tur önde birincinin ÜSTÜNDEN çaprazlanır → ortada belirgin X.', 'Standing part bir yana, çalışan uç ZIT yana çıkar (iki uç ters yönde).'],
+      cross: ['OUOOUU'],
+      rules: ['Toplam sarım 720°’den fazla: iki tam tur (birinci tur + ikinci tur) direğin etrafında.', 'Çalışan uç birinci turun / standing part’ın ÜSTÜNDEN çapraz kol olarak geçer → önde X.', 'İkinci tur birincinin yanına düşer; uç, çapraz kolun ALTINDAN (kol ile direk arasından) sokulur.', 'Standing part sola, çalışan uç sağa — çapraz kolun altından zıt yönlerde çıkar.'],
     },
   };
 }
