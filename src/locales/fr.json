@@ -947,13 +947,13 @@
     "n": "Nœud de huit",
     "use": "Nœud d’arrêt fait au bout d’un cordage pour qu’il ne file pas à travers un réa, un chaumard ou un anneau ; il se défait facilement.",
     "s": [
-     "Commence une grande boucle vers le haut avec le dormant.",
-     "Ramène la boucle vers le bas, à droite, et fais un crochet (un œil) en bas.",
-     "Remonte le bout et fais un tour autour du dormant (deux croisements).",
-     "Passe le bout par en dessous dans le premier œil (le crochet).",
-     "Serre : les deux yeux forment un « 8 » ; le bout et le dormant sortent en sens opposés."
+     "Monte le courant vers le haut et commence un œil (boucle) au-dessus.",
+     "Ferme l’œil : ramène le bout vers le bas et croise-le PAR-DESSUS le courant.",
+     "Fais passer le bout DERRIÈRE le courant.",
+     "Remonte le bout et passe-le dans le premier œil par l’AVANT.",
+     "Serre : deux yeux superposés, croisements à la taille, un « 8 ». Le courant sort vers le bas, le bout vers le haut."
     ],
-    "tip": "Une torsion + un crochet = 4 croisements, forme de 8.",
+    "tip": "Un tour + une prise = 4 croisements, forme de 8.",
     "m": "Si le bout ne passe pas dans le premier œil, le nœud ne se forme pas et se défait. Un vrai nœud de huit a 4 croisements, strictement dessus-dessous."
    },
    "cleathitch": {

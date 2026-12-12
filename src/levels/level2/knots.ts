@@ -137,24 +137,24 @@ function reefDef(): KnotDef {
 // A 4-crossing ALTERNATING diagram (twist with 2 crossings + clasp with 2 crossings) of the figure-eight knot 4₁,
 // cut open: standing part S leaves at the bottom-left, working end E at the bottom-right.
 function figure8Def(): KnotDef {
+  // Stopper figure-eight drawn as the classic “8”: eye on top, second loop below, crossings at the waist.
+  // Crossings (over/under alternate): X2 (0,-1.2) standing part OVER end · X1 (0,0.9) eye strand OVER standing part ·
+  // X4 (0,4.1) eye rim OVER end · X3 (1.0,2.0) end OVER eye strand.
   const s = seq([
-    ['S', [[-2.1, -4.7, 1], [-2.1, -3.2, 1], [-2.1, -1.9, 1]]],
-    ['aUp', [[-2.1, -1.2, 1], [-1.5, -0.55, 0], [-0.9, 0, 1], [-1.5, 0.55, 2], [-2.1, 1.2, 1], [-2.1, 2.2, 1]]],
-    ['aArc', [[-1.6, 2.9, 1], [-0.4, 3.25, 1], [0.9, 3.2, 1], [1.9, 2.8, 1], [2.6, 2.1, 1], [2.6, 1.4, 1]]],
-    ['Tdown', [[2.6, 0.5, 1], [2.53, -0.12, 1], [2.1, -0.32, 0], [1.5, -0.4, 1], [0.9, -0.32, 2], [0.47, -0.12, 1], [0.4, 0.5, 1], [0.4, 1.4, 1]]],
-    ['bArc', [[0.3, 2.15, 1], [-0.15, 2.4, 1], [-0.7, 2.3, 1], [-0.9, 1.9, 1]]],
-    ['bDown', [[-0.9, 1.2, 1], [-1.5, 0.55, 0], [-2.1, 0, 1], [-1.5, -0.55, 2], [-0.9, -1.2, 1], [-0.9, -2.0, 1]]],
-    ['Bhook', [[-0.5, -2.45, 1], [0.3, -2.45, 1], [0.9, -2.0, 1], [0.9, -1.0, 1], [0.9, -0.3, 0], [0.95, 0.1, 1], [1.15, 0.33, 1], [1.5, 0.4, 1], [1.9, 0.33, 1], [2.1, 0.1, 1], [2.1, -0.3, 2], [2.1, -1.0, 1], [2.1, -2.6, 1]]],
-    ['E', [[2.1, -3.4, 1], [2.1, -4.7, 1]]],
+    ['S', [[0, -4.8, 1], [0, -3.2, 1], [0, -2.0, 1], [0, -1.2, 2], [0, -0.2, 1]]],
+    ['eye0', [[0, 0.9, 0], [-0.4, 1.7, 1], [-1.05, 2.4, 1], [-1.3, 3.1, 1], [-0.85, 3.8, 1]]],
+    ['eye', [[0, 4.1, 2], [0.85, 3.8, 1], [1.3, 3.1, 1], [1.15, 2.45, 1], [1.0, 2.0, 0], [0.7, 1.45, 1], [0.0, 0.9, 2], [-0.7, 0.3, 1]]],
+    ['behind', [[-1.15, -0.4, 1], [-1.1, -1.0, 1], [-0.6, -1.25, 1], [0, -1.2, 0], [0.7, -1.1, 1], [1.4, -0.6, 1], [1.8, 0.3, 1], [1.75, 1.2, 1]]],
+    ['through', [[1.0, 2.0, 2], [0.4, 2.7, 1], [0.15, 3.3, 1], [0, 4.1, 0], [0, 4.9, 1], [0, 5.6, 1]]],
   ]);
   return {
-    id: 'figure8', scale: 1.25, view: [-6.0, -6.4, 6.0, 4.7],
+    id: 'figure8', scale: 1.25, view: [-5.0, -6.2, 5.0, 7.4],
     ropes: [{ pts: s.pts, fill: WHITE, color: CORAL }],
-    sections: [s.idx], marks: marksOf([s.idx], [['aArc'], ['Tdown'], ['bDown'], ['Bhook'], ['*']]),
-    tight: { fx: 0.74, fy: 0.78 },
+    sections: [s.idx], marks: marksOf([s.idx], [['eye0'], ['eye'], ['behind'], ['through'], ['*']]),
+    tight: { fx: 0.85, fy: 0.85 },
     spec: {
-      cross: ['UOUOUOUO'],
-      rules: ['4 çapraz, kesin sırayla üst-alt-üst-alt (sekiz düğümü 4₁; kontrol programı determinantı 5 bulur: dört çaprazlı tek böyle düğüm 4₁).', 'Bir burgu (2 çapraz) + bir kenet (2 çapraz) → iki göz “8” biçimini verir.', 'Standing part ve çalışan uç düğümün zıt taraflarından çıkar.'],
+      cross: ['OUOUOUOU'],
+      rules: ['4 çapraz, kesin sırayla üst-alt-üst-alt (determinant 5 → dört çaprazlı tek böyle düğüm 4₁).', 'Üstte bir göz, altta ikinci halka: çaprazlar 8’in “belinde” toplanır, uzaktan “8” okunur.', 'Standing part aşağı, çalışan uç yukarı çıkar; uç ilk gözün içinden önden geçer.'],
     },
   };
 }

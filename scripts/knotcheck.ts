@@ -67,7 +67,7 @@ function rules(def: KnotDef, a: Analysis): R[] {
     ok(Math.abs(al[0] - 5) < 1e-6, `determinant |Δ(−1)| = ${al[0].toFixed(3)} (figure-eight = 5; trefoil would be 3)`);
     // 4 crossings, alternating and reduced with determinant 5 ⇒ only the figure-eight knot 4₁ (trefoil would give 3, a plain twist/unknot 1)
     ok(a.cross[0].split('').every((c, i, arr) => i === 0 || c !== arr[i - 1]), 'strictly alternating over / under');
-    ok(P[0][0] < 0 && P[P.length - 1][0] > 0, 'standing part and working end leave on opposite sides');
+    ok(P[0][1] < -3 && P[P.length - 1][1] > 3, 'standing part leaves downward, working end leaves upward (opposite)');
   }
   if (def.id === 'cleathitch') {
     // full turn round the base (origin), under both horns
