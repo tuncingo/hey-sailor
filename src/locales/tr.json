@@ -947,11 +947,11 @@
     "n": "Kropi (Sekiz) bağı",
     "use": "Halatın ucuna atılan durdurucu bağdır; ucun bloktan, makaradan ya da halkadan kaçmasını engeller, kolay çözülür.",
     "s": [
-     "Standing part ile yukarı doğru büyük bir halka başlat.",
-     "Halkayı sağdan aşağı indir; altta bir kanca (göz) yap.",
-     "Ucu geri yukarı kıvırıp standing part’ın etrafına bir kez burgu yap (iki çapraz).",
-     "Ucu aşağıdan, ilk gözün (kancanın) içinden geçir.",
-     "Çekip sık: iki göz “8” biçimini verir; uç ve standing part zıt yönlere çıkar."
+     "Standing part’ı yukarı çıkar ve üstünde bir göz (halka) yapmaya başla.",
+     "Gözü kapat: ucu geri indirip standing part’ın ÜSTÜNDEN çaprazla.",
+     "Ucu ana kolun (standing part) ARKASINDAN dolaştır.",
+     "Ucu yukarı getirip ilk gözün içinden ÖNDEN geçir.",
+     "Çekip sık: iki göz üst üste, ortada çaprazlar — “8” biçimi. Standing part aşağı, uç yukarı çıkar."
     ],
     "tip": "Bir burgu + bir kenet = 4 çapraz, 8 biçimi.",
     "m": "Ucu ilk gözden geçirmezsen düğüm oluşmaz, çözülür. Doğru kropide 4 çapraz kesin sırayla üst-alt-üst-alt gider."

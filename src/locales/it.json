@@ -947,13 +947,13 @@
     "n": "Nodo savoia (a otto)",
     "use": "Nodo d’arresto fatto in fondo a una cima perché non sfili da una puleggia, un passacavo o un anello; si scioglie facilmente.",
     "s": [
-     "Inizia con il corrente un grande anello verso l’alto.",
-     "Riporta l’anello in basso a destra e fai un gancio (un occhio) in fondo.",
-     "Rialza il capo e fai un giro attorno al corrente (due incroci).",
-     "Infila il capo dal basso nel primo occhio (il gancio).",
-     "Serra: i due occhi formano un «8»; il capo e il corrente escono in direzioni opposte."
+     "Porta la parte fissa verso l’alto e inizia un occhio (cappio) sopra di essa.",
+     "Chiudi l’occhio: riporta il capo in basso e incrocialo SOPRA la parte fissa.",
+     "Gira il capo DIETRO la parte fissa.",
+     "Riporta il capo in alto e passalo nel primo occhio da DAVANTI.",
+     "Stringi: due occhi sovrapposti, incroci in vita, un «8». La parte fissa esce in basso, il capo in alto."
     ],
-    "tip": "Una torsione + un gancio = 4 incroci, forma di 8.",
+    "tip": "Una torsione + un incastro = 4 incroci, forma a 8.",
     "m": "Se il capo non passa nel primo occhio il nodo non si forma e si scioglie. Un vero nodo savoia ha 4 incroci, rigorosamente sopra-sotto."
    },
    "cleathitch": {
