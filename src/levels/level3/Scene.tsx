@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { PerformanceMonitor } from '@react-three/drei';
 import { Vector3, type Group, type Mesh, type MeshStandardMaterial } from 'three';
@@ -93,7 +93,7 @@ function Rig({ view, quality }: { view: View; quality: 'low' | 'high' }) {
   return null;
 }
 
-export default function Scene({ view, quality, fenders = false, lines = false }: { view: View; quality: 'low' | 'high'; fenders?: boolean; lines?: boolean }) {
+export default function Scene({ view, quality, fenders = false, lines = false, dock = true, extra }: { view: View; quality: 'low' | 'high'; fenders?: boolean; lines?: boolean; dock?: boolean; extra?: ReactNode }) {
   const [dpr, setDpr] = useState(quality === 'low' ? 1 : 1.5);
   return (
     <Canvas dpr={dpr} camera={{ fov: 58, near: 0.5, far: 2500, position: [-20, 8, 0] }} gl={{ antialias: quality === 'high', powerPreference: 'high-performance', alpha: false }}
@@ -105,8 +105,9 @@ export default function Scene({ view, quality, fenders = false, lines = false }:
       <hemisphereLight args={['#bcdcff', '#3d6a8a', 0.5]} />
       <Sky />
       <Sea quality={quality} />
-      <Pontoon />
-      <Markers />
+      {dock && <Pontoon />}
+      {dock && <Markers />}
+      {extra}
       <Boat fenders={fenders} lines={lines} />
       <Rig view={view} quality={quality} />
     </Canvas>

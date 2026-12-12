@@ -1272,5 +1272,153 @@
    "save": "Salva come immagine",
    "print": "Stampa"
   }
+ },
+ "l4": {
+  "disc": {
+   "title": "Avviso importante",
+   "text": "Questo livello è solo per l’addestramento. Le carte sono schematiche e NON vanno usate per la navigazione reale. In mare usa carte aggiornate, pubblicazioni ufficiali e attrezzatura adeguata.",
+   "ack": "Ho capito",
+   "short": "Solo addestramento · non per la navigazione",
+   "schematic": "Le coste sono semplificate nel nostro stile di disegno (schematico); non corrispondono esattamente a coste e profondità reali."
+  },
+  "hub": {
+   "intro": "Scegli una rotta in una baia reale, bordeggia contro vento, ancora nel punto giusto all’arrivo e mettiti alla prova leggendo la carta.",
+   "routes": "Rotte",
+   "done": "Completata",
+   "best": "Migliore efficienza {{eff}}% · {{tacks}} virate",
+   "soon": "In arrivo",
+   "needAck": "Prima conferma l’avviso qui sopra."
+  },
+  "routes": {
+   "marti-selimiye": {
+    "n": "Martı Marina (Orhaniye) → Selimiye",
+    "desc": "Golfo di Hisarönü · circa 4 miglia · bordeggio di bolina",
+    "brief": "Lascia Martı Marina e attraversa il golfo di Hisarönü fino alla baia di Selimiye. La meta è sopravvento: non puoi andarci dritto, devi bordeggiare (zigzag). Attenzione a isole e secche."
+   },
+   "marti-simi": {
+    "n": "Martı Marina → Simi"
+   },
+   "riviera": {
+    "n": "Riviera franco-italiana"
+   },
+   "spain": {
+    "n": "Rotta spagnola"
+   }
+  },
+  "map": {
+   "label": "Carta della rotta",
+   "start": "Partenza",
+   "finish": "Arrivo",
+   "shoal": "Secca",
+   "nm": "mn"
+  },
+  "brief": {
+   "wind": "Vento {{dir}}° · {{kt}} nodi",
+   "dist": "Diretta {{nm}} mn",
+   "course": "Rotta {{brg}}°",
+   "tip": "Segui il triangolo (la tua barca) e la linea tratteggiata. Non puoi stringere il vento oltre circa 42°: vai a zigzag (virate) verso la meta.",
+   "go": "Inizia a navigare"
+  },
+  "sail": {
+   "tacks": "Virate",
+   "toGo": "Mancano",
+   "eff": "Efficienza",
+   "to2d": "Carta 2D",
+   "to3d": "Vista 3D",
+   "leave": "Uscire dalla rotta? I progressi non verranno salvati.",
+   "ground": {
+    "title": "Sei incagliato!",
+    "text": "Hai toccato terra o una secca. In realtà significa danni e pericolo. Controlla la carta.",
+    "count": "Incagli finora: {{n}}",
+    "retry": "Riparti dall’ultimo punto sicuro",
+    "restart": "Ricomincia"
+   }
+  },
+  "arr": {
+   "title": "Sei arrivato!",
+   "tacks": "Virate",
+   "sailed": "Distanza percorsa",
+   "direct": "Distanza diretta",
+   "eff": "Efficienza",
+   "effNote": "Efficienza = distanza diretta ÷ distanza percorsa. Di bolina non arriva mai al 100%; sale con poche virate pulite.",
+   "grounded": "Incagli: {{n}}.",
+   "next": "Passa alla scelta dell’ancoraggio"
+  },
+  "anchor": {
+   "title": "Dove getti l’ancora?",
+   "intro": "Tocca i punti A, B e C sulla carta, leggi i dettagli e scegli il migliore.",
+   "spot": "Punto",
+   "bottom": {
+    "sand": "Fondo sabbioso",
+    "posidonia": "Posidonia (prateria)",
+    "rock": "Fondo roccioso"
+   },
+   "depth": "Profondità {{d}} m",
+   "sheltered": "Riparato dal vento",
+   "exposed": "Esposto al vento",
+   "confirm": "Ancora qui",
+   "right": "Giusto! La sabbia tiene bene l’ancora, il posto è riparato e la profondità è adatta.",
+   "wrong": {
+    "posidonia": "La posidonia è una prateria protetta: l’ancora la danneggia e lì tiene male. Non si getta mai l’ancora sulla posidonia; scegli la sabbia.",
+    "rock": "Su fondo roccioso l’ancora può incastrarsi o arare, e questo punto è esposto al vento. Scegli un punto sabbioso e riparato."
+   },
+   "scopeTitle": "Quanta catena?",
+   "scopeQ": "Profondità {{d}} m. Con scarroccio 5:1, quanta catena/cima devi filare?",
+   "scope": {
+    "0": "Circa 10 m",
+    "1": "Circa 30 m",
+    "2": "Circa 80 m"
+   },
+   "scopeRight": "Giusto: da 5 a 6 volte la profondità dà una buona tenuta.",
+   "scopeWrong": "La risposta giusta è circa 30 m, 5–6 volte la profondità. Troppo poco e l’ancora ara; troppo e la barca brandeggia molto.",
+   "next": "Passa al test di lettura della carta"
+  },
+  "quiz": {
+   "title": "Lettura della carta",
+   "finish": "Termina"
+  },
+  "q": {
+   "0": {
+    "q": "Sulla carta, qual è la rotta diretta approssimativa (rilevamento) dalla partenza all’arrivo?",
+    "o": "Circa {{v}}°",
+    "e": "Un rilevamento si misura in senso orario dal nord (0°); la linea tratteggiata va dalla partenza all’arrivo."
+   },
+   "1": {
+    "q": "Usando la scala (1 mn), quante miglia nautiche misura circa la distanza diretta tra partenza e arrivo?",
+    "o": "Circa {{v}} mn",
+    "e": "Guarda quante volte la scala entra lungo la linea tratteggiata."
+   },
+   "2": {
+    "q": "Che cosa indica l’area punteggiata turchese chiaro sulla carta?",
+    "o0": "Una secca: la barca può incagliarsi",
+    "o1": "Acqua profonda: passaggio sicuro",
+    "o2": "Un’area dove l’ancoraggio è obbligatorio",
+    "e": "Stai lontano dalle secche; incagliarsi significa danni e pericolo."
+   },
+   "3": {
+    "q": "La meta è proprio sopravvento. Come avanzi?",
+    "o0": "A zigzag a circa ±45° dal vento (bordeggio)",
+    "o1": "Andandoci dritto",
+    "o2": "Lascando completamente le vele",
+    "e": "Non puoi stringere il vento oltre circa 42°, quindi bordeggi prendendo il vento prima da un lato, poi dall’altro."
+   },
+   "4": {
+    "q": "Che cosa mostra la percentuale di efficienza?",
+    "o0": "La distanza diretta divisa per la distanza realmente percorsa",
+    "o1": "La velocità della barca divisa per quella del vento",
+    "o2": "Il numero di virate fatte",
+    "e": "Meno vaghi, più è alta; molte virate inutili la abbassano."
+   }
+  },
+  "result": {
+   "ok": "Rotta completata!",
+   "again": "Rotta non ancora completata",
+   "sail": "Navigazione: efficienza {{eff}}%, {{tacks}} virate",
+   "anchor": "Scelta dell’ancoraggio: {{v}}",
+   "quiz": "Lettura della carta: {{n}}/5",
+   "needQuiz": "Servono almeno 3/5 al test sulla carta per completare la rotta.",
+   "back": "Torna alle rotte",
+   "replay": "Naviga ancora"
+  }
  }
 }

@@ -1272,5 +1272,153 @@
    "save": "Guardar como imagen",
    "print": "Imprimir"
   }
+ },
+ "l4": {
+  "disc": {
+   "title": "Aviso importante",
+   "text": "Este nivel es solo para formación. Las cartas son esquemáticas y NO deben usarse para la navegación real. En una travesía real usa cartas actualizadas, publicaciones oficiales y el equipo adecuado.",
+   "ack": "Entendido",
+   "short": "Solo formación · no apto para navegar",
+   "schematic": "Las costas están simplificadas en nuestro propio estilo de dibujo (esquemático); no coinciden exactamente con la costa ni las profundidades reales."
+  },
+  "hub": {
+   "intro": "Elige una ruta en una bahía real, vira contra el viento, fondea en el sitio correcto al llegar y ponte a prueba leyendo la carta.",
+   "routes": "Rutas",
+   "done": "Completada",
+   "best": "Mejor eficiencia {{eff}} % · {{tacks}} viradas",
+   "soon": "Próximamente",
+   "needAck": "Primero confirma el aviso de arriba."
+  },
+  "routes": {
+   "marti-selimiye": {
+    "n": "Martı Marina (Orhaniye) → Selimiye",
+    "desc": "Golfo de Hisarönü · unas 4 millas · bordadas de ceñida",
+    "brief": "Sal de Martı Marina y cruza el golfo de Hisarönü hasta la bahía de Selimiye. El destino está a barlovento: no puedes ir derecho, debes dar bordadas (zigzag). Cuidado con islas y bajíos."
+   },
+   "marti-simi": {
+    "n": "Martı Marina → Simi"
+   },
+   "riviera": {
+    "n": "Riviera franco-italiana"
+   },
+   "spain": {
+    "n": "Ruta española"
+   }
+  },
+  "map": {
+   "label": "Carta de la ruta",
+   "start": "Salida",
+   "finish": "Llegada",
+   "shoal": "Bajío",
+   "nm": "mn"
+  },
+  "brief": {
+   "wind": "Viento {{dir}}° · {{kt}} nudos",
+   "dist": "Directa {{nm}} mn",
+   "course": "Rumbo {{brg}}°",
+   "tip": "Sigue el triángulo (tu barco) y la línea de puntos. No puedes acercarte al viento a menos de unos 42°: zigzaguea (vira) hacia el destino.",
+   "go": "Empezar a navegar"
+  },
+  "sail": {
+   "tacks": "Viradas",
+   "toGo": "Faltan",
+   "eff": "Eficiencia",
+   "to2d": "Carta 2D",
+   "to3d": "Vista 3D",
+   "leave": "¿Salir de la ruta? No se guardará el progreso.",
+   "ground": {
+    "title": "¡Has varado!",
+    "text": "Has tocado tierra o un bajío. En la realidad eso son daños y peligro. Revisa la carta.",
+    "count": "Varadas hasta ahora: {{n}}",
+    "retry": "Seguir desde el último punto seguro",
+    "restart": "Empezar de nuevo"
+   }
+  },
+  "arr": {
+   "title": "¡Has llegado!",
+   "tacks": "Viradas",
+   "sailed": "Distancia navegada",
+   "direct": "Distancia directa",
+   "eff": "Eficiencia",
+   "effNote": "Eficiencia = distancia directa ÷ distancia navegada. De ceñida nunca llega al 100 %; sube con pocas viradas limpias.",
+   "grounded": "Varadas: {{n}}.",
+   "next": "Pasar a la decisión de fondeo"
+  },
+  "anchor": {
+   "title": "¿Dónde fondeas?",
+   "intro": "Toca los puntos A, B y C de la carta, lee sus datos y elige el mejor.",
+   "spot": "Punto",
+   "bottom": {
+    "sand": "Fondo de arena",
+    "posidonia": "Posidonia (pradera)",
+    "rock": "Fondo rocoso"
+   },
+   "depth": "Profundidad {{d}} m",
+   "sheltered": "Abrigado del viento",
+   "exposed": "Expuesto al viento",
+   "confirm": "Fondear aquí",
+   "right": "¡Correcto! La arena sujeta bien el ancla, el sitio está abrigado y la profundidad es adecuada.",
+   "wrong": {
+    "posidonia": "La posidonia es una pradera protegida: el ancla la daña y allí agarra mal. Nunca se fondea sobre posidonia; elige arena.",
+    "rock": "En fondo rocoso el ancla puede atascarse o garrear, y este punto está expuesto al viento. Elige un sitio de arena y abrigado."
+   },
+   "scopeTitle": "¿Cuánta cadena?",
+   "scopeQ": "Profundidad {{d}} m. Con una relación 5:1, ¿cuánta cadena/cabo hay que filar?",
+   "scope": {
+    "0": "Unos 10 m",
+    "1": "Unos 30 m",
+    "2": "Unos 80 m"
+   },
+   "scopeRight": "Correcto: de 5 a 6 veces la profundidad da buen agarre.",
+   "scopeWrong": "La respuesta correcta es unos 30 m, de 5 a 6 veces la profundidad. Si filas poco, el ancla garrea; si filas mucho, el barco bandea demasiado.",
+   "next": "Pasar al test de lectura de carta"
+  },
+  "quiz": {
+   "title": "Lectura de carta",
+   "finish": "Terminar"
+  },
+  "q": {
+   "0": {
+    "q": "En la carta, ¿cuál es el rumbo directo aproximado (marcación) de la salida a la llegada?",
+    "o": "Unos {{v}}°",
+    "e": "Una marcación se mide en sentido horario desde el norte (0°); la línea de puntos va de la salida a la llegada."
+   },
+   "1": {
+    "q": "Según la escala (1 mn), ¿cuántas millas náuticas mide aproximadamente la distancia directa entre salida y llegada?",
+    "o": "Unas {{v}} mn",
+    "e": "Mira cuántas veces cabe la escala a lo largo de la línea de puntos."
+   },
+   "2": {
+    "q": "¿Qué significa la zona punteada turquesa claro de la carta?",
+    "o0": "Un bajío: el barco puede varar",
+    "o1": "Aguas profundas: paso seguro",
+    "o2": "Una zona donde fondear es obligatorio",
+    "e": "Aléjate de los bajíos; varar significa daños y peligro."
+   },
+   "3": {
+    "q": "El destino está justo a barlovento. ¿Cómo avanzas?",
+    "o0": "En zigzag a unos ±45° del viento (bordadas)",
+    "o1": "Yendo derecho hacia él",
+    "o2": "Largando las velas por completo",
+    "e": "No puedes ceñir a menos de unos 42° del viento, así que das bordadas recibiendo el viento primero por un lado y luego por el otro."
+   },
+   "4": {
+    "q": "¿Qué muestra el porcentaje de eficiencia?",
+    "o0": "La distancia directa dividida por la distancia realmente navegada",
+    "o1": "La velocidad del barco dividida por la del viento",
+    "o2": "El número de viradas que has hecho",
+    "e": "Cuanto menos des rodeos, más alta; muchas viradas innecesarias la bajan."
+   }
+  },
+  "result": {
+   "ok": "¡Ruta completada!",
+   "again": "Ruta aún sin completar",
+   "sail": "Navegación: eficiencia {{eff}} %, {{tacks}} viradas",
+   "anchor": "Decisión de fondeo: {{v}}",
+   "quiz": "Lectura de carta: {{n}}/5",
+   "needQuiz": "Necesitas al menos 3/5 en el test de carta para completar la ruta.",
+   "back": "Volver a las rutas",
+   "replay": "Navegar otra vez"
+  }
  }
 }

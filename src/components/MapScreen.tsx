@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { BASIC_KNOTS, levelStatus, useStore } from '../store';
+import { BASIC_KNOTS, levelStatus, routeDone, useStore } from '../store';
+import { ROUTES } from '../levels/level4/routes';
 import TopBar from './TopBar';
 import Icon from './Icon';
 import { BoatArt, Waves } from './Logo';
@@ -13,7 +14,7 @@ export default function MapScreen() {
   const s = useStore();
   const st = levelStatus(s, l1.lessons.length);
   const pct1 = Math.round(((st.lessonsDone + (s.examPassed ? 1 : 0)) / (l1.lessons.length + 1)) * 100);
-  const progress: Record<number, number> = { 1: pct1, 2: Math.round((BASIC_KNOTS.filter((k) => s.knots.includes(k)).length / BASIC_KNOTS.length) * 100), 3: s.certL3 ? 100 : 0, 4: 0 };
+  const progress: Record<number, number> = { 1: pct1, 2: Math.round((BASIC_KNOTS.filter((k) => s.knots.includes(k)).length / BASIC_KNOTS.length) * 100), 3: s.certL3 ? 100 : 0, 4: Math.round((ROUTES.filter((r) => routeDone(s.l4[r.id])).length / Math.max(1, ROUTES.length)) * 100) };
   return (
     <div className="app">
       <TopBar />
@@ -28,7 +29,7 @@ export default function MapScreen() {
         {[1, 2, 3, 4].map((n) => {
           const open = st.unlocked[n];
           const done = st.done[n];
-          const soon = open && n > 3; // levels built in later stages
+          const soon = false;
           const click = () => { if (open) go(`l${n}`); };
           return (
             <div key={n} className={'card level rise' + (open ? '' : ' locked')} style={{ animationDelay: `${n * 70}ms`, cursor: open ? 'pointer' : 'default' }}

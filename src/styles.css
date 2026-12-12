@@ -162,3 +162,17 @@ input[type=range] { width: 100%; accent-color: var(--coral); height: 36px; }
 .kstrip.rev { display: flex; overflow-x: auto; gap: 10px; padding-bottom: 6px; scroll-snap-type: x proximity; }
 .kstrip.rev .kfig { flex: 0 0 min(78vw, 270px); scroll-snap-align: start; }
 .app.wide { max-width: 980px; }
+
+/* ── Level 4: real routes ── */
+.seamap { width: 100%; height: auto; display: block; border-radius: 14px; background: #bfe2f3; }
+.seamap.sm { max-height: 42vh; }
+.mapfull { position: absolute; inset: 0; z-index: 2; background: #bfe2f3; display: grid; place-items: center; padding: 150px 8px 270px; }
+.mapfull .seamap { max-height: 100%; width: auto; max-width: 100%; border-radius: 0; }
+.l4strip { position: absolute; bottom: 224px; left: 10px; right: 10px; z-index: 5; display: flex; gap: 6px; flex-wrap: wrap; color: #fff; text-shadow: 0 1px 3px rgba(0,30,60,.7); pointer-events: auto; }
+.l4toggle { border: 0; color: #fff; cursor: pointer; background: rgba(255,107,91,.85); }
+.l4warn { position: absolute; top: 4px; right: 10px; z-index: 5; font-size: .62rem; font-weight: 800; color: #fff; background: rgba(214,69,69,.8); border-radius: 99px; padding: 2px 9px; pointer-events: none; }
+.arrive { position: absolute; inset: 0; z-index: 6; display: grid; place-items: center; padding: 14px; background: rgba(11,37,69,.45); overflow: auto; }
+.arrive .card { width: 100%; max-width: 460px; margin: 0; max-height: 96vh; overflow: auto; color: var(--ink); }
+.statgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+.statgrid div { background: var(--foam); border-radius: 12px; padding: 8px 10px; } .statgrid small { display: block; color: var(--mute); font-size: .72rem; } .statgrid b { font-size: 1.15rem; }
+.card.disc { border: 2px solid #ffb454; background: #fff8ec; }
