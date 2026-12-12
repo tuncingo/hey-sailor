@@ -4,7 +4,8 @@ import Onboarding from './components/Onboarding';
 import MapScreen from './components/MapScreen';
 import Settings from './components/Settings';
 import Glossary from './components/Glossary';
-import Soon from './components/Soon';
+import Level4Hub from './levels/level4/Level4Hub';
+import RouteRun from './levels/level4/RouteRun';
 import Level1Hub from './levels/level1/Level1Hub';
 import Lesson from './levels/level1/Lesson';
 import Level2Hub from './levels/level2/Level2Hub';
@@ -54,6 +55,9 @@ function Screen() {
     if (b === 'lesson' && c && (ALL_IDS as readonly string[]).includes(c)) return <LessonRun key={c} id={c as LessonId} />;
     return <Level3Hub />;
   }
-  if (a && /^l4$/.test(a)) return st.unlocked[+a[1]] ? <Soon level={+a[1]} /> : <MapScreen />;
+  if (a === 'l4' && st.unlocked[4]) {
+    if (b === 'route' && c) return <RouteRun key={c} id={c} />;
+    return <Level4Hub />;
+  }
   return <MapScreen />;
 }

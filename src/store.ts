@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { ROUTES } from './levels/level4/routes';
 
 export type Lang = 'tr' | 'en' | 'fr' | 'it' | 'es' | 'ru';
 export const LANGS: { code: Lang; native: string }[] = [
@@ -9,6 +10,8 @@ export const LANGS: { code: Lang; native: string }[] = [
   { code: 'es', native: 'Español' },
   { code: 'ru', native: 'Русский' },
 ];
+
+export interface RouteResult { arrived: boolean; eff: number; tacks: number; sailedNm: number; anchorOk: boolean; quiz: number; best: number }
 
 export interface Persisted {
   name: string;
@@ -22,6 +25,8 @@ export interface Persisted {
   academy: Record<string, number>; // Level 3 lesson id -> best score %
   certDate: string;
   certL3: boolean; // Level 3 certificate
+  l4: Record<string, RouteResult>; // Level 4 results per route id
+  l4Ack: boolean; // the “training only, not for navigation” notice was acknowledged
   easyMode: boolean;
   quality: 'auto' | 'low' | 'high';
 }
@@ -29,7 +34,7 @@ export interface Persisted {
 const KEY = 'heysailor.v2';
 const defaults: Persisted = {
   name: '', lang: 'tr', onboarded: false, lessons: {}, examBest: 0, examPassed: false,
-  knots: [], prep: [], academy: {}, certDate: '', certL3: false, easyMode: false, quality: 'auto',
+  knots: [], prep: [], academy: {}, certDate: '', certL3: false, l4: {}, l4Ack: false, easyMode: false, quality: 'auto',
 };
 
 function load(): Persisted {
@@ -70,6 +75,8 @@ export const useStore = create<Persisted & Actions>((set, get) => {
 
 /** the 5 basic knots — required for Level 3 (sheet bend & double bowline are optional) */
 export const BASIC_KNOTS = ['bowline', 'clovehitch', 'reefknot', 'figure8', 'cleathitch'];
+/** a route counts as finished when the student arrived, anchored correctly and passed the chart-reading mini test (≥ 3/5) */
+export const routeDone = (r?: RouteResult) => !!r && r.arrived && r.anchorOk && r.quiz >= 3;
 export const LESSON_PASS = 66; // % required to complete a lesson quiz
 export const EXAM_PASS = 70;
 
@@ -80,6 +87,6 @@ export function levelStatus(s: Persisted, lessonCount: number) {
   return {
     lessonsDone, lessonCount,
     unlocked: { 1: true, 2: l1, 3: l1 && l2, 4: l1 && l2 && s.certL3 } as Record<number, boolean>,
-    done: { 1: l1, 2: l2, 3: s.certL3, 4: false } as Record<number, boolean>,
+    done: { 1: l1, 2: l2, 3: s.certL3, 4: ROUTES.length > 0 && ROUTES.every((r) => routeDone(s.l4[r.id])) } as Record<number, boolean>,
   };
 }

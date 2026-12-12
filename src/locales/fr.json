@@ -1272,5 +1272,153 @@
    "save": "Enregistrer en image",
    "print": "Imprimer"
   }
+ },
+ "l4": {
+  "disc": {
+   "title": "Avertissement important",
+   "text": "Ce niveau est uniquement pédagogique. Les cartes sont schématiques et ne doivent PAS servir à la navigation réelle. En mer, utilise des cartes à jour, les documents officiels et un équipement adapté.",
+   "ack": "Compris",
+   "short": "Formation uniquement · pas pour la navigation",
+   "schematic": "Les côtes sont simplifiées dans notre propre style de dessin (schématique) ; elles ne correspondent pas exactement à la côte et aux profondeurs réelles."
+  },
+  "hub": {
+   "intro": "Choisis une route dans une vraie baie, louvoie contre le vent, mouille au bon endroit à l’arrivée et teste-toi en lisant la carte.",
+   "routes": "Routes",
+   "done": "Terminé",
+   "best": "Meilleure efficacité {{eff}} % · {{tacks}} virements",
+   "soon": "Bientôt",
+   "needAck": "Confirme d’abord l’avertissement ci-dessus."
+  },
+  "routes": {
+   "marti-selimiye": {
+    "n": "Martı Marina (Orhaniye) → Selimiye",
+    "desc": "Golfe de Hisarönü · environ 4 milles · louvoyage au près",
+    "brief": "Quitte Martı Marina et traverse le golfe de Hisarönü jusqu’à la baie de Selimiye. La destination est dans le lit du vent : tu ne peux pas y aller tout droit, tu dois louvoyer (zigzag). Attention aux îles et aux hauts-fonds."
+   },
+   "marti-simi": {
+    "n": "Martı Marina → Symi"
+   },
+   "riviera": {
+    "n": "Riviera franco-italienne"
+   },
+   "spain": {
+    "n": "Route espagnole"
+   }
+  },
+  "map": {
+   "label": "Carte de la route",
+   "start": "Départ",
+   "finish": "Arrivée",
+   "shoal": "Haut-fond",
+   "nm": "nq"
+  },
+  "brief": {
+   "wind": "Vent {{dir}}° · {{kt}} nds",
+   "dist": "Directe {{nm}} nq",
+   "course": "Cap {{brg}}°",
+   "tip": "Suis le triangle (ton bateau) et la ligne pointillée. Tu ne peux pas remonter à moins de 42° du vent : fais des zigzags (virements) vers l’objectif.",
+   "go": "Commencer la navigation"
+  },
+  "sail": {
+   "tacks": "Virements",
+   "toGo": "Reste",
+   "eff": "Efficacité",
+   "to2d": "Carte 2D",
+   "to3d": "Vue 3D",
+   "leave": "Quitter la route ? La progression ne sera pas enregistrée.",
+   "ground": {
+    "title": "Tu t’es échoué !",
+    "text": "Tu as heurté la terre ou un haut-fond. En vrai, c’est dégâts et danger. Vérifie la carte.",
+    "count": "Échouements : {{n}}",
+    "retry": "Reprendre au dernier point sûr",
+    "restart": "Recommencer"
+   }
+  },
+  "arr": {
+   "title": "Tu es arrivé !",
+   "tacks": "Virements",
+   "sailed": "Distance parcourue",
+   "direct": "Distance directe",
+   "eff": "Efficacité",
+   "effNote": "Efficacité = distance directe ÷ distance parcourue. Au près, elle n’atteint jamais 100 % ; elle monte avec peu de virements bien faits.",
+   "grounded": "Échouements : {{n}}.",
+   "next": "Passer au choix du mouillage"
+  },
+  "anchor": {
+   "title": "Où mouilles-tu ?",
+   "intro": "Touche les points A, B et C sur la carte, lis leurs infos et choisis le meilleur.",
+   "spot": "Point",
+   "bottom": {
+    "sand": "Fond de sable",
+    "posidonia": "Posidonie (herbier)",
+    "rock": "Fond rocheux"
+   },
+   "depth": "Profondeur {{d}} m",
+   "sheltered": "Abrité du vent",
+   "exposed": "Exposé au vent",
+   "confirm": "Mouiller ici",
+   "right": "Exact ! Le sable tient bien l’ancre, l’endroit est abrité et la profondeur convient.",
+   "wrong": {
+    "posidonia": "La posidonie est un herbier protégé : l’ancre l’abîme et y tient mal. On ne mouille jamais sur la posidonie ; choisis le sable.",
+    "rock": "Sur un fond rocheux l’ancre peut se coincer ou chasser, et ce point est exposé au vent. Choisis un point sableux et abrité."
+   },
+   "scopeTitle": "Quelle longueur de mouillage ?",
+   "scopeQ": "Profondeur {{d}} m. Avec un rapport de 5:1, combien de chaîne/cordage filer ?",
+   "scope": {
+    "0": "Environ 10 m",
+    "1": "Environ 30 m",
+    "2": "Environ 80 m"
+   },
+   "scopeRight": "Exact : 5 à 6 fois la profondeur donne une bonne tenue.",
+   "scopeWrong": "La bonne réponse est environ 30 m, soit 5 à 6 fois la profondeur. Trop peu : l’ancre chasse ; trop : le bateau évite largement.",
+   "next": "Passer au test de lecture de carte"
+  },
+  "quiz": {
+   "title": "Lecture de carte",
+   "finish": "Terminer"
+  },
+  "q": {
+   "0": {
+    "q": "Sur la carte, quel est le cap direct approximatif (relèvement au compas) du départ à l’arrivée ?",
+    "o": "Environ {{v}}°",
+    "e": "Un relèvement se mesure dans le sens horaire depuis le nord (0°) ; la ligne pointillée va du départ à l’arrivée."
+   },
+   "1": {
+    "q": "D’après l’échelle (1 nq), quelle est environ la distance directe entre le départ et l’arrivée ?",
+    "o": "Environ {{v}} nq",
+    "e": "Regarde combien de fois l’échelle tient le long de la ligne pointillée."
+   },
+   "2": {
+    "q": "Que signifie la zone pointillée turquoise clair sur la carte ?",
+    "o0": "Un haut-fond : le bateau peut s’échouer",
+    "o1": "Eau profonde : passage sûr",
+    "o2": "Une zone où le mouillage est obligatoire",
+    "e": "Reste loin des hauts-fonds ; s’échouer, c’est des dégâts et du danger."
+   },
+   "3": {
+    "q": "La destination est pile dans le vent. Comment avances-tu ?",
+    "o0": "En zigzag à environ ±45° du vent (louvoyage)",
+    "o1": "En allant droit dessus",
+    "o2": "En choquant complètement les voiles",
+    "e": "Tu ne peux pas serrer le vent à moins de 42° environ : tu louvoies, en prenant le vent d’un bord puis de l’autre."
+   },
+   "4": {
+    "q": "Que montre le pourcentage d’efficacité ?",
+    "o0": "La distance directe divisée par la distance réellement parcourue",
+    "o1": "La vitesse du bateau divisée par celle du vent",
+    "o2": "Le nombre de virements effectués",
+    "e": "Moins tu t’égares, plus il est élevé ; trop de virements inutiles le font baisser."
+   }
+  },
+  "result": {
+   "ok": "Route terminée !",
+   "again": "Route pas encore terminée",
+   "sail": "Navigation : efficacité {{eff}} %, {{tacks}} virements",
+   "anchor": "Choix du mouillage : {{v}}",
+   "quiz": "Lecture de carte : {{n}}/5",
+   "needQuiz": "Il faut au moins 3/5 au test de carte pour terminer la route.",
+   "back": "Retour aux routes",
+   "replay": "Naviguer encore"
+  }
  }
 }

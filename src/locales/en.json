@@ -1272,5 +1272,153 @@
    "save": "Save as image",
    "print": "Print"
   }
+ },
+ "l4": {
+  "disc": {
+   "title": "Important notice",
+   "text": "This level is for training only. The charts are schematic and must NOT be used for real navigation. For real voyages use up-to-date charts, official publications and proper equipment.",
+   "ack": "Understood",
+   "short": "Training only · not for navigation",
+   "schematic": "Coastlines are simplified in our own drawing style (schematic); they do not exactly match the real coast and depths."
+  },
+  "hub": {
+   "intro": "Pick a route in a real bay, tack against the wind, anchor in the right place on arrival and test yourself by reading the chart.",
+   "routes": "Routes",
+   "done": "Completed",
+   "best": "Best efficiency {{eff}}% · {{tacks}} tacks",
+   "soon": "Coming soon",
+   "needAck": "Acknowledge the notice above first."
+  },
+  "routes": {
+   "marti-selimiye": {
+    "n": "Martı Marina (Orhaniye) → Selimiye",
+    "desc": "Hisarönü Gulf · about 4 miles · tacking upwind",
+    "brief": "Leave Martı Marina and cross Hisarönü Gulf to reach Selimiye bay. The target lies upwind: you cannot sail straight to it, you must tack (zig-zag). Watch for islands and shoals."
+   },
+   "marti-simi": {
+    "n": "Martı Marina → Symi"
+   },
+   "riviera": {
+    "n": "French–Italian Riviera"
+   },
+   "spain": {
+    "n": "Spanish route"
+   }
+  },
+  "map": {
+   "label": "Route chart",
+   "start": "Start",
+   "finish": "Finish",
+   "shoal": "Shoal",
+   "nm": "nm"
+  },
+  "brief": {
+   "wind": "Wind {{dir}}° · {{kt}} kt",
+   "dist": "Direct {{nm}} nm",
+   "course": "Course {{brg}}°",
+   "tip": "Follow the triangle boat marker and the dotted line. You cannot point closer than about 42° to the wind: zig-zag (tack) towards the target.",
+   "go": "Start sailing"
+  },
+  "sail": {
+   "tacks": "Tacks",
+   "toGo": "To go",
+   "eff": "Efficiency",
+   "to2d": "2D chart",
+   "to3d": "3D view",
+   "leave": "Leave the route? Progress will not be saved.",
+   "ground": {
+    "title": "You ran aground!",
+    "text": "You hit land or a shoal. In real life that means damage and danger. Check the chart.",
+    "count": "Groundings so far: {{n}}",
+    "retry": "Continue from the last safe position",
+    "restart": "Start again"
+   }
+  },
+  "arr": {
+   "title": "You have arrived!",
+   "tacks": "Tacks",
+   "sailed": "Distance sailed",
+   "direct": "Direct distance",
+   "eff": "Efficiency",
+   "effNote": "Efficiency = direct distance ÷ distance sailed. Going upwind it never reaches 100%; it rises with few, clean tacks.",
+   "grounded": "Groundings: {{n}}.",
+   "next": "On to the anchoring decision"
+  },
+  "anchor": {
+   "title": "Where do you anchor?",
+   "intro": "Tap spots A, B and C on the chart, read their details and choose the best one.",
+   "spot": "Spot",
+   "bottom": {
+    "sand": "Sand bottom",
+    "posidonia": "Posidonia (seagrass)",
+    "rock": "Rocky bottom"
+   },
+   "depth": "Depth {{d}} m",
+   "sheltered": "Sheltered from the wind",
+   "exposed": "Exposed to the wind",
+   "confirm": "Anchor here",
+   "right": "Correct! Sand holds an anchor well, the spot is sheltered and the depth is right.",
+   "wrong": {
+    "posidonia": "Posidonia is a protected seagrass meadow: the anchor damages it and holds badly there. Never anchor on posidonia; choose sand.",
+    "rock": "On a rocky bottom the anchor can get stuck or drag, and this spot is exposed to the wind. Choose a sandy, sheltered spot."
+   },
+   "scopeTitle": "How much rode?",
+   "scopeQ": "Depth {{d}} m. With a 5:1 scope, how much chain/rope should you let out?",
+   "scope": {
+    "0": "About 10 m",
+    "1": "About 30 m",
+    "2": "About 80 m"
+   },
+   "scopeRight": "Correct: 5–6 times the depth gives a good hold.",
+   "scopeWrong": "The right answer is about 30 m, 5–6 times the depth. Too little and the anchor drags; too much and the boat swings widely.",
+   "next": "On to the chart-reading test"
+  },
+  "quiz": {
+   "title": "Chart Reading",
+   "finish": "Finish"
+  },
+  "q": {
+   "0": {
+    "q": "On the chart, what is the approximate direct course (compass bearing) from the start to the finish?",
+    "o": "About {{v}}°",
+    "e": "A bearing is measured clockwise from north (0°); the dotted line runs from the start to the finish."
+   },
+   "1": {
+    "q": "Using the scale bar (1 nm), about how many nautical miles is the direct distance from start to finish?",
+    "o": "About {{v}} nm",
+    "e": "See how many times the scale bar fits along the dotted line."
+   },
+   "2": {
+    "q": "What does the dotted light-turquoise area on the chart mean?",
+    "o0": "A shoal: the boat can run aground",
+    "o1": "Deep water: safe to cross",
+    "o2": "An area where anchoring is compulsory",
+    "e": "Stay clear of shoals; grounding means damage and danger."
+   },
+   "3": {
+    "q": "The destination is straight upwind. How do you make progress?",
+    "o0": "Zig-zag about ±45° to the wind (tacking)",
+    "o1": "Sail straight at it",
+    "o2": "Let the sails out completely",
+    "e": "You cannot point closer than about 42° to the wind, so you tack and take the wind first on one side, then the other."
+   },
+   "4": {
+    "q": "What does the efficiency percentage show?",
+    "o0": "Direct distance divided by distance actually sailed",
+    "o1": "Boat speed divided by wind speed",
+    "o2": "The number of tacks you made",
+    "e": "The less you wander, the higher it is; many needless tacks lower it."
+   }
+  },
+  "result": {
+   "ok": "Route completed!",
+   "again": "Route not completed yet",
+   "sail": "Sailing: efficiency {{eff}}%, {{tacks}} tacks",
+   "anchor": "Anchoring decision: {{v}}",
+   "quiz": "Chart reading: {{n}}/5",
+   "needQuiz": "You need at least 3/5 on the chart test to complete the route.",
+   "back": "Back to routes",
+   "replay": "Sail again"
+  }
  }
 }

@@ -19,16 +19,18 @@ export function useQuality(): 'low' | 'high' {
 }
 
 /** 3D sea + HUD + controls. Children render as overlays (lesson bubbles, dialogs…). */
-export default function SailView({ onBack, enabled = true, fenders = false, lines = false, children, lesson = false }: {
+export default function SailView({ onBack, enabled = true, fenders = false, lines = false, children, lesson = false, dock = true, extra, mapMode = false, onView }: {
   onBack: () => void; lesson?: boolean; enabled?: boolean; fenders?: boolean; lines?: boolean; children?: React.ReactNode;
+  dock?: boolean; extra?: React.ReactNode; mapMode?: boolean; onView?: (v: View) => void;
 }) {
   const { t } = useTranslation();
-  const [view, setView] = useState<View>('chase');
+  const [view, setViewS] = useState<View>('chase');
+  const setView = (v: View) => { setViewS(v); onView?.(v); };
   const quality = useQuality();
   return (
     <div className={'sailpage' + (lesson ? ' lesson' : '')}>
       <Suspense fallback={<div className="sailload">{t('l3.loading')}</div>}>
-        <Scene view={view} quality={quality} fenders={fenders} lines={lines} />
+        {!mapMode && <Scene view={view} quality={quality} fenders={fenders} lines={lines} dock={dock} extra={extra} />}
       </Suspense>
       <button className="iconbtn sailback" aria-label={t('ui.back')} onClick={onBack}><Icon n="back" /></button>
       <Hud />

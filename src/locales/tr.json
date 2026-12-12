@@ -1272,5 +1272,153 @@
    "save": "Resim olarak kaydet",
    "print": "Yazdır"
   }
+ },
+ "l4": {
+  "disc": {
+   "title": "Önemli uyarı",
+   "text": "Bu seviye sadece eğitim amaçlıdır. Haritalar şematiktir; gerçek navigasyonda KULLANILAMAZ. Gerçek seyirde güncel deniz haritası, resmî yayınlar ve doğru donanım kullan.",
+   "ack": "Anladım",
+   "short": "Sadece eğitim · navigasyonda kullanılamaz",
+   "schematic": "Kıyı şekilleri kendi çizim stilimizle sadeleştirilmiştir (şematik); gerçek kıyı ve derinlikle birebir aynı değildir."
+  },
+  "hub": {
+   "intro": "Gerçek koylarda rota seç, rüzgâra göre tramola yap, varışta doğru yere demirle ve haritayı okuyarak sınav ol.",
+   "routes": "Rotalar",
+   "done": "Tamamlandı",
+   "best": "En iyi verim %{{eff}} · {{tacks}} tramola",
+   "soon": "Yakında",
+   "needAck": "Önce yukarıdaki uyarıyı onayla."
+  },
+  "routes": {
+   "marti-selimiye": {
+    "n": "Martı Marina (Orhaniye) → Selimiye",
+    "desc": "Hisarönü Körfezi · yaklaşık 4 mil · rüzgâra karşı tramola",
+    "brief": "Martı Marina’dan çık ve Hisarönü Körfezi’ni geçerek Selimiye koyuna ulaş. Hedef rüzgârın geldiği yönde: doğrudan gidemezsin, tramola (zikzak) yapmalısın. Adalara ve sığlıklara dikkat et."
+   },
+   "marti-simi": {
+    "n": "Martı Marina → Simi"
+   },
+   "riviera": {
+    "n": "Fransa–İtalya Rivierası"
+   },
+   "spain": {
+    "n": "İspanya rotası"
+   }
+  },
+  "map": {
+   "label": "Rota haritası",
+   "start": "Başlangıç",
+   "finish": "Varış",
+   "shoal": "Sığlık",
+   "nm": "mil"
+  },
+  "brief": {
+   "wind": "Rüzgâr {{dir}}° · {{kt}} kt",
+   "dist": "Kuş uçuşu {{nm}} mil",
+   "course": "Rota {{brg}}°",
+   "tip": "Üçgen tekne işaretini ve noktalı çizgiyi takip et. Rüzgâra ±42° kadar yaklaşamazsın: hedefe zikzak çizerek (tramola) git.",
+   "go": "Seyre başla"
+  },
+  "sail": {
+   "tacks": "Tramola",
+   "toGo": "Varışa",
+   "eff": "Verim",
+   "to2d": "2B harita",
+   "to3d": "3B görünüm",
+   "leave": "Rotadan çıkılsın mı? İlerleme kaydedilmez.",
+   "ground": {
+    "title": "Karaya oturdun!",
+    "text": "Karaya ya da sığlığa girdin. Gerçekte bu hasar ve tehlike demektir. Haritayı kontrol et.",
+    "count": "Toplam karaya oturma: {{n}}",
+    "retry": "Son güvenli noktadan devam et",
+    "restart": "Baştan başla"
+   }
+  },
+  "arr": {
+   "title": "Varışa ulaştın!",
+   "tacks": "Tramola sayısı",
+   "sailed": "Seyredilen mesafe",
+   "direct": "Kuş uçuşu mesafe",
+   "eff": "Verim",
+   "effNote": "Verim = kuş uçuşu mesafe ÷ seyredilen mesafe. Rüzgâra karşı gidişte %100 olmaz; az ve düzgün tramola ile yükselir.",
+   "grounded": "Karaya oturma: {{n}}.",
+   "next": "Demirleme kararına geç"
+  },
+  "anchor": {
+   "title": "Nereye demirlersin?",
+   "intro": "Haritadaki A, B, C noktalarına dokun, bilgilerine bak ve en uygununu seç.",
+   "spot": "Nokta",
+   "bottom": {
+    "sand": "Kum dibi",
+    "posidonia": "Posidonia (deniz çayırı)",
+    "rock": "Kaya dibi"
+   },
+   "depth": "Derinlik {{d}} m",
+   "sheltered": "Rüzgârdan korunaklı",
+   "exposed": "Rüzgâra açık",
+   "confirm": "Burada demirle",
+   "right": "Doğru! Kum dipte çapa iyi tutar, bölge korunaklı ve derinlik uygun.",
+   "wrong": {
+    "posidonia": "Posidonia korunan bir deniz çayırıdır: çapa ona zarar verir ve orada iyi tutmaz. Posidonia üstüne demirlenmez, kum seç.",
+    "rock": "Kaya dibinde çapa sıkışabilir ya da kayar; ayrıca burası rüzgâra açık. Kumluk ve korunaklı bir yer seç."
+   },
+   "scopeTitle": "Ne kadar halat/zincir?",
+   "scopeQ": "Derinlik {{d}} m. Çapa için yaklaşık 5:1 oranı kullanılırsa kaç metre zincir/halat verilmeli?",
+   "scope": {
+    "0": "Yaklaşık 10 m",
+    "1": "Yaklaşık 30 m",
+    "2": "Yaklaşık 80 m"
+   },
+   "scopeRight": "Doğru: derinliğin (güverteden dibe) yaklaşık 5–6 katı iyi tutuş sağlar.",
+   "scopeWrong": "Doğru cevap yaklaşık 30 m: derinliğin 5–6 katı. Az verirsen çapa sürüklenir, çok verirsen tekne çok salınır.",
+   "next": "Harita okuma testine geç"
+  },
+  "quiz": {
+   "title": "Harita Okuma",
+   "finish": "Bitir"
+  },
+  "q": {
+   "0": {
+    "q": "Haritada başlangıçtan varışa kuş uçuşu rota (pusula yönü) yaklaşık kaç derecedir?",
+    "o": "Yaklaşık {{v}}°",
+    "e": "Pusula yönü, kuzeyden (0°) saat yönünde ölçülür; noktalı çizgi başlangıçtan varışa gider."
+   },
+   "1": {
+    "q": "Ölçek çubuğuna (1 mil) göre başlangıçla varış arasındaki kuş uçuşu mesafe yaklaşık kaç mildir?",
+    "o": "Yaklaşık {{v}} mil",
+    "e": "Ölçek çubuğunu noktalı çizgiye kaç kez sığdırabildiğine bak."
+   },
+   "2": {
+    "q": "Haritada noktalı, açık turkuaz alan ne anlama gelir?",
+    "o0": "Sığlık: tekne karaya oturabilir",
+    "o1": "Derin su: güvenli geçiş",
+    "o2": "Demirlemenin zorunlu olduğu alan",
+    "e": "Sığlıklardan uzak dur; karaya oturmak hasar ve tehlikedir."
+   },
+   "3": {
+    "q": "Varış tam rüzgârın geldiği yöndeyse nasıl ilerlersin?",
+    "o0": "Rüzgâra yaklaşık ±45° açıyla zikzak yaparak (tramola)",
+    "o1": "Doğrudan hedefe giderek",
+    "o2": "Yelkenleri tamamen boşa alarak",
+    "e": "Rüzgâra yaklaşık 42°’den fazla yaklaşamazsın; tramola yapıp rüzgârı bir yandan bir yandan alırsın."
+   },
+   "4": {
+    "q": "Verim yüzdesi (%) ne gösterir?",
+    "o0": "Kuş uçuşu mesafenin gerçekte seyredilen mesafeye oranını",
+    "o1": "Tekne hızının rüzgâr hızına oranını",
+    "o2": "Yaptığın tramola sayısını",
+    "e": "Ne kadar az dolambaçlı gittiysen verim o kadar yüksektir; çok ve gereksiz tramola verimi düşürür."
+   }
+  },
+  "result": {
+   "ok": "Rota tamamlandı!",
+   "again": "Rota henüz tamamlanmadı",
+   "sail": "Seyir: verim %{{eff}}, {{tacks}} tramola",
+   "anchor": "Demirleme kararı: {{v}}",
+   "quiz": "Harita okuma: {{n}}/5",
+   "needQuiz": "Rotanın tamamlanması için harita testinden en az 3/5 gerekir.",
+   "back": "Rotalara dön",
+   "replay": "Tekrar seyret"
+  }
  }
 }
