@@ -94,8 +94,8 @@ export function alexander(a: Analysis, ts: number[]): number[] {
       const uIn = (uOut - 1 + n) % n;
       const pos = c.sign > 0;
       M[i][o] += 1 - t;
-      M[i][uIn] += pos ? t : 1;
-      M[i][uOut] += pos ? -1 : -t;
+      M[i][uIn] += pos ? t : -1;
+      M[i][uOut] += pos ? -1 : t;
     });
     return Math.abs(det(M.slice(0, n - 1).map((r) => r.slice(0, n - 1))));
   });

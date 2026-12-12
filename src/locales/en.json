@@ -958,16 +958,16 @@
    },
    "cleathitch": {
     "n": "Cleat hitch",
-    "m": "Without the locking hitch, or with the end left ON TOP of the diagonals, the line works loose with vibration. The full turn and the locking hitch are essential; extra figure-eights are not needed.",
+    "m": "Too many 8s and hitches (hard to untie), or a reversed locking loop (the end crosses the diagonal instead of lying parallel), lets the line work loose. A full turn, one or two 8s and a parallel locking hitch are enough.",
     "use": "Makes a line fast to a cleat quickly and securely. Used to make the bow and stern lines fast to the pontoon cleat when mooring.",
     "s": [
-     "Take one full turn round the base of the FAR horn.",
-     "Cross diagonally over the cleat to the NEAR horn and go round its base.",
-     "Cross back over the cleat, passing OVER the first diagonal: an X forms.",
-     "Go round the far horn once more (the figure-eight is complete).",
-     "Locking hitch: tuck the end UNDER the last diagonals so it lies parallel to them. Then pull tight."
+     "Bring the line to the FAR horn and take ONE FULL TURN round the base: the line passes UNDER both horns (not just a half turn).",
+     "Cross diagonally over the cleat (from the near horn to the far horn) and go round the far horn.",
+     "Cross back diagonally, passing OVER the first diagonal: a figure “8” (X) forms. You may add a second 8, but one is enough.",
+     "Locking hitch: fold the end back on itself to make a loop from underneath, and slip the loop over the horn.",
+     "Pull tight: the end sits under the last diagonal and lies PARALLEL to it."
     ],
-    "tip": "Full turn, figure-eight, locking hitch."
+    "tip": "Full turn, 8, locking hitch."
    }
   },
   "basicTitle": "Basic knots",

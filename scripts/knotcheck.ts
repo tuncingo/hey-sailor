@@ -63,22 +63,32 @@ function rules(def: KnotDef, a: Analysis): R[] {
   }
   if (def.id === 'figure8') {
     ok(a.crossings.length === 4, '4 crossings');
-    const al = alexander(a, [-1, 2, 3]);
-    const k2 = Math.log2(al[1]), k3 = Math.log(al[2]) / Math.log(3);
-    ok(Math.abs(al[0] - 5) < 1e-6, `determinant |Δ(−1)| = ${al[0].toFixed(3)} (figure-eight = 5)`);
-    ok(Math.abs(k2 - Math.round(k2)) < 1e-6 && Math.abs(k3 - Math.round(k3)) < 1e-6 && Math.round(k2) === Math.round(k3), `Alexander polynomial = t²−3t+1 (|Δ(2)|=${al[1].toFixed(3)}, |Δ(3)|=${al[2].toFixed(3)})`);
+    const al = alexander(a, [-1]);
+    ok(Math.abs(al[0] - 5) < 1e-6, `determinant |Δ(−1)| = ${al[0].toFixed(3)} (figure-eight = 5; trefoil would be 3)`);
+    // 4 crossings, alternating and reduced with determinant 5 ⇒ only the figure-eight knot 4₁ (trefoil would give 3, a plain twist/unknot 1)
     ok(a.cross[0].split('').every((c, i, arr) => i === 0 || c !== arr[i - 1]), 'strictly alternating over / under');
     ok(P[0][0] < 0 && P[P.length - 1][0] > 0, 'standing part and working end leave on opposite sides');
   }
   if (def.id === 'cleathitch') {
-    ok(P.slice(S.L + 1, S.W1 + 1).every((p) => p[0] > 2), 'first turn is round the FAR horn (right)');
-    const wraps = [S.W1, S.W2, S.W3].map((e, i) => P.slice([S.L, S.D1, S.D2][i] + 1, e + 1));
-    ok(wraps[0].every((p) => p[0] > 2) && wraps[1].every((p) => p[0] < -2) && wraps[2].every((p) => p[0] > 2), 'horn passes in order: far, near, far (one figure-eight after the first turn)');
-    ok(P.slice(S.D1 + 1, S.W2 + 1).every((p) => p[0] < -2), 'figure-eight goes round the NEAR horn (left)');
+    // full turn round the base (origin), under both horns
+    const T = P.slice(2, S.T + 1);
+    let wd = 0, pv = Math.atan2(T[0][1], T[0][0]);
+    for (let i = 1; i < T.length; i++) { const an = Math.atan2(T[i][1], T[i][0]); let d = an - pv; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; wd += d; pv = an; }
+    ok(Math.abs(wd * 180 / Math.PI) >= 300, `first turn goes right round the base (${Math.abs(wd * 180 / Math.PI).toFixed(0)}°)`);
+    ok(P.slice(S.L + 1, S.T + 1).every((p) => p[2] < 0), 'that turn passes UNDER both horns (below the horn level)');
     const x12 = a.crossings.find((c) => Math.abs(c.x) < 0.3 && Math.abs(c.y) < 0.3);
-    ok(!!x12 && (x12.sA < x12.sB ? x12.zB > x12.zA : x12.zA > x12.zB), 'the two diagonals cross in an X, the later one over the earlier');
+    ok(!!x12 && (x12.sA < x12.sB ? x12.zB > x12.zA : x12.zA > x12.zB), 'the two diagonals cross in an X (a figure-eight from above), the later over the earlier');
+    ok(P.slice(S.T + 1, S.Wfar + 1).some((p) => p[0] > 3.4) && P.slice(S.D2 + 1, S.loop + 1).some((p) => p[0] < -3.4), 'figure-eight goes round the far horn, then the lock loop sits on the NEAR horn');
+    const lp = P.slice(S.D2 + 1, S.loop + 1);
+    let w2 = 0, p2 = Math.atan2(lp[0][1], lp[0][0] + 3.1);
+    for (let i = 1; i < lp.length; i++) { const an = Math.atan2(lp[i][1], lp[i][0] + 3.1); let d = an - p2; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; w2 += d; p2 = an; }
+    ok(lp.every((p) => p[2] > 1.5) && Math.abs(w2 * 180 / Math.PI) >= 150, `locking hitch is a real loop lying OVER the horn (${Math.abs(w2 * 180 / Math.PI).toFixed(0)}° about the horn)`);
     const tail = a.crossings.filter((c) => Math.max(c.sA, c.sB) > 0.9 && Math.min(c.sA, c.sB) < 0.8);
-    ok(tail.length === 2 && tail.every((c) => (c.sA > c.sB ? c.over === 'B' : c.over === 'A')), 'the end is tucked UNDER both diagonals (locking hitch)');
+    ok(tail.length === 2 && tail.every((c) => (c.sA > c.sB ? c.over === 'B' : c.over === 'A')), 'the end passes UNDER both diagonals');
+    const e = P.slice(-3), d2 = P.slice(S.D2 - 3, S.D2 - 1);
+    const ang = (v: number[][]) => Math.atan2(v[v.length - 1][1] - v[0][1], v[v.length - 1][0] - v[0][0]);
+    let da = Math.abs(ang(e) - ang(d2)) * 180 / Math.PI; da = da % 180; da = Math.min(da, 180 - da);
+    ok(da < 15, `finished end lies PARALLEL to the last diagonal (${da.toFixed(0)}° apart), it does not cross it`);
   }
   return out;
 }

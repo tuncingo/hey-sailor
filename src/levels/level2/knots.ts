@@ -154,32 +154,33 @@ function figure8Def(): KnotDef {
     tight: { fx: 0.74, fy: 0.78 },
     spec: {
       cross: ['UOUOUOUO'],
-      rules: ['4 çapraz, kesin sırayla üst-alt-üst-alt (sekiz düğümü 4₁; kontrol programı Alexander polinomunu t²−3t+1 olarak doğrular).', 'Bir burgu (2 çapraz) + bir kenet (2 çapraz) → iki göz “8” biçimini verir.', 'Standing part ve çalışan uç düğümün zıt taraflarından çıkar.'],
+      rules: ['4 çapraz, kesin sırayla üst-alt-üst-alt (sekiz düğümü 4₁; kontrol programı determinantı 5 bulur: dört çaprazlı tek böyle düğüm 4₁).', 'Bir burgu (2 çapraz) + bir kenet (2 çapraz) → iki göz “8” biçimini verir.', 'Standing part ve çalışan uç düğümün zıt taraflarından çıkar.'],
     },
   };
 }
 
 // ───────────────────────── 5. Cleat hitch (Koç boynuzuna volta) ─────────────────────────
 // Top view of a cleat: bar along x, far horn on the RIGHT, near horn on the LEFT. The load line arrives from lower-left.
-// W1 full turn round the far horn · D1 diagonal over the bar to the near horn · W2 round the near horn ·
-// D2 diagonal back (crosses D1 → X) · W3 round the far horn again · tail tucked UNDER both diagonals (locking hitch).
+// T  full turn round the BASE, passing UNDER both horns · D1 diagonal over the bar (SW→NE) · Wfar round the far horn ·
+// D2 diagonal back (NE→… crosses D1 → X) · loop = locking hitch: a loop folded back on itself, slipped over the near horn ·
+// end tucks under both diagonals and lies PARALLEL to the last diagonal.
 function cleatDef(): KnotDef {
   const s = seq([
-    ['L', [[-8, -3.0, 0], [-5, -2.0, 0], [-2.6, -1.5, 0], [0, -1.35, 0], [1.8, -1.15, 0]]],
-    ['W1', [[2.6, -0.95, -0.6], [3.3, -0.65, -0.6], [3.55, 0, -0.6], [3.3, 0.65, -0.6], [2.6, 1.0, -0.6]]],
-    ['D1', [[1.7, 0.85, 1.6], [0.9, 0.5, 2.2], [0, 0, 2.2], [-0.9, -0.5, 2.2], [-1.7, -0.85, 1.6]]],
-    ['W2', [[-2.6, -1.0, -0.6], [-3.3, -0.65, -0.6], [-3.55, 0, -0.6], [-3.3, 0.65, -0.6], [-2.6, 1.0, -0.6]]],
-    ['D2', [[-1.7, 0.85, 3.4], [-0.9, 0.5, 3.6], [0, 0, 3.6], [0.9, -0.5, 3.6], [1.7, -0.95, 2.4], [2.2, -1.2, 1.6]]],
-    ['W3', [[3.0, -1.4, 1], [3.9, -0.95, 1], [4.2, 0, 1], [3.9, 0.95, 1], [3.0, 1.4, 1]]],
-    ['tail', [[2.2, 1.5, 1], [1.3, 1.3, 0.8], [0.85, 0.95, 0.8], [0.65, 0.45, 0.8], [0.5, 0.0, 0.8], [0.4, -0.5, 0.8], [0.3, -0.8, 0.8]]],
+    ['L', [[-8, -3.3, 0], [-5.5, -2.6, 0], [-3.2, -2.05, 0], [-1, -1.95, 0], [1.5, -1.95, 0]]],
+    ['T', [[3.3, -1.8, -0.6], [4.2, -1.2, -0.6], [4.45, 0, -0.6], [4.2, 1.2, -0.6], [3.3, 1.65, -0.6], [1, 1.6, -0.6], [-1.5, 1.6, -0.6], [-3.3, 1.55, -0.6], [-4.2, 1.1, -0.6], [-4.45, 0, -0.6], [-4.1, -0.9, -0.6], [-3.4, -1.2, -0.6], [-2.9, -1.1, -0.3]]],
+    ['D1', [[-2.5, -0.95, 0.5], [-1.8, -0.68, 1.3], [-0.9, -0.34, 2.0], [0, 0, 2.1], [0.9, 0.34, 2.0], [1.8, 0.68, 1.3], [2.5, 0.95, 0.5]]],
+    ['Wfar', [[3.1, 1.05, -0.4], [3.65, 0.55, -0.4], [3.8, 0, -0.4], [3.65, -0.55, -0.4], [3.1, -1.05, -0.4]]],
+    ['D2', [[2.5, -0.95, 0.5], [1.8, -0.68, 1.5], [0.9, -0.34, 3.0], [0, 0, 3.3], [-0.9, 0.34, 3.0], [-1.8, 0.68, 1.5], [-2.5, 0.95, 0.5]]],
+    ['loop', [[-3.1, 1.05, 2.0], [-3.65, 0.55, 2.4], [-3.8, 0, 2.5], [-3.65, -0.55, 2.4], [-3.1, -1.0, 2.0]]],
+    ['end', [[-2.4, -0.45, 1.2], [-1.9, 0.1, 0.8], [-1.2, 0.75, 0.7], [-0.5, 0.72, 0.7], [0.5, 0.33, 0.7], [1.5, -0.05, 0.7], [2.2, -0.3, 0.7]]],
   ]);
   return {
     id: 'cleathitch', scale: 1.1, view: [-6.0, -4.6, 6.0, 3.4], cleat: { len: 3.0, w: 0.4 },
     ropes: [{ pts: s.pts, fill: SAND, color: BROWN }],
-    sections: [s.idx], marks: marksOf([s.idx], [['W1'], ['W2'], ['D2'], ['W3'], ['*']]),
+    sections: [s.idx], marks: marksOf([s.idx], [['T'], ['Wfar'], ['D2'], ['loop'], ['*']]),
     spec: {
-      cross: ['UOUOOOUU'],
-      rules: ['Önce UZAK boynuzun dibinde tam bir tur.', 'Sonra gövdenin üstünden sekiz: çapraz geç, yakın boynuza dolan, çapraz geri dön — iki çapraz X yapar.', 'Kilit volta: uç son çaprazların ALTINA sıkıştırılır ve onlara paralel kalır.'],
+      cross: ['UOOOUU'],
+      rules: ['Önce UZAK boynuzun yanından başlayıp kaideyi TAM BİR TUR dola: ip İKİ boynuzun da ALTINDAN geçer.', 'Gövdenin üstünden çapraz geç, uzak boynuza dolan, çapraz geri dön: üstten bakınca “8” (X) görünür. İstersen ikinci bir 8 yap (en fazla bir tane).', 'Kilit volta: ucu kendi üstüne katlayıp aşağıdan bir ilmik yap, ilmiği boynuzun üstüne geçir.', 'Sıkınca uç son çaprazın altında ve ona PARALEL kalır.'],
     },
   };
 }
